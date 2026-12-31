@@ -1,10 +1,11 @@
 param(
-    [ValidateSet("Harness_Inter_IA","P1","Brody","Obsidure","Education","Universal_World_Graph","ALL")]
+    [ValidateSet("Harness_Inter_IA","P1","Brody","Obsidure","Education","World_Physique","GPS_Defense_Aviation","Universal_World_Graph","ALL")]
     [string]$Chantier = "Universal_World_Graph",
     [int]$MaxSeconds = 0,
     [int]$MaxDiskMb = 1024,
     [string]$Root = $(Split-Path -Parent $PSScriptRoot),
     [string]$TargetBranch = "integration/capitalisation-scientifique",
+    [string]$MachineProfile = "",
     [switch]$RebuildQueues
 )
 $ErrorActionPreference = "Stop"
@@ -14,7 +15,11 @@ $freeMb = [math]::Round((Get-PSDrive -Name ($Root.Substring(0,1))).Free / 1MB, 1
 if ($freeMb -lt $MaxDiskMb) { throw "Espace disque insuffisant: $freeMb Mo < $MaxDiskMb Mo" }
 
 if ($RebuildQueues) {
-    & $py -B (Join-Path $Root "scripts\build_real_queues.py") | Out-Null
+    if ($MachineProfile) {
+        & $py -B (Join-Path $Root "scripts\build_real_queues.py") --machine-profile $MachineProfile | Out-Null
+    } else {
+        & $py -B (Join-Path $Root "scripts\build_real_queues.py") | Out-Null
+    }
 }
 
 $logsDir = Join-Path $Root "logs"
@@ -23,12 +28,15 @@ $maxS = if ($MaxSeconds -le 0) { "None" } else { [string]$MaxSeconds }
 & $py -B -c "import json, pathlib, sys; sys.path.insert(0, r'$Root')
 from obsidia_tooling.harness.maturity_qualification import run_qualification_queue
 r = pathlib.Path(r'$Root')
-targets = ['Universal_World_Graph','Brody','Obsidure','Education','Harness_Inter_IA','P1'] if '$Chantier' == 'ALL' else ['$Chantier']
+mp = '$MachineProfile'.strip()
+qdir = (r / 'queues' / mp) if mp else (r / 'queues')
+default_targets = ['Brody','Education','World_Physique','Harness_Inter_IA'] if mp == 'PC_FIXE' else ['Universal_World_Graph','Brody','Obsidure','Education','Harness_Inter_IA','P1']
+targets = default_targets if '$Chantier' == 'ALL' else ['$Chantier']
 out = {}
 for c in targets:
-    qp = r / 'queues' / f'{c}_queue.json'
+    qp = qdir / f'{c}_queue.json'
     if not qp.exists():
-        out[c] = {'error': 'queue_not_found'}
+        out[c] = {'error': 'queue_not_found', 'queue_path': str(qp)}
         continue
     res = run_qualification_queue(
         queue_path=qp,
@@ -38,7 +46,9 @@ for c in targets:
         public_preuves_root=r/'vendor/obsidia-preuves-integration',
         target_branch='$TargetBranch',
         chantier_id=c,
+        shared_proofs_index_path=qdir / 'shared_proofs_index.json',
     )
     out[c] = res
-    (r/'logs'/f'queue_status_{c}.json').write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding='utf-8')
+    suffix = f'_{mp}' if mp else ''
+    (r/'logs'/f'queue_status_{c}{suffix}.json').write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding='utf-8')
 print(json.dumps(out, indent=2, ensure_ascii=False))"

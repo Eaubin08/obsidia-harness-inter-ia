@@ -1,0 +1,32 @@
+{
+  "schema": "obsidia/machine-sources/1",
+  "machine_profile": "PC_FIXE",
+  "discovery_registry": "133_DISCOVERY_PC_FIXE.json",
+  "common_physical_source": {
+    "source_id": "brody-wp8001-8080-isolated-20261213",
+    "relative_to_home": "Desktop/brody-world-physique-obsidien-/brody-wp8001-8080-isolated-20261213",
+    "expected_branch": "reunification/u01-u07-20261228",
+    "expected_commit": "b0671e8a",
+    "logical_scopes": [
+      "Brody",
+      "Education",
+      "World_Physique"
+    ]
+  },
+  "separate_sources": {
+    "GPS_Defense_Aviation": {
+      "source_id": "obsidia-gps-c41",
+      "relative_to_home": "Desktop/obsidia-gps-defense-/obsidia-gps-c41",
+      "execute_campaigns": false
+    }
+  },
+  "runtime_policy": {
+    "global_pip_allowed": false,
+    "forbidden_external_env_markers": [
+      "jarvis",
+      "openjarvis"
+    ],
+    "isolated_copy": true,
+    "preserve_portable_queues": true
+  }
+}

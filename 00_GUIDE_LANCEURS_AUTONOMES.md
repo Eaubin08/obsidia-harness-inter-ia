@@ -10,7 +10,7 @@
 | Machine | Périmètres disponibles localement | Statut / Règle |
 | :--- | :--- | :--- |
 | **PC Portable** | `Harness_Inter_IA` (runtime canonique), `P1` (chantier actif), `Universal_World_Graph` (principal), `Brody` (patrimoine historique / Noël local), `Obsidure` (sources locales `G575`), `Education` (`R00` partiel) | **Ne jamais interrompre `P1`**. Exécuter `Brody`, `Obsidure` et `Education` en **copie isolée** (`isolated_copy=true`). |
-| **PC Fixe** | `Brody` (chantier principal récent), `Education` & `World Physique` (patrimoines principaux), autres travaux scientifiques | Ne pas prétendre que le portable couvre le fixe ; les obligations PC fixe restent marquées `QUALIFICATION_DIFFERE` sur le portable. |
+| **PC Fixe** | Source physique commune `brody-wp8001-8080-isolated-20261213` (`Brody`, `Education`, `World_Physique`) + `GPS_Defense_Aviation` (`obsidia-gps-c41`, inventorié séparément) + `Harness_Inter_IA` | Files séparées dans `queues\PC_FIXE\` (`queues\*.json` du portable intégralement conservées). Aucun `pip` global, aucun emprunt Jarvis/OpenJarvis. |
 
 ---
 
@@ -79,6 +79,27 @@ Get-Content "$Harness\logs\queue_status_Universal_World_Graph.json"
 ```powershell
 $Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
 New-Item -ItemType File -Force -Path "$Harness\logs\autonomous_campaign.stop" | Out-Null
+```
+
+---
+
+### B bis. `scripts\run_pc_fixe_autonomous.ps1` *(Validé — Campagne autonome PC_FIXE sur source commune, 0 LLM)*
+- **Fonction exacte** : exécute les files `queues\PC_FIXE\` (`Brody`, `Education`, `World_Physique`, `Harness_Inter_IA`) en isolation réelle des écritures (`isolated_copy=true`), réutilise les preuves partagées via `queues\PC_FIXE\shared_proofs_index.json` sans double exécution, préserve intégralement `queues\*.json` du portable, et maintient `GPS_Defense_Aviation` hors lancement tant que non autorisé.
+- **Préconditions / Dépendances** : `.venv\Scripts\python.exe` du Harness ; `registres\pc_fixe_sources.json` présent (`-RebuildQueues` régénère les files `PC_FIXE` sans écraser les preuves existantes).
+- **Campagne pilote locale (5 minutes = 300 s, sans push)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_pc_fixe_autonomous.ps1" -TotalMaxSeconds 300 -SliceSeconds 75 -MaxDiskMb 1024 -MaxCpuPercent 85 -MinFreeRamMb 1024
+```
+- **Campagne autonome longue (4 heures = 14400 s, reprise persistante)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_pc_fixe_autonomous.ps1" -TotalMaxSeconds 14400 -SliceSeconds 600 -MaxDiskMb 2048 -MaxCpuPercent 85 -MinFreeRamMb 1024 -PushPreuves
+```
+- **Arrêt propre PC_FIXE** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+New-Item -ItemType File -Force -Path "$Harness\logs\autonomous_campaign_pc_fixe.stop" | Out-Null
 ```
 
 ---
@@ -197,6 +218,7 @@ $Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
 - `scripts/run_capitalisation.ps1`
 - `scripts/run_chantier_queue.ps1`
 - `scripts/run_maturity_campaign.ps1`
+- `scripts/run_pc_fixe_autonomous.ps1`
 - `scripts/sync_portable_to_bundle.ps1`
 
 <!-- AUTO_LAUNCHERS_INVENTORY_END -->
