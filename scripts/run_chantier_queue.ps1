@@ -3,11 +3,15 @@ param(
     [string]$Chantier = "Universal_World_Graph",
     [int]$MaxSeconds = 0,
     [int]$MaxDiskMb = 1024,
-    [string]$Root = $(Split-Path -Parent $PSScriptRoot),
+    [string]$Root = ",
     [string]$TargetBranch = "integration/capitalisation-scientifique",
     [string]$MachineProfile = "",
     [switch]$RebuildQueues
 )
+
+if ([string]::IsNullOrWhiteSpace($Root)) {
+    $Root = Split-Path -Parent $PSScriptRoot
+}
 $ErrorActionPreference = "Stop"
 $py = Join-Path $Root ".venv\Scripts\python.exe"
 if (!(Test-Path $py)) { $py = "python" }

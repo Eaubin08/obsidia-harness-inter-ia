@@ -4,9 +4,13 @@ param(
     [string]$Action,
     [int]$MaxSeconds = 3600,
     [int]$MaxDiskMb = 2048,
-    [string]$Root = $(Split-Path -Parent $PSScriptRoot),
+    [string]$Root = ",
     [string]$TargetBranch = "integration/capitalisation-scientifique"
 )
+
+if ([string]::IsNullOrWhiteSpace($Root)) {
+    $Root = Split-Path -Parent $PSScriptRoot
+}
 $ErrorActionPreference = "Stop"
 
 $env:BRODY_MUTATION = "FALSE"

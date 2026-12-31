@@ -5,13 +5,17 @@ param(
     [int]$MaxDiskMb = 2048,
     [int]$MaxCpuPercent = 85,
     [int]$MinFreeRamMb = 1024,
-    [string]$Root = $(Split-Path -Parent $PSScriptRoot),
+    [string]$Root = ",
     [string]$MachineProfile = "PC_FIXE",
     [string]$TargetBranch = "integration/capitalisation-scientifique",
     [switch]$BrodyOnly,
     [switch]$RebuildQueues,
     [switch]$PushPreuves
 )
+
+if ([string]::IsNullOrWhiteSpace($Root)) {
+    $Root = Split-Path -Parent $PSScriptRoot
+}
 $ErrorActionPreference = "Stop"
 
 if ($BrodyOnly) {

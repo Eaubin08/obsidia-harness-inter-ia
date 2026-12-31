@@ -5,10 +5,14 @@
     [int]$MaxDiskMb = 2048,
     [int]$MaxCpuPercent = 85,
     [int]$MinFreeRamMb = 1024,
-    [string]$Root = $(Split-Path -Parent $PSScriptRoot),
+    [string]$Root = ",
     [string]$TargetBranch = "integration/capitalisation-scientifique",
     [switch]$PushPreuves
 )
+
+if ([string]::IsNullOrWhiteSpace($Root)) {
+    $Root = Split-Path -Parent $PSScriptRoot
+}
 $ErrorActionPreference = "Stop"
 $logsDir = Join-Path $Root "logs"
 New-Item -ItemType Directory -Force -Path $logsDir | Out-Null

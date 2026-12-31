@@ -1,7 +1,11 @@
 ﻿param(
-    [string]$Root = $(Split-Path -Parent $PSScriptRoot),
+    [string]$Root = ",
     [string]$MachineId = "PC_PORTABLE"
 )
+
+if ([string]::IsNullOrWhiteSpace($Root)) {
+    $Root = Split-Path -Parent $PSScriptRoot
+}
 $ErrorActionPreference = "Stop"
 $py = Join-Path $Root ".venv\Scripts\python.exe"
 if (!(Test-Path $py)) { $py = "python" }

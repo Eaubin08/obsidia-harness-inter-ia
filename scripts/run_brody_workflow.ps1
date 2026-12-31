@@ -5,9 +5,13 @@ param(
     [int]$TotalMaxSeconds = 1800,
     [int]$SliceSeconds = 300,
     [int]$MaxDiskMb = 1024,
-    [string]$Root = $(Split-Path -Parent $PSScriptRoot),
+    [string]$Root = ",
     [string]$TargetBranch = "integration/capitalisation-scientifique"
 )
+
+if ([string]::IsNullOrWhiteSpace($Root)) {
+    $Root = Split-Path -Parent $PSScriptRoot
+}
 $ErrorActionPreference = "Stop"
 
 # Invariants stricts

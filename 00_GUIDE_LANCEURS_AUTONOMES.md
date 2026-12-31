@@ -182,6 +182,31 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_brody_
 
 ---
 
+### B quater. `scripts\run_op09_integral.ps1` *(Validé — HARNESS OPERATIONAL-09 : Exploitation patrimoniale intégrale, 0 LLM)*
+- **Point d'entrée unique (`$PSScriptRoot` corrigé, reprise persistante, 0 plafond patrimonial)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+
+# 1. Pilote court reproductible (5 sources, 50 lignes MERGE, 2 collectes natives, 60 s)
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action full -SourceBatch 5 -MergeBatch 50 -CollectFiles 2 -MaxSeconds 60
+
+# 2. Campagne longue autonome OP09 (4 heures, reprise incrémentale sur les 321 sources & 25 088 lignes MERGE)
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action full -SourceBatch 25 -MergeBatch 1000 -CollectFiles 10 -MaxSeconds 14400
+
+# 3. Commandes unitaires (découverte, analyse, résolution, collecte, qualification, statut, arrêt, reprise, publication)
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action discover -SourceBatch 25
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action analyze -MergeBatch 1000
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action resolve
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action collect -CollectFiles 10
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action qualify -MaxSeconds 1800
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action status
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action stop
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action resume -MaxSeconds 14400
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action publish
+```
+
+---
+
 ### C. `scripts\run_maturity_campaign.ps1` *(Soumis à préconditions)*
 - **Fonction exacte** : évalue les profils de maturité multidimensionnels et génère `115_REGISTRE_QUALIFICATIONS_OP07.json`, `116_CONTRAT_MATURITE_MULTIDIMENSIONNEL.json` et `118_CARTOGRAPHIE_ARCHITECTURALE_ET_PREUVES_MANQUANTES.md`.
 - **Paramètres** : `-Root`, `-MaxSeconds`, `-MaxDiskMb` *(défaut `256`)*, `-TargetBranch`.
@@ -300,6 +325,7 @@ $Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
 - `scripts/run_chantier_queue.ps1`
 - `scripts/run_maturity_campaign.ps1`
 - `scripts/run_op08_autonomous.ps1`
+- `scripts/run_op09_integral.ps1`
 - `scripts/run_pc_fixe_autonomous.ps1`
 - `scripts/sync_portable_to_bundle.ps1`
 
