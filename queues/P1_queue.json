@@ -1,12 +1,12 @@
 {
   "schema": "obsidia/qual-queue/1",
   "items": {
-    "P1-CONSOLIDATION-TMP-AND-CONVERGENCE": {
-      "qual_id": "P1-CONSOLIDATION-TMP-AND-CONVERGENCE",
+    "P1-ACTIVE-CAMPAIGN-PROTECTED": {
+      "qual_id": "P1-ACTIVE-CAMPAIGN-PROTECTED",
       "scope": "P1",
       "command": null,
       "cwd": "C:\\Users\\User\\OBSIDIA_CONSOLIDATION_P1_TMP",
-      "source_sha256": "p1_5004_unique",
+      "source_sha256": "p1_active_protected",
       "deps_hash": "default",
       "params_hash": "default",
       "priority": 95,
@@ -15,23 +15,11 @@
       "missing_dependencies": [],
       "existing_proof": null,
       "deferred": false,
-      "auto_repair_allowed": false,
-      "state": "EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
-    },
-    "P1-KIT-DEPLOYMENT-01": {
-      "qual_id": "P1-KIT-DEPLOYMENT-01",
-      "scope": "P1",
-      "command": null,
-      "cwd": "C:\\Users\\User\\Desktop\\P1_KIT_DEPLOYMENT_01",
-      "source_sha256": "p1_kit01",
-      "deps_hash": "default",
-      "params_hash": "default",
-      "priority": 85,
-      "authority_required": true,
-      "authority_granted": false,
-      "missing_dependencies": [],
-      "existing_proof": null,
-      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "OTHER_RUNS_INTERRUPTED=FALSE",
+        "KX108_MUTATION=FALSE"
+      ],
       "auto_repair_allowed": false,
       "state": "EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
     }

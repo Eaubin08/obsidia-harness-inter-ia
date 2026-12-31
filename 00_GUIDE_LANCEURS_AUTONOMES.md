@@ -1,0 +1,191 @@
+# 00 — GUIDE DES LANCEURS AUTONOMES DU HARNESS INTER-IA (0 LLM)
+
+> **Usage quotidien sans IA** : ce guide permet au fondateur d'exécuter, suivre, interrompre proprement, reprendre et capitaliser l'intégralité des campagnes du Harness depuis PowerShell, sans AGY, Codex ni Claude Code.  
+> **Portabilité Portable / Fixe** : tous les exemples utilisent `$env:USERPROFILE` afin de fonctionner quel que soit le nom d'utilisateur Windows.
+
+---
+
+## 1. Répartition physique réelle (Portable vs PC Fixe)
+
+| Machine | Périmètres disponibles localement | Statut / Règle |
+| :--- | :--- | :--- |
+| **PC Portable** | `Harness_Inter_IA` (runtime canonique), `P1` (chantier actif), `Universal_World_Graph` (principal), `Brody` (patrimoine historique / Noël local), `Obsidure` (sources locales `G575`), `Education` (`R00` partiel) | **Ne jamais interrompre `P1`**. Exécuter `Brody`, `Obsidure` et `Education` en **copie isolée** (`isolated_copy=true`). |
+| **PC Fixe** | `Brody` (chantier principal récent), `Education` & `World Physique` (patrimoines principaux), autres travaux scientifiques | Ne pas prétendre que le portable couvre le fixe ; les obligations PC fixe restent marquées `QUALIFICATION_DIFFERE` sur le portable. |
+
+---
+
+## 2. État des commandes : Validées vs Préconditions vs Indisponibles
+
+| Catégorie | Commandes / Lanceurs | Statut |
+| :--- | :--- | :--- |
+| **Opérationnelles validées** | `scripts\run_chantier_queue.ps1`, `scripts\run_all_autonomous.ps1`, `scripts\build_real_queues.py`, `scripts\update_launchers_guide.py`, `run_prequalification.py`, `harness_campaign.py` | **Prêtes à l'emploi** (0 LLM, reprise persistante). |
+| **Soumises à préconditions** | `scripts\run_maturity_campaign.ps1`, `scripts\run_capitalisation.ps1`, `scripts\sync_portable_to_bundle.ps1`, `scripts\restore_and_verify_fixed.ps1`, `qualification\run_wmi_observed.ps1` | Exigent un disque minimal, un bundle exporté, ou l'absence de conflit avec un run actif. |
+| **Indisponibles / Bloquées** | `P1_queue.json` (campagne active protégée), `EDU-PC-FIXE-PATRIMOINE-PRINCIPAL`, `BRODY-PC-FIXE-TRAVAUX-RECENTS`, `OBSIDURE-REMOTE-REPO-SYNC`, matériel GNSS passif & Lean `L-02/L-06` | Maintenues en `EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE`, `QUALIFICATION_DIFFERE` ou `DEPENDANCE_MANQUANTE`. |
+
+---
+
+## 3. Fiches détaillées des lanceurs PowerShell
+
+### A. `scripts\run_chantier_queue.ps1` *(Validé — Lanceur individuel ou ciblé par chantier)*
+- **Fonction exacte** : exécute la file persistante d'un chantier (ou de tous les chantiers autorisés), réutilise les preuves valides (`PREUVE_EXISTANTE_VALIDE`), isole les écritures si `isolated_copy=true`, sauvegarde après chaque test et capitalise dans le registre propre du chantier (`113_REGISTRE_CAPITALISATION_CHANTIERS.json` + `vendor\obsidia-preuves-integration\capitalisation\<Chantier>\`).
+- **Chantiers supportés** : `Universal_World_Graph`, `Brody`, `Obsidure`, `Education`, `Harness_Inter_IA`, `P1`, `ALL`.
+- **Préconditions / Dépendances** : `.venv\Scripts\python.exe` présent, file `queues\<Chantier>_queue.json` générée (`-RebuildQueues` la régénère).
+- **Paramètres** :
+  - `-Chantier` *(défaut `Universal_World_Graph`)*
+  - `-MaxSeconds` *(défaut `0` = sans limite)*
+  - `-MaxDiskMb` *(défaut `1024` Mo libres minimum)*
+  - `-Root` *(défaut automatique : racine du repo Harness)*
+  - `-TargetBranch` *(défaut `integration/capitalisation-scientifique`)*
+  - `-RebuildQueues` *(switch : reconstruit les files depuis les tests réels locaux)*
+- **Budgets** : disque libre `>= MaxDiskMb` ; durée bornée par `MaxSeconds` si `> 0` ; CPU/RAM gérés par `run_all_autonomous.ps1`.
+- **Commande prête à copier-coller (exemple Portable & Fixe)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_chantier_queue.ps1" -Chantier Universal_World_Graph -MaxSeconds 1800 -MaxDiskMb 1024
+```
+- **Reconstruire les files réelles (après ajout de tests sur Portable ou Fixe)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_chantier_queue.ps1" -Chantier Universal_World_Graph -MaxSeconds 60 -RebuildQueues
+```
+
+---
+
+### B. `scripts\run_all_autonomous.ps1` *(Validé — Campagne cumulative multi-heures sans LLM)*
+- **Fonction exacte** : enchaîne les campagnes par tranches (`-SliceSeconds`) sur les chantiers locaux autorisés (`Universal_World_Graph`, `Brody`, `Obsidure`, `Education`), respecte la priorité aux processus déjà actifs (pause si CPU > `-MaxCpuPercent` ou RAM libre < `-MinFreeRamMb`), écrit un rapport périodique, et pousse uniquement vers `integration/capitalisation-scientifique` si `-PushPreuves` est activé.
+- **Préconditions / Dépendances** : files `queues\*_queue.json` présentes ; aucun verrou bloquant.
+- **Paramètres** :
+  - `-Chantiers` *(défaut `@("Universal_World_Graph","Brody","Obsidure","Education")`)*
+  - `-SliceSeconds` *(défaut `600` s par tranche et par chantier)*
+  - `-TotalMaxSeconds` *(défaut `14400` s = 4 heures)*
+  - `-MaxDiskMb` *(défaut `2048` Mo libres minimum)*
+  - `-MaxCpuPercent` *(défaut `85` %)*
+  - `-MinFreeRamMb` *(défaut `1024` Mo libres minimum)*
+  - `-TargetBranch` *(défaut `integration/capitalisation-scientifique`)*
+  - `-PushPreuves` *(switch : commit/fetch/merge/push sur la branche autorisée d'Obsidia Preuves)*
+- **Commande cumulative prête à copier-coller (4 heures, autonome, hors session IA)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_all_autonomous.ps1" -TotalMaxSeconds 14400 -SliceSeconds 600 -MaxDiskMb 2048 -MaxCpuPercent 85 -MinFreeRamMb 1024 -PushPreuves
+```
+- **Suivi de l'avancement (dans un second terminal PowerShell)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+Get-Content "$Harness\logs\autonomous_campaign_report.json" -Tail 40
+Get-Content "$Harness\logs\queue_status_Universal_World_Graph.json"
+```
+- **Reprise après interruption** : relancer exactement la même commande ; tous les tests déjà passés ont l'état `PREUVE_EXISTANTE_VALIDE` dans `queues\*_queue.json` et sont réutilisés sans ré-exécution.
+- **Arrêt propre sans interrompre P1 ou Brody** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+New-Item -ItemType File -Force -Path "$Harness\logs\autonomous_campaign.stop" | Out-Null
+```
+
+---
+
+### C. `scripts\run_maturity_campaign.ps1` *(Soumis à préconditions)*
+- **Fonction exacte** : évalue les profils de maturité multidimensionnels et génère `115_REGISTRE_QUALIFICATIONS_OP07.json`, `116_CONTRAT_MATURITE_MULTIDIMENSIONNEL.json` et `118_CARTOGRAPHIE_ARCHITECTURALE_ET_PREUVES_MANQUANTES.md`.
+- **Paramètres** : `-Root`, `-MaxSeconds`, `-MaxDiskMb` *(défaut `256`)*, `-TargetBranch`.
+- **Commande** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_maturity_campaign.ps1" -Root "$Harness" -MaxSeconds 1800 -MaxDiskMb 512
+```
+
+---
+
+### D. `scripts\run_capitalisation.ps1` *(Soumis à préconditions)*
+- **Fonction exacte** : vérifie la cohérence du contrat `CONTRAT_CAPITALISATION_V1.json` entre `obsidia-tooling` et `obsidia-preuves`, puis enregistre un checkpoint dans `113_REGISTRE_CAPITALISATION_CHANTIERS.json`.
+- **Paramètres** : `-Root`, `-TargetBranch`.
+- **Commande** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_capitalisation.ps1" -Root "$Harness"
+```
+
+---
+
+### E. `scripts\sync_portable_to_bundle.ps1` et `scripts\restore_and_verify_fixed.ps1` *(Continuité Portable ↔ Fixe — Soumis à préconditions)*
+- **Fonction exacte** :
+  - `sync_portable_to_bundle.ps1` : exporte un bundle transportable vérifié par SHA-256 sans secrets ni `.venv`.
+  - `restore_and_verify_fixed.ps1` : restaure le bundle sur le PC fixe, crée un `.venv` isolé, installe `obsidia-tooling` (`integration/harness-lots01-14`) et déclare dynamiquement le profil machine.
+- **Commandes (Portable puis PC Fixe)** :
+```powershell
+# 1. Sur le Portable (export vers un dossier ou clé USB)
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\sync_portable_to_bundle.ps1" -SourceRoot "$Harness" -BundleDir "$env:TEMP\harness_portable_bundle"
+
+# 2. Sur le PC Fixe (restauration et déclaration machine)
+$Target = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_FIXE"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\restore_and_verify_fixed.ps1" -BundleDir "D:\harness_portable_bundle" -TargetRoot "$Target"
+```
+
+---
+
+### F. `qualification\run_wmi_observed.ps1` *(Soumis à préconditions — Observation WMI LOT10)*
+- **Fonction exacte** : observe les créations de processus `Win32_Process` via WMI pendant la validation `DEF06-R` et génère `qualification\wmi_observation_proof.json`.
+- **Commande** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\qualification\run_wmi_observed.ps1"
+```
+
+---
+
+### G. Qualification cumulative du Harness et actualisation de Tooling *(Validées)*
+- **Qualification cumulative `142/142` du Harness (`run_prequalification.py`)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+& "$Harness\.venv\Scripts\python.exe" -B "$Harness\run_prequalification.py" --max-seconds 1800
+```
+- **Actualiser `obsidia-tooling` dans l'environnement local (sans toucher au Python global)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+& "$Harness\.venv\Scripts\pip.exe" install --no-deps --upgrade "git+https://github.com/Eaubin08/obsidia-tooling.git@integration/harness-lots01-14"
+```
+- **Actualiser ce guide et sa copie Bureau après ajout/modification de lanceurs** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+& "$Harness\.venv\Scripts\python.exe" -B "$Harness\scripts\update_launchers_guide.py"
+```
+
+---
+
+## 4. Localisation des résultats, preuves et checkpoints
+- **Files persistantes** : `queues\<Chantier>_queue.json`
+- **Registre cumulatif local** : `113_REGISTRE_CAPITALISATION_CHANTIERS.json`
+- **Rapports de campagne et statuts** : `logs\autonomous_campaign_report.json`, `logs\queue_status_<Chantier>.json`
+- **Preuves publiables (`obsidia-preuves`)** : `vendor\obsidia-preuves-integration\capitalisation\<Chantier>\` (`checkpoints_cumulatifs.json`, `CP_*.md`, `FICHE_SCIENTIFIQUE.md`)
+- **Guide miroir Bureau** : `$env:USERPROFILE\Desktop\00_GUIDE_LANCEURS_AUTONOMES.md`
+
+---
+
+## 5. Publication GitHub autorisée (sans force-push ni push direct sur `main` Tooling/Preuves)
+- **`obsidia-tooling`** : branche `integration/harness-lots01-14` uniquement.
+- **`obsidia-preuves`** : branche `integration/capitalisation-scientifique` uniquement.
+- **`obsidia-harness-inter-ia`** : branche `main` (distribution canonique du Harness).
+
+---
+
+## 6. Erreurs fréquentes et solutions
+
+| Symptôme | Cause probable | Solution immédiate |
+| :--- | :--- | :--- |
+| `Espace disque insuffisant` | Disque libre < `-MaxDiskMb` | Libérer de l'espace ou baisser `-MaxDiskMb` (ex. `512`). |
+| `executed=0` / `TEST_ABSENT` | File non régénérée ou tests absents sur cette machine | Lancer avec `-RebuildQueues` ; si les sources sont sur le PC fixe, le statut `QUALIFICATION_DIFFERE` est normal. |
+| `ModuleNotFoundError: obsidia_tooling` | Python global utilisé au lieu du `.venv` du Harness | Utiliser `$Harness\.venv\Scripts\python.exe`. |
+| `EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE` sur `P1` | Campagne P1 active protégée | Comportement normal (`OTHER_RUNS_INTERRUPTED=FALSE`) ; ne pas forcer avant clôture de P1. |
+
+<!-- AUTO_LAUNCHERS_INVENTORY_START -->
+
+## 7. Inventaire automatique des scripts PowerShell détectés
+
+- `qualification/run_wmi_observed.ps1`
+- `scripts/restore_and_verify_fixed.ps1`
+- `scripts/run_all_autonomous.ps1`
+- `scripts/run_capitalisation.ps1`
+- `scripts/run_chantier_queue.ps1`
+- `scripts/run_maturity_campaign.ps1`
+- `scripts/sync_portable_to_bundle.ps1`
+
+<!-- AUTO_LAUNCHERS_INVENTORY_END -->

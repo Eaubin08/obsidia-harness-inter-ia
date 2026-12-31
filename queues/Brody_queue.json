@@ -1,22 +1,248 @@
 {
   "schema": "obsidia/qual-queue/1",
   "items": {
-    "BRODY-MULTI-SOURCES-1645-TESTS": {
-      "qual_id": "BRODY-MULTI-SOURCES-1645-TESTS",
+    "BRODY-LOCAL-001-test_obsidia_governance_routes": {
+      "qual_id": "BRODY-LOCAL-001-test_obsidia_governance_routes",
       "scope": "Brody",
-      "command": null,
+      "command": [
+        "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "apps\\openjarvis_obsidia_bridge\\tests\\server\\test_obsidia_governance_routes.py"
+      ],
       "cwd": "C:\\Users\\User\\Desktop\\BRODY_X138",
-      "source_sha256": "brody_15634_unique",
+      "source_sha256": "ef7a20d8f19a9f41",
       "deps_hash": "default",
       "params_hash": "default",
-      "priority": 90,
-      "authority_required": true,
-      "authority_granted": false,
+      "priority": 80,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": {
+        "passed": false,
+        "returncode": 2,
+        "source_sha256": "ef7a20d8f19a9f41",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": true,
+        "executed_at": "2026-12-31T06:32:09+00:00",
+        "raw_stdout_sha256": "45ad3fe47ad7ecb383548587e692cc70288da4fa69247f8237e2f077f683e741",
+        "stdout_tail": "py:6: in <module>\n    from openjarvis.server import (\nE   ModuleNotFoundError: No module named 'openjarvis'\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\..\\Desktop\\BRODY_X138\\apps\\openjarvis_obsidia_bridge\\tests\\server\\test_obsidia_governance_routes.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 1.19s\n",
+        "stderr_tail": ""
+      },
+      "deferred": false,
+      "isolated_copy": true,
+      "preconditions": [
+        "isolated_copy",
+        "BRODY_MUTATION=FALSE"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_ECHOUE"
+    },
+    "BRODY-LOCAL-002-test_obsidia_governed_model_surface_lock": {
+      "qual_id": "BRODY-LOCAL-002-test_obsidia_governed_model_surface_lock",
+      "scope": "Brody",
+      "command": [
+        "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "apps\\openjarvis_obsidia_bridge\\tests\\test_obsidia_governed_model_surface_lock.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\BRODY_X138",
+      "source_sha256": "9023786e7a167a71",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 80,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": {
+        "passed": false,
+        "returncode": 2,
+        "source_sha256": "9023786e7a167a71",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": true,
+        "executed_at": "2026-12-31T06:32:12+00:00",
+        "raw_stdout_sha256": "5258621e2da6ae43cfca3b3e7a17ea761a478e5cb768c564f2125e0e75cdf8da",
+        "stdout_tail": "module>\n    from openjarvis.server.routes import (\nE   ModuleNotFoundError: No module named 'openjarvis'\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\..\\Desktop\\BRODY_X138\\apps\\openjarvis_obsidia_bridge\\tests\\test_obsidia_governed_model_surface_lock.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.29s\n",
+        "stderr_tail": ""
+      },
+      "deferred": false,
+      "isolated_copy": true,
+      "preconditions": [
+        "isolated_copy",
+        "BRODY_MUTATION=FALSE"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_ECHOUE"
+    },
+    "BRODY-LOCAL-003-test_obsidia_governed_stream_route": {
+      "qual_id": "BRODY-LOCAL-003-test_obsidia_governed_stream_route",
+      "scope": "Brody",
+      "command": [
+        "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "apps\\openjarvis_obsidia_bridge\\tests\\test_obsidia_governed_stream_route.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\BRODY_X138",
+      "source_sha256": "6b9d48fe8b5ee722",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 80,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": {
+        "passed": false,
+        "returncode": 2,
+        "source_sha256": "6b9d48fe8b5ee722",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": true,
+        "executed_at": "2026-12-31T06:32:15+00:00",
+        "raw_stdout_sha256": "18cd81c05dc4cbb344287722a4f28b2cf8b819b3ff098c31fa56f705ba396c9e",
+        "stdout_tail": ":6: in <module>\n    from openjarvis.server import routes\nE   ModuleNotFoundError: No module named 'openjarvis'\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\..\\Desktop\\BRODY_X138\\apps\\openjarvis_obsidia_bridge\\tests\\test_obsidia_governed_stream_route.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.44s\n",
+        "stderr_tail": ""
+      },
+      "deferred": false,
+      "isolated_copy": true,
+      "preconditions": [
+        "isolated_copy",
+        "BRODY_MUTATION=FALSE"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_ECHOUE"
+    },
+    "BRODY-LOCAL-004-test_obsidia_governed_ui_boundary": {
+      "qual_id": "BRODY-LOCAL-004-test_obsidia_governed_ui_boundary",
+      "scope": "Brody",
+      "command": [
+        "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "apps\\openjarvis_obsidia_bridge\\tests\\test_obsidia_governed_ui_boundary.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\BRODY_X138",
+      "source_sha256": "9933e91f7b4a7956",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 80,
+      "authority_required": false,
+      "authority_granted": true,
       "missing_dependencies": [],
       "existing_proof": null,
       "deferred": false,
+      "isolated_copy": true,
+      "preconditions": [
+        "isolated_copy",
+        "BRODY_MUTATION=FALSE"
+      ],
       "auto_repair_allowed": false,
-      "state": "EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "BRODY-LOCAL-005-test_vector_generator": {
+      "qual_id": "BRODY-LOCAL-005-test_vector_generator",
+      "scope": "Brody",
+      "command": [
+        "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "combinatorial_coverage_layer\\test_vector_generator.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\BRODY_X138",
+      "source_sha256": "04da40d95dc4f1a1",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 80,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": true,
+      "preconditions": [
+        "isolated_copy",
+        "BRODY_MUTATION=FALSE"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "BRODY-LOCAL-006-stress_test_gps_spoofing": {
+      "qual_id": "BRODY-LOCAL-006-stress_test_gps_spoofing",
+      "scope": "Brody",
+      "command": [
+        "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\stress_test_gps_spoofing.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\BRODY_X138",
+      "source_sha256": "8fdca68eb74e4cc1",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 80,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": true,
+      "preconditions": [
+        "isolated_copy",
+        "BRODY_MUTATION=FALSE"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "BRODY-PC-FIXE-TRAVAUX-RECENTS": {
+      "qual_id": "BRODY-PC-FIXE-TRAVAUX-RECENTS",
+      "scope": "Brody",
+      "command": null,
+      "cwd": null,
+      "source_sha256": "pc_fixe_brody_recent",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 10,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [
+        "PC_FIXE_BRODY_PRINCIPAL_RECENT"
+      ],
+      "existing_proof": null,
+      "deferred": true,
+      "isolated_copy": false,
+      "preconditions": [],
+      "auto_repair_allowed": false,
+      "state": "DEPENDANCE_MANQUANTE"
     }
   },
   "missing_proof_obligations": []

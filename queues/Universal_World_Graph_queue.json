@@ -1,22 +1,4421 @@
 {
   "schema": "obsidia/qual-queue/1",
   "items": {
-    "UWG-SRC-AND-ARCHIVES-148-TESTS": {
-      "qual_id": "UWG-SRC-AND-ARCHIVES-148-TESTS",
+    "UWG-001-test_acquisition_charset_recovery": {
+      "qual_id": "UWG-001-test_acquisition_charset_recovery",
       "scope": "Universal_World_Graph",
-      "command": null,
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_acquisition_charset_recovery.py"
+      ],
       "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
-      "source_sha256": "uwg_2900_unique",
+      "source_sha256": "3a1397dafcee762e",
       "deps_hash": "default",
       "params_hash": "default",
-      "priority": 85,
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "3a1397dafcee762e",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:31:03+00:00",
+        "raw_stdout_sha256": "2132f781fd09c4d032290bbe2ac096ba7335a9eb5ac19ffde8bd10a3ae2045f5",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 0.23s\n",
+        "stderr_tail": ""
+      },
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "PREUVE_EXISTANTE_VALIDE"
+    },
+    "UWG-002-test_activation_v146": {
+      "qual_id": "UWG-002-test_activation_v146",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_activation_v146.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "7e3fcf9465d6dac1",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "7e3fcf9465d6dac1",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:31:09+00:00",
+        "raw_stdout_sha256": "1e5bb53ea70a80a8259932d2d8bab22fa3a1a5b79c73ea6ae9a0cb2b01ed8db4",
+        "stdout_tail": "..........                                                               [100%]\n10 passed in 5.14s\n",
+        "stderr_tail": ""
+      },
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "PREUVE_EXISTANTE_VALIDE"
+    },
+    "UWG-003-test_active_knowledge_connection_v042": {
+      "qual_id": "UWG-003-test_active_knowledge_connection_v042",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_active_knowledge_connection_v042.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "e309f7b466060ba9",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "e309f7b466060ba9",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:31:28+00:00",
+        "raw_stdout_sha256": "ad1e75a7907a18435b5cd954ed4174e2c3ae7fa710260a32ecf1755cb1503b56",
+        "stdout_tail": ".....                                                                    [100%]\n5 passed in 17.84s\n",
+        "stderr_tail": ""
+      },
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "PREUVE_EXISTANTE_VALIDE"
+    },
+    "UWG-004-test_advanced_expansion_v037": {
+      "qual_id": "UWG-004-test_advanced_expansion_v037",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_advanced_expansion_v037.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "5e8b9cf8db823146",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
       "existing_proof": null,
-      "deferred": true,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
       "auto_repair_allowed": false,
-      "state": "TEST_ABSENT"
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-005-test_arbres34_native_anchor_v124": {
+      "qual_id": "UWG-005-test_arbres34_native_anchor_v124",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_arbres34_native_anchor_v124.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "cb7f52f8e947dd04",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-006-test_auto_acquisition_v130": {
+      "qual_id": "UWG-006-test_auto_acquisition_v130",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_auto_acquisition_v130.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "7a7ebb883bb7a961",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-007-test_autonomous_acquisition_v132": {
+      "qual_id": "UWG-007-test_autonomous_acquisition_v132",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_autonomous_acquisition_v132.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "48b4d2dd85cae401",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-008-test_autonomous_growth_v134": {
+      "qual_id": "UWG-008-test_autonomous_growth_v134",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_autonomous_growth_v134.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "0a1ac78f6fe622d1",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-009-test_autonomous_service_v135": {
+      "qual_id": "UWG-009-test_autonomous_service_v135",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_autonomous_service_v135.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "14a15b503d3e15c2",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-010-test_blind_eval_v126_1": {
+      "qual_id": "UWG-010-test_blind_eval_v126_1",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_blind_eval_v126_1.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "be53d345382d7f81",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-011-test_brody_mega11_bridge_v127": {
+      "qual_id": "UWG-011-test_brody_mega11_bridge_v127",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_brody_mega11_bridge_v127.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "0c70436a6b7b1fc7",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-012-test_campaign_lifecycle_v147_2": {
+      "qual_id": "UWG-012-test_campaign_lifecycle_v147_2",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_campaign_lifecycle_v147_2.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "f48d431db0952866",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-013-test_canonical_unification_v086": {
+      "qual_id": "UWG-013-test_canonical_unification_v086",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_canonical_unification_v086.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "ece9c967c6b947b5",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-014-test_cognitive_exploitation_v128": {
+      "qual_id": "UWG-014-test_cognitive_exploitation_v128",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_cognitive_exploitation_v128.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "6ac02f5ef92fe41e",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-015-test_cognitive_spreading_v133": {
+      "qual_id": "UWG-015-test_cognitive_spreading_v133",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_cognitive_spreading_v133.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "6af69f1191de3138",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-016-test_combinatorial_exploitation_v070": {
+      "qual_id": "UWG-016-test_combinatorial_exploitation_v070",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_combinatorial_exploitation_v070.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "da0c3489fbd94e49",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-017-test_combinatorial_synthesis_v078": {
+      "qual_id": "UWG-017-test_combinatorial_synthesis_v078",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_combinatorial_synthesis_v078.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "3767adc1a99e2d3d",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-018-test_consolidation_v139": {
+      "qual_id": "UWG-018-test_consolidation_v139",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_consolidation_v139.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "66b6225f8259c8a5",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-019-test_consumer_facade_v098": {
+      "qual_id": "UWG-019-test_consumer_facade_v098",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_consumer_facade_v098.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "a591238ea34bfa0f",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-020-test_consumer_integration_v100": {
+      "qual_id": "UWG-020-test_consumer_integration_v100",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_consumer_integration_v100.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "301f7665cb8b6102",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-021-test_continuous_activation_v072": {
+      "qual_id": "UWG-021-test_continuous_activation_v072",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_continuous_activation_v072.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "2a45046893a9adfa",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-022-test_continuous_retroactive_v138": {
+      "qual_id": "UWG-022-test_continuous_retroactive_v138",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_continuous_retroactive_v138.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "7a39e44200fa2423",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-023-test_correlation_v147": {
+      "qual_id": "UWG-023-test_correlation_v147",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_correlation_v147.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "33ee1d90b238422d",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-024-test_deep_exploitation_v071": {
+      "qual_id": "UWG-024-test_deep_exploitation_v071",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_deep_exploitation_v071.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "71e56230107dbb46",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-025-test_deep_learning_v148": {
+      "qual_id": "UWG-025-test_deep_learning_v148",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_deep_learning_v148.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "7fa5c6d990aa2d23",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-026-test_deep_structural_v081": {
+      "qual_id": "UWG-026-test_deep_structural_v081",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_deep_structural_v081.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "1bb2e146dc0c33f6",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-027-test_deepening_v143": {
+      "qual_id": "UWG-027-test_deepening_v143",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_deepening_v143.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "da5a4560944a3db2",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-028-test_derived_networks_v079": {
+      "qual_id": "UWG-028-test_derived_networks_v079",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_derived_networks_v079.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "4908568e197ca590",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-029-test_discoveries_enrichment_v107": {
+      "qual_id": "UWG-029-test_discoveries_enrichment_v107",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_discoveries_enrichment_v107.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "349a95cc8862a49b",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-030-test_dynamic_exploration_v012": {
+      "qual_id": "UWG-030-test_dynamic_exploration_v012",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_dynamic_exploration_v012.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "8e199e81e6810993",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-031-test_explanatory_synthesis_v092": {
+      "qual_id": "UWG-031-test_explanatory_synthesis_v092",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_explanatory_synthesis_v092.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "78a6975cf2868273",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-032-test_explorer_v122": {
+      "qual_id": "UWG-032-test_explorer_v122",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_explorer_v122.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "3e2160578986f144",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-033-test_extension_v145": {
+      "qual_id": "UWG-033-test_extension_v145",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_extension_v145.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "fe6a1e195566ee99",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-034-test_fast_query_exec_v101": {
+      "qual_id": "UWG-034-test_fast_query_exec_v101",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_fast_query_exec_v101.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "6e6061b3d59bbb28",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-035-test_frieze_and_consumer_v108_v109": {
+      "qual_id": "UWG-035-test_frieze_and_consumer_v108_v109",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_frieze_and_consumer_v108_v109.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "1a52fcbe40589aae",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-036-test_fts5_sync_readonly_v102": {
+      "qual_id": "UWG-036-test_fts5_sync_readonly_v102",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_fts5_sync_readonly_v102.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "f98db98a4889642c",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-037-test_generic_exploitation_v097": {
+      "qual_id": "UWG-037-test_generic_exploitation_v097",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_generic_exploitation_v097.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "f2dddc274bbed8f9",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-038-test_generic_transformation_engine_v129": {
+      "qual_id": "UWG-038-test_generic_transformation_engine_v129",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_generic_transformation_engine_v129.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "7c2ad7dd679f4a04",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-039-test_gpu_compute_v123": {
+      "qual_id": "UWG-039-test_gpu_compute_v123",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_gpu_compute_v123.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "26d4a5aa5297eec6",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-040-test_improvement_loop_v103": {
+      "qual_id": "UWG-040-test_improvement_loop_v103",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_improvement_loop_v103.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "4af2053367163a97",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-041-test_integral_activation_v088": {
+      "qual_id": "UWG-041-test_integral_activation_v088",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_integral_activation_v088.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "c1842591f1ad5f69",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-042-test_integral_combinatorial_v090": {
+      "qual_id": "UWG-042-test_integral_combinatorial_v090",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_integral_combinatorial_v090.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "e82068f44f3fc50f",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-043-test_integral_convergence_v080": {
+      "qual_id": "UWG-043-test_integral_convergence_v080",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_integral_convergence_v080.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "97908c2da5358937",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-044-test_integral_patrimony_v094": {
+      "qual_id": "UWG-044-test_integral_patrimony_v094",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_integral_patrimony_v094.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "29eb82d8eff31c96",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-045-test_intellectual_densification_v069": {
+      "qual_id": "UWG-045-test_intellectual_densification_v069",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_intellectual_densification_v069.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "6224b59c2d39a731",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-046-test_interactive_explorer_v112": {
+      "qual_id": "UWG-046-test_interactive_explorer_v112",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_interactive_explorer_v112.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "e04f760e6e5021b2",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-047-test_interoperability_combinatorial_v076": {
+      "qual_id": "UWG-047-test_interoperability_combinatorial_v076",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_interoperability_combinatorial_v076.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "e7eef17877d28013",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-048-test_knowledge_maps_cytoscape_v114": {
+      "qual_id": "UWG-048-test_knowledge_maps_cytoscape_v114",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_knowledge_maps_cytoscape_v114.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "97d1921dcbd16c78",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-049-test_large_scale_exploitation_v065": {
+      "qual_id": "UWG-049-test_large_scale_exploitation_v065",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_large_scale_exploitation_v065.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "92e27a3bea917bf8",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-050-test_learning_workspace_v137": {
+      "qual_id": "UWG-050-test_learning_workspace_v137",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_learning_workspace_v137.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "2e4253ba0dbb64b4",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-051-test_massive_convergence_v089": {
+      "qual_id": "UWG-051-test_massive_convergence_v089",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_massive_convergence_v089.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "02ab6d97349f2ad8",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-052-test_massive_recursive_v067": {
+      "qual_id": "UWG-052-test_massive_recursive_v067",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_massive_recursive_v067.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "27b761479f8ed52e",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-053-test_massive_spreading_v126": {
+      "qual_id": "UWG-053-test_massive_spreading_v126",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_massive_spreading_v126.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "71248139b67d1974",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-054-test_math_spectral_v082": {
+      "qual_id": "UWG-054-test_math_spectral_v082",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_math_spectral_v082.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "ede045ff6712f731",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-055-test_memory_activation_v011": {
+      "qual_id": "UWG-055-test_memory_activation_v011",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_memory_activation_v011.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "b2810e14c7689dbb",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-056-test_multidim_relational_v068": {
+      "qual_id": "UWG-056-test_multidim_relational_v068",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_multidim_relational_v068.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "1e95ce1b8adad5e9",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-057-test_multidimensional_spreading_v125": {
+      "qual_id": "UWG-057-test_multidimensional_spreading_v125",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_multidimensional_spreading_v125.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "44805991bcf418b5",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-058-test_multirepresentational_v085": {
+      "qual_id": "UWG-058-test_multirepresentational_v085",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_multirepresentational_v085.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "0645552d8b110656",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-059-test_multiscale_fractal_v084": {
+      "qual_id": "UWG-059-test_multiscale_fractal_v084",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_multiscale_fractal_v084.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "a64d15bce9efef19",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-060-test_native_memory_v010": {
+      "qual_id": "UWG-060-test_native_memory_v010",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_native_memory_v010.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "f16bdd035c34e2a8",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-061-test_notifications_v142": {
+      "qual_id": "UWG-061-test_notifications_v142",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_notifications_v142.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "e1d7b73e600ef771",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-062-test_obsidia_native_bridge_v120": {
+      "qual_id": "UWG-062-test_obsidia_native_bridge_v120",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_obsidia_native_bridge_v120.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "19c75e857bc3a685",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-063-test_operational_convergence_v093": {
+      "qual_id": "UWG-063-test_operational_convergence_v093",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_operational_convergence_v093.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "95d3f03215ca80ea",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-064-test_patrimony_audit_tree34_v115": {
+      "qual_id": "UWG-064-test_patrimony_audit_tree34_v115",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_patrimony_audit_tree34_v115.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "aeba2bb1ef8ebbce",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-065-test_patrimony_pilot_v136": {
+      "qual_id": "UWG-065-test_patrimony_pilot_v136",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_patrimony_pilot_v136.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "a57582a3a66215d4",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-066-test_problem_exploitation_v073": {
+      "qual_id": "UWG-066-test_problem_exploitation_v073",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_problem_exploitation_v073.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "2c9d092adbb6a6f5",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-067-test_qualification_v140": {
+      "qual_id": "UWG-067-test_qualification_v140",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_qualification_v140.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "1e9424556ba77621",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-068-test_readonly_consumer_activation_v110": {
+      "qual_id": "UWG-068-test_readonly_consumer_activation_v110",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_readonly_consumer_activation_v110.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "5a05993bb1b849ea",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-069-test_readonly_ui_v111": {
+      "qual_id": "UWG-069-test_readonly_ui_v111",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_readonly_ui_v111.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "a55dd59837fab407",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-070-test_recovered_convergence_v087": {
+      "qual_id": "UWG-070-test_recovered_convergence_v087",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_recovered_convergence_v087.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "75b5452d79aa2474",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-071-test_recursive_transformation_v066": {
+      "qual_id": "UWG-071-test_recursive_transformation_v066",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_recursive_transformation_v066.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "be60c7dff67ba914",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-072-test_reference_confrontation_v104": {
+      "qual_id": "UWG-072-test_reference_confrontation_v104",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_reference_confrontation_v104.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "f6db2113daad053c",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-073-test_runtime": {
+      "qual_id": "UWG-073-test_runtime",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_runtime.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "9a35f5bc52d22fcb",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-074-test_semantic_acquisition_v131": {
+      "qual_id": "UWG-074-test_semantic_acquisition_v131",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_semantic_acquisition_v131.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "a2afbb032371e67f",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-075-test_semantic_network_v091": {
+      "qual_id": "UWG-075-test_semantic_network_v091",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_semantic_network_v091.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "e93eb55008667b9c",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-076-test_semantic_qualification_v119": {
+      "qual_id": "UWG-076-test_semantic_qualification_v119",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_semantic_qualification_v119.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "d6048896c9bbd44e",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-077-test_semantic_specialization_v077": {
+      "qual_id": "UWG-077-test_semantic_specialization_v077",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_semantic_specialization_v077.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "8b8243f1960a5fd9",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-078-test_semantic_v144": {
+      "qual_id": "UWG-078-test_semantic_v144",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_semantic_v144.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "cf1159914caf2560",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-079-test_structural_discovery_v083": {
+      "qual_id": "UWG-079-test_structural_discovery_v083",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_structural_discovery_v083.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "369795131af707f2",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-080-test_structural_generalization_v095": {
+      "qual_id": "UWG-080-test_structural_generalization_v095",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_structural_generalization_v095.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "02eb6a23fefad168",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-081-test_structural_patrimony_v096": {
+      "qual_id": "UWG-081-test_structural_patrimony_v096",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_structural_patrimony_v096.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "eb308255cd9d0d93",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-082-test_tech_ai_geopolitics_v106": {
+      "qual_id": "UWG-082-test_tech_ai_geopolitics_v106",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_tech_ai_geopolitics_v106.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "6f89462920674f30",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-083-test_transfer_v146": {
+      "qual_id": "UWG-083-test_transfer_v146",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_transfer_v146.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "aa642d0795abb683",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-084-test_transformation_networks_v064": {
+      "qual_id": "UWG-084-test_transformation_networks_v064",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_transformation_networks_v064.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "97881bb04cf2ab24",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-085-test_tree34_anti_ouroboros_v117": {
+      "qual_id": "UWG-085-test_tree34_anti_ouroboros_v117",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_tree34_anti_ouroboros_v117.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "d57fbd0376ea7e56",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-086-test_tree34_backbone_v116": {
+      "qual_id": "UWG-086-test_tree34_backbone_v116",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_tree34_backbone_v116.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "86a360a95bbe61df",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-087-test_tree34_taxonomy_v118": {
+      "qual_id": "UWG-087-test_tree34_taxonomy_v118",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_tree34_taxonomy_v118.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "95db86afa9c87b8a",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-088-test_tree_science_v141": {
+      "qual_id": "UWG-088-test_tree_science_v141",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_tree_science_v141.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "850f1fb76e9e8151",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-089-test_ui_tree34_v121": {
+      "qual_id": "UWG-089-test_ui_tree34_v121",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_ui_tree34_v121.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "56dbbe7ac7e50d34",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-090-test_universal_activation_v063": {
+      "qual_id": "UWG-090-test_universal_activation_v063",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_activation_v063.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "d2f7b4aa84331b83",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-091-test_universal_canonical_v057": {
+      "qual_id": "UWG-091-test_universal_canonical_v057",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_canonical_v057.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "4a10b292c866cd6f",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-092-test_universal_closure_v039": {
+      "qual_id": "UWG-092-test_universal_closure_v039",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_closure_v039.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "6a86e3e6e39d0ab6",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-093-test_universal_combinatorial_v056": {
+      "qual_id": "UWG-093-test_universal_combinatorial_v056",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_combinatorial_v056.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "d77ab9123634f262",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-094-test_universal_composition_v054": {
+      "qual_id": "UWG-094-test_universal_composition_v054",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_composition_v054.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "2a9594622a080ec2",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-095-test_universal_consolidation_v051": {
+      "qual_id": "UWG-095-test_universal_consolidation_v051",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_consolidation_v051.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "b7441f8b097cb42f",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-096-test_universal_construction_v046": {
+      "qual_id": "UWG-096-test_universal_construction_v046",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_construction_v046.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "52c3b89a1d480fed",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-097-test_universal_convergence_v040": {
+      "qual_id": "UWG-097-test_universal_convergence_v040",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_convergence_v040.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "3ccabe82a6e0137d",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-098-test_universal_convergence_v043": {
+      "qual_id": "UWG-098-test_universal_convergence_v043",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_convergence_v043.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "376f9ed038bf194c",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-099-test_universal_convergence_v075": {
+      "qual_id": "UWG-099-test_universal_convergence_v075",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_convergence_v075.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "d5bb2b6c2f3b825c",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-100-test_universal_crystallization_v060": {
+      "qual_id": "UWG-100-test_universal_crystallization_v060",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_crystallization_v060.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "2ef43460ad851b83",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-101-test_universal_deepening_v038": {
+      "qual_id": "UWG-101-test_universal_deepening_v038",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_deepening_v038.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "b1820132a6542016",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-102-test_universal_deepening_v044": {
+      "qual_id": "UWG-102-test_universal_deepening_v044",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_deepening_v044.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "76069348a78e9197",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-103-test_universal_differential_v055": {
+      "qual_id": "UWG-103-test_universal_differential_v055",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_differential_v055.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "89e18b69863360fb",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-104-test_universal_expansion_v045": {
+      "qual_id": "UWG-104-test_universal_expansion_v045",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_expansion_v045.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "7d2b96f31475776b",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-105-test_universal_expansion_v047": {
+      "qual_id": "UWG-105-test_universal_expansion_v047",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_expansion_v047.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "255d3a510edd22ee",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-106-test_universal_expansion_v049": {
+      "qual_id": "UWG-106-test_universal_expansion_v049",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_expansion_v049.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "e06d48a2cfe3aa56",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-107-test_universal_exploitability_v074": {
+      "qual_id": "UWG-107-test_universal_exploitability_v074",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_exploitability_v074.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "46d2f7a9e2666753",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-108-test_universal_exploitation_v035": {
+      "qual_id": "UWG-108-test_universal_exploitation_v035",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_exploitation_v035.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "a0ee01f0db6faaf8",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-109-test_universal_fractal_v059": {
+      "qual_id": "UWG-109-test_universal_fractal_v059",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_fractal_v059.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "4d5c8cff69c6c028",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-110-test_universal_frieze_v105": {
+      "qual_id": "UWG-110-test_universal_frieze_v105",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_frieze_v105.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "6d36f5d8bf92651c",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-111-test_universal_knowledge_circulation_v041": {
+      "qual_id": "UWG-111-test_universal_knowledge_circulation_v041",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_knowledge_circulation_v041.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "eebf2b7ccd9acc23",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-112-test_universal_networks_v061": {
+      "qual_id": "UWG-112-test_universal_networks_v061",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_networks_v061.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "9b9fe8912b346165",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-113-test_universal_patrimony_v048": {
+      "qual_id": "UWG-113-test_universal_patrimony_v048",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_patrimony_v048.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "f7e78c66cef62d77",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-114-test_universal_recursive_v053": {
+      "qual_id": "UWG-114-test_universal_recursive_v053",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_recursive_v053.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "156dfe81447696ea",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-115-test_universal_representation_v034": {
+      "qual_id": "UWG-115-test_universal_representation_v034",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_representation_v034.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "6d01d0a17f5c4c30",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-116-test_universal_scale_v052": {
+      "qual_id": "UWG-116-test_universal_scale_v052",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_scale_v052.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "cd2c31d045141760",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-117-test_universal_semantic_v062": {
+      "qual_id": "UWG-117-test_universal_semantic_v062",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_semantic_v062.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "f86046e2e289c046",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-118-test_universal_structural_v050": {
+      "qual_id": "UWG-118-test_universal_structural_v050",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_structural_v050.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "63b79e7e3a2a3582",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-119-test_universal_traversal_v036": {
+      "qual_id": "UWG-119-test_universal_traversal_v036",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_traversal_v036.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "7601bb566b745fbe",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-120-test_universal_unified_v058": {
+      "qual_id": "UWG-120-test_universal_unified_v058",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universal_unified_v058.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "7ac6021814f46672",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-121-test_universe_overview_v113": {
+      "qual_id": "UWG-121-test_universe_overview_v113",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_universe_overview_v113.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "28d27542faebf8bf",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-122-test_v013_semantic_epistemic": {
+      "qual_id": "UWG-122-test_v013_semantic_epistemic",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v013_semantic_epistemic.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "b578d23bce3557dc",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-123-test_v014_comprehension": {
+      "qual_id": "UWG-123-test_v014_comprehension",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v014_comprehension.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "aeb18c892691aa87",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-124-test_v015_semantic_composition": {
+      "qual_id": "UWG-124-test_v015_semantic_composition",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v015_semantic_composition.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "501df838a26e2a35",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-125-test_v016_dynamic_semantic_learning": {
+      "qual_id": "UWG-125-test_v016_dynamic_semantic_learning",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v016_dynamic_semantic_learning.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "403322db697b3d41",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-126-test_v017_functional_chains": {
+      "qual_id": "UWG-126-test_v017_functional_chains",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v017_functional_chains.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "014c0fd23ac2f4c6",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-127-test_v018_method_experience": {
+      "qual_id": "UWG-127-test_v018_method_experience",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v018_method_experience.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "2166b225b90dce89",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-128-test_v020_cognitive_synthesis": {
+      "qual_id": "UWG-128-test_v020_cognitive_synthesis",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v020_cognitive_synthesis.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "392f8e794380053f",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-129-test_v021_cognitive_reconstruction": {
+      "qual_id": "UWG-129-test_v021_cognitive_reconstruction",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v021_cognitive_reconstruction.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "df122e13acd51b97",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-130-test_v022_method_composition": {
+      "qual_id": "UWG-130-test_v022_method_composition",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v022_method_composition.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "434f44d7dfab06fe",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-131-test_v024_scientific_campaign": {
+      "qual_id": "UWG-131-test_v024_scientific_campaign",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v024_scientific_campaign.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "cb0bd88b9d94e8ca",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-132-test_v025_structural_intelligence": {
+      "qual_id": "UWG-132-test_v025_structural_intelligence",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v025_structural_intelligence.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "d4d7c3231aaaf96b",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-133-test_v026_vertical_cognition": {
+      "qual_id": "UWG-133-test_v026_vertical_cognition",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v026_vertical_cognition.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "007daa949f88b426",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-134-test_v027_semantic_deepening": {
+      "qual_id": "UWG-134-test_v027_semantic_deepening",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v027_semantic_deepening.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "56f59beb1af6bb50",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-135-test_v028_native_closure": {
+      "qual_id": "UWG-135-test_v028_native_closure",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v028_native_closure.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "e263cb407c296bdb",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-136-test_v029_historical_flow_adapter": {
+      "qual_id": "UWG-136-test_v029_historical_flow_adapter",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v029_historical_flow_adapter.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "3e0d3c268b715401",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-137-test_v029_modal_partial_acquisition": {
+      "qual_id": "UWG-137-test_v029_modal_partial_acquisition",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v029_modal_partial_acquisition.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "436e01ab656afc8a",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-138-test_v029_typed_world_representation": {
+      "qual_id": "UWG-138-test_v029_typed_world_representation",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v029_typed_world_representation.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "af6147bc0f49db28",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-139-test_v031_europepmc_jats": {
+      "qual_id": "UWG-139-test_v031_europepmc_jats",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v031_europepmc_jats.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "1ed77ea3436161ac",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-140-test_v031_scientific_generalization": {
+      "qual_id": "UWG-140-test_v031_scientific_generalization",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v031_scientific_generalization.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "79c13abc8f0c9865",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-141-test_v032_functional_expansion": {
+      "qual_id": "UWG-141-test_v032_functional_expansion",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v032_functional_expansion.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "b7d1d424f03ba9cd",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-142-test_v05_cumulative": {
+      "qual_id": "UWG-142-test_v05_cumulative",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v05_cumulative.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "87f7b6a285ee22c6",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-143-test_v06_confrontation_transfer": {
+      "qual_id": "UWG-143-test_v06_confrontation_transfer",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v06_confrontation_transfer.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "33ae79e9ee0e621e",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-144-test_v07_semantic_revision": {
+      "qual_id": "UWG-144-test_v07_semantic_revision",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v07_semantic_revision.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "607d84192b3a842d",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-145-test_v08_exploration": {
+      "qual_id": "UWG-145-test_v08_exploration",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v08_exploration.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "8a3b434a8771132a",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+    },
+    "UWG-146-test_v09_doctrine": {
+      "qual_id": "UWG-146-test_v09_doctrine",
+      "scope": "Universal_World_Graph",
+      "command": [
+        "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests\\test_v09_doctrine.py"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "761cd83987ab8422",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "isolated_copy": false,
+      "preconditions": [
+        "universal-world-graph_local_present"
+      ],
+      "auto_repair_allowed": false,
+      "state": "TEST_DISPONIBLE_NON_EXECUTE"
     }
   },
   "missing_proof_obligations": []
