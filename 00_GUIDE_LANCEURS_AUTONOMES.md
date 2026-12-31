@@ -140,6 +140,32 @@ New-Item -ItemType File -Force -Path "$Harness\logs\autonomous_campaign_pc_fixe.
 
 ---
 
+### B ter. `scripts\run_op08_autonomous.ps1` *(Validé — HARNESS OPERATIONAL-08 : Résolution contrôlée & Requalification incrémentale, 0 LLM)*
+- **Commandes séparées prêtes à exécuter** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+
+# 1. Diagnostic des dépendances
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op08_autonomous.ps1" -Action diagnose-deps
+# 2. Installation contrôlée en environnement isolé (.venv_vision_py311)
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op08_autonomous.ps1" -Action install-deps
+# 3. Récupération patrimoniale (file persistante)
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op08_autonomous.ps1" -Action recover-heritage
+# 4. Résolution & triage des anomalies (0 mutation métier)
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op08_autonomous.ps1" -Action resolve-anomalies
+# 5. Requalification ciblée des items réactivés
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op08_autonomous.ps1" -Action requalify -TotalMaxSeconds 1800 -SliceSeconds 300
+# 6. Boucle cumulative autonome OP08
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op08_autonomous.ps1" -Action loop -TotalMaxSeconds 14400 -SliceSeconds 600
+# 7. Suivi, Arrêt propre, Reprise, Publication GitHub
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op08_autonomous.ps1" -Action status
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op08_autonomous.ps1" -Action stop
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op08_autonomous.ps1" -Action resume -TotalMaxSeconds 14400 -SliceSeconds 600
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op08_autonomous.ps1" -Action publish
+```
+
+---
+
 ### C. `scripts\run_maturity_campaign.ps1` *(Soumis à préconditions)*
 - **Fonction exacte** : évalue les profils de maturité multidimensionnels et génère `115_REGISTRE_QUALIFICATIONS_OP07.json`, `116_CONTRAT_MATURITE_MULTIDIMENSIONNEL.json` et `118_CARTOGRAPHIE_ARCHITECTURALE_ET_PREUVES_MANQUANTES.md`.
 - **Paramètres** : `-Root`, `-MaxSeconds`, `-MaxDiskMb` *(défaut `256`)*, `-TargetBranch`.
@@ -256,6 +282,7 @@ $Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
 - `scripts/run_capitalisation.ps1`
 - `scripts/run_chantier_queue.ps1`
 - `scripts/run_maturity_campaign.ps1`
+- `scripts/run_op08_autonomous.ps1`
 - `scripts/run_pc_fixe_autonomous.ps1`
 - `scripts/sync_portable_to_bundle.ps1`
 

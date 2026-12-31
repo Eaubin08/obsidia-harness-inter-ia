@@ -17,8 +17,8 @@ def main() -> None:
     machine_id = sys.argv[2] if len(sys.argv) > 2 else "PC_PORTABLE"
 
     rep = analyze_existing_results(
-        queues_dir=root / "queues",
-        campaign_report_path=root / "logs" / "autonomous_campaign_report.json",
+        queues_dir=(root / "queues" / "PC_FIXE" if machine_id == "PC_FIXE" else root / "queues"),
+        campaign_report_path=root / "logs" / ("autonomous_campaign_pc_fixe_report.json" if machine_id == "PC_FIXE" else "autonomous_campaign_report.json"),
         registry_path=root / "113_REGISTRE_CAPITALISATION_CHANTIERS.json",
         machine_id=machine_id,
     )
