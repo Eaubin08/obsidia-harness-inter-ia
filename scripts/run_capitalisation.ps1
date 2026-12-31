@@ -1,4 +1,4 @@
-﻿param(
+param(
     [string]$Root = "C:\Users\User\Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13",
     [string]$TargetBranch = "integration/capitalisation-scientifique"
 )

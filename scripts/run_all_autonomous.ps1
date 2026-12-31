@@ -1,4 +1,4 @@
-﻿param(
+param(
     [string[]]$Chantiers = @("Universal_World_Graph","Brody","Obsidure","Education"),
     [int]$SliceSeconds = 600,
     [int]$TotalMaxSeconds = 14400,

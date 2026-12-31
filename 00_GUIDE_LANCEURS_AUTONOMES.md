@@ -313,6 +313,74 @@ $Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
 | `ModuleNotFoundError: obsidia_tooling` | Python global utilisé au lieu du `.venv` du Harness | Utiliser `$Harness\.venv\Scripts\python.exe`. |
 | `EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE` sur `P1` | Campagne P1 active protégée | Comportement normal (`OTHER_RUNS_INTERRUPTED=FALSE`) ; ne pas forcer avant clôture de P1. |
 
+---
+
+## 6 bis. Lanceurs OPERATIONAL-10 (Couverture patrimoniale, scientifique et fonctionnelle intégrale — 0 LLM)
+
+Toutes les commandes ci-dessous sont directement exécutables depuis PowerShell avec `$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"` et `-Root "$Harness"` :
+
+1. **Découverte intégrale sur PC fixe (Phase 01 ou Phases 01–03 patrimoniales sans pytest)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action patrimony -MachineId PC_FIXE -SourceBatch 0 -MergeBatch 500 -MaxSeconds 1800 -Root "$Harness"
+```
+2. **Découverte intégrale sur PC portable (Phases 01–03 patrimoniales sans pytest)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action patrimony -MachineId PC_PORTABLE -SourceBatch 0 -MergeBatch 0 -MaxSeconds 1800 -Root "$Harness"
+```
+3. **Analyse intégrale des résultats (artefacts scientifiques, oracles, dénominateurs 13D)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action analyze -MachineId PC_FIXE -MaxSeconds 1800 -Root "$Harness"
+```
+4. **Concordance historique et fonctionnelle (MERGE01 / MERGE02 individuels)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action concord -MachineId PC_FIXE -MergeBatch 1000 -MaxSeconds 1800 -Root "$Harness"
+```
+5. **Export des index entre machines (sans secrets ni runtimes)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action export-index -MachineId PC_PORTABLE -Root "$Harness"
+```
+6. **Fusion non destructive des index patrimoniaux (provenance machine distincte)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action merge-indexes -MachineId PC_FIXE -IndexPath "$Harness\queues\PC_PORTABLE\op10\op10_export_index_PC_PORTABLE.json" -Root "$Harness"
+```
+7. **Qualification ciblée (Phase 05, exécution groupée isolée)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action qualify -MachineId PC_FIXE -MaxSeconds 1800 -Root "$Harness"
+```
+8. **Campagne autonome cumulative autorisée (boucle monotone multi-phases)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action full -MachineId PC_FIXE -SourceBatch 15 -MergeBatch 500 -MaxSeconds 3600 -Root "$Harness"
+```
+9. **Suivi live (indicateurs OP10, CPU/RAM/disque, PID, débit/min, `llm_calls=0`)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action live -Root "$Harness"
+```
+10. **Arrêt propre (signal coopératif sans interruption brutale)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action stop -Root "$Harness"
+```
+11. **Reprise persistante (efface `.stop` et reprend au curseur exact)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action resume -MachineId PC_FIXE -MaxSeconds 3600 -Root "$Harness"
+```
+12. **Capitalisation et publication GitHub (`obsidia-preuves` sur `integration/capitalisation-scientifique`)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action capitalize -MachineId PC_FIXE -Root "$Harness"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action publish -Root "$Harness"
+```
+
 <!-- AUTO_LAUNCHERS_INVENTORY_START -->
 
 ## 7. Inventaire automatique des scripts PowerShell détectés

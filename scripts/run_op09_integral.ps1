@@ -1,13 +1,16 @@
 param(
     [Parameter(Mandatory=$true)]
-    [ValidateSet("discover","analyze","resolve","collect","qualify","full","live","status","stop","resume","publish")]
+    [ValidateSet("patrimony","discover","analyze","concord","resolve","collect","qualify","repair-controlled","capitalize","export-index","merge-indexes","full","live","status","stop","resume","publish")]
     [string]$Action,
+    [ValidateSet("PC_FIXE","PC_PORTABLE")]
+    [string]$MachineId = "PC_FIXE",
     [int]$SourceBatch = 15,
     [int]$MergeBatch = 500,
     [int]$CollectFiles = 5,
     [int]$MaxSeconds = 1800,
     [int]$MaxDiskMb = 2048,
     [string]$Root = "",
+    [string]$IndexPath = "",
     [string]$TargetBranch = "integration/capitalisation-scientifique"
 )
 $ErrorActionPreference = "Stop"
@@ -38,14 +41,18 @@ $freeMb = [math]::Round((Get-PSDrive -Name ($Root.Substring(0,1))).Free / 1MB, 1
 if ($freeMb -lt $MaxDiskMb) { throw "Espace disque insuffisant: $freeMb Mo < $MaxDiskMb Mo" }
 
 switch ($Action) {
-    { $_ -in "discover","analyze","resolve","collect","qualify","status" } {
-        & $py -B (Join-Path $Root "scripts\run_op09_orchestrator.py") --action $Action --root $Root --source-batch $SourceBatch --merge-batch $MergeBatch --collect-files $CollectFiles --max-seconds $MaxSeconds
+    { $_ -in "patrimony","discover","analyze","concord","resolve","collect","qualify","repair-controlled","capitalize","export-index","merge-indexes","status" } {
+        $extraArgs = @("--action", $Action, "--root", $Root, "--machine", $MachineId, "--source-batch", $SourceBatch, "--merge-batch", $MergeBatch, "--collect-files", $CollectFiles, "--max-seconds", $MaxSeconds)
+        if (-not [string]::IsNullOrWhiteSpace($IndexPath)) {
+            $extraArgs += @("--index-path", $IndexPath)
+        }
+        & $py -B (Join-Path $Root "scripts\run_op09_orchestrator.py") @extraArgs
     }
     "full" {
         Remove-Item -LiteralPath $stopFile -Force -ErrorAction SilentlyContinue
         Set-Content -LiteralPath $pidFile -Value $PID -Encoding ascii
         try {
-            & $py -B (Join-Path $Root "scripts\run_op09_orchestrator.py") --action full --root $Root --source-batch $SourceBatch --merge-batch $MergeBatch --collect-files $CollectFiles --max-seconds $MaxSeconds
+            & $py -B (Join-Path $Root "scripts\run_op09_orchestrator.py") --action full --root $Root --machine $MachineId --source-batch $SourceBatch --merge-batch $MergeBatch --collect-files $CollectFiles --max-seconds $MaxSeconds
         } finally {
             Remove-Item -LiteralPath $pidFile -Force -ErrorAction SilentlyContinue
         }
@@ -69,7 +76,7 @@ switch ($Action) {
     }
     "resume" {
         Remove-Item -LiteralPath $stopFile -Force -ErrorAction SilentlyContinue
-        & $PSCommandPath -Action full -SourceBatch $SourceBatch -MergeBatch $MergeBatch -CollectFiles $CollectFiles -MaxSeconds $MaxSeconds -MaxDiskMb $MaxDiskMb -Root $Root -TargetBranch $TargetBranch
+        & $PSCommandPath -Action full -MachineId $MachineId -SourceBatch $SourceBatch -MergeBatch $MergeBatch -CollectFiles $CollectFiles -MaxSeconds $MaxSeconds -MaxDiskMb $MaxDiskMb -Root $Root -TargetBranch $TargetBranch
     }
     "publish" {
         $preuvesDir = Join-Path $Root "vendor\obsidia-preuves-integration"
