@@ -187,15 +187,18 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_brody_
 ```powershell
 $Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
 
-# 1. Pilote court reproductible (5 sources, 50 lignes MERGE, 2 collectes natives, 60 s)
-powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action full -SourceBatch 5 -MergeBatch 50 -CollectFiles 2 -MaxSeconds 60
+# 1. Pilote court continu OP09 BIS (3 sources, 50 lignes MERGE, 2 collectes natives, 45 s)
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action full -SourceBatch 3 -MergeBatch 50 -CollectFiles 2 -MaxSeconds 45
 
-# 2. Campagne longue autonome OP09 (4 heures, reprise incrémentale sur les 321 sources & 25 088 lignes MERGE)
-powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action full -SourceBatch 25 -MergeBatch 1000 -CollectFiles 10 -MaxSeconds 14400
+# 2. Campagne intégrale autonome OP09 BIS (4 heures, échéance monotone, reprise incrémentale)
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action full -SourceBatch 15 -MergeBatch 500 -CollectFiles 10 -MaxSeconds 14400
 
-# 3. Commandes unitaires (découverte, analyse, résolution, collecte, qualification, statut, arrêt, reprise, publication)
-powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action discover -SourceBatch 25
-powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action analyze -MergeBatch 1000
+# 3. Surveillance live native (CPU, RAM, disque, phase, offsets, PID actif)
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action live
+
+# 4. Commandes unitaires & contrôle (découverte, analyse, résolution, collecte, qualification, statut, arrêt, reprise, publication)
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action discover -SourceBatch 15
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action analyze -MergeBatch 500
 powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action resolve
 powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action collect -CollectFiles 10
 powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op09_integral.ps1" -Action qualify -MaxSeconds 1800

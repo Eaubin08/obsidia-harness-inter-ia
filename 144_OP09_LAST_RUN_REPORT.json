@@ -1,0 +1,109 @@
+{
+  "action": "full",
+  "llm_calls": 0,
+  "auto_repair_metier": false,
+  "p1_primitives_consumed": {
+    "local_sessions_obs": {
+      "schema": "obsidia/local-run-observation/1",
+      "observed_at": "2026-12-31T16:21:53+00:00",
+      "active_pid_files": [
+        {
+          "pid_file": "op09_integral.pid",
+          "pid": "19444"
+        }
+      ],
+      "p1_runtime_present_protected": false,
+      "secrets_read": false
+    },
+    "git_brody_obs": {
+      "is_git": true,
+      "branch": "obsidia/x138-native-convergence-20261215",
+      "commit": "3b4975bc",
+      "dirty": true,
+      "dirty_count": 127,
+      "concurrent_work_detected": true
+    },
+    "inventory_attachment": {
+      "organization": "Obsidia",
+      "chantier": "Brody",
+      "machine": "PC_FIXE",
+      "location": "C:\\Users\\Aubin\\Desktop\\BRODY_X138_R50_PORTABLE",
+      "independent_scope": true
+    },
+    "convergence_reports_loaded": [
+      "CONVERGENCE_01",
+      "CONVERGENCE_02",
+      "CONVERGENCE_03"
+    ]
+  },
+  "cycles": 1,
+  "sources_exploitation": {
+    "schema": "obsidia/op09-sources-exploitation/1",
+    "total_candidates": 321,
+    "total_analyzed_cumulative": 38,
+    "remaining_sources": 283,
+    "processed_in_this_run": 3,
+    "last_source": "C:\\Users\\Aubin\\Desktop\\BRODY_X138_R50_PORTABLE\\brody\\linguistic\\f10_foundations\\native_forge\\fixe_code_heritage\\OBSIDIA_TRANSFER_P3E\\PORTABLE_TO_FIXE\\NATIVE_MEMORY\\SOURCES_HISTORIQUES\\PORTABLE\\OBSIDIA_NATIVE_MEMORY_P2C",
+    "new_tests_fed_to_queue": 106,
+    "errors_handled": 0
+  },
+  "merge_individual": {
+    "schema": "obsidia/op09-merge-individual/1",
+    "denominator_explanation": "MERGE01 SUMMARY: 25578 paires = 13034 exactes (3710 EXACT_PATH + 9324 EXACT_OTHER_PATH) + 12544 lignes QUEUE.jsonl (8990 NO_PATH_MATCH + 3554 PATH_VARIANT).",
+    "processed_in_this_run": 50,
+    "processed_total": 1125,
+    "merge01_offset": 1125,
+    "merge02_offset": 0,
+    "results_by_verdict": {
+      "MATCHED_VARIANT_BY_FILENAME": 153,
+      "MATCHED_EXACT_PATH_IN_RUNTIME": 533,
+      "BODY_AVAILABLE_UNMATCHED_IN_RUNTIME": 83,
+      "MISSING_IN_RUNTIME": 356
+    }
+  },
+  "reactivation_brody": {
+    "queue": "Brody_queue.json",
+    "compatible_interpreter": "C:\\Users\\Aubin\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\.venv_vision_py311\\Scripts\\python.exe",
+    "reactivated": 0,
+    "pending_execution": 59,
+    "executed_passed": 53,
+    "executed_failed": 66,
+    "still_blocked": 62
+  },
+  "native_collection": {
+    "schema": "obsidia/op09-native-collection/1",
+    "files_collected_in_run": 2,
+    "native_nodeids_collected": 4,
+    "collection_errors": 1
+  },
+  "grouped_execution": {
+    "brody_queue": {
+      "executed": 7,
+      "passed": 1,
+      "failed": 6,
+      "reused": 864,
+      "process_spawns": 8,
+      "process_spawns_saved": 0,
+      "qualifications_per_min": 10.77,
+      "duration_s": 38.985
+    },
+    "op09_sources_queue": {
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "reused": 26,
+      "process_spawns": 1,
+      "process_spawns_saved": 0,
+      "qualifications_per_min": 0.0,
+      "duration_s": 2.215
+    },
+    "cumulative": {
+      "executed": 7,
+      "passed": 1,
+      "failed": 6,
+      "reused": 890
+    }
+  },
+  "duration_s": 47.29,
+  "budget_respected": true
+}

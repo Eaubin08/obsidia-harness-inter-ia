@@ -1,14 +1,12 @@
 param(
     [Parameter(Mandatory=$true)]
-    [ValidateSet("discover","analyze","resolve","collect","qualify","full","status","stop","resume","publish")]
+    [ValidateSet("discover","analyze","resolve","collect","qualify","full","live","status","stop","resume","publish")]
     [string]$Action,
-    [int]$SourceBatch = 25,
-    [int]$MergeBatch = 1000,
-    [int]$CollectFiles = 10,
+    [int]$SourceBatch = 15,
+    [int]$MergeBatch = 500,
+    [int]$CollectFiles = 5,
     [int]$MaxSeconds = 1800,
     [int]$MaxDiskMb = 2048,
-    [int]$MaxCpuPercent = 85,
-    [int]$MinFreeRamMb = 1024,
     [string]$Root = "",
     [string]$TargetBranch = "integration/capitalisation-scientifique"
 )
@@ -19,6 +17,7 @@ if ([string]::IsNullOrWhiteSpace($Root)) {
 }
 
 $env:BRODY_MUTATION = "FALSE"
+$env:P1_RUNTIME_MUTATION = "FALSE"
 $env:KX108_MUTATION = "FALSE"
 $env:OTHER_RUNS_INTERRUPTED = "FALSE"
 $env:GLOBAL_CONFIG_MUTATION = "FALSE"
@@ -33,6 +32,7 @@ $logsDir = Join-Path $Root "logs"
 New-Item -ItemType Directory -Force -Path $logsDir | Out-Null
 $stopFile = Join-Path $logsDir "op09_integral.stop"
 $pidFile = Join-Path $logsDir "op09_integral.pid"
+$liveFile = Join-Path $logsDir "op09_live_status.json"
 
 $freeMb = [math]::Round((Get-PSDrive -Name ($Root.Substring(0,1))).Free / 1MB, 1)
 if ($freeMb -lt $MaxDiskMb) { throw "Espace disque insuffisant: $freeMb Mo < $MaxDiskMb Mo" }
@@ -44,27 +44,24 @@ switch ($Action) {
     "full" {
         Remove-Item -LiteralPath $stopFile -Force -ErrorAction SilentlyContinue
         Set-Content -LiteralPath $pidFile -Value $PID -Encoding ascii
-        $start = Get-Date
         try {
-            while (((Get-Date) - $start).TotalSeconds -lt $MaxSeconds) {
-                if (Test-Path $stopFile) { break }
-                $os = Get-CimInstance Win32_OperatingSystem -ErrorAction SilentlyContinue
-                $freeRamMb = if ($os) { [math]::Round($os.FreePhysicalMemory / 1024, 1) } else { 99999 }
-                if ($freeRamMb -lt $MinFreeRamMb) { Start-Sleep -Seconds 20; continue }
-                $cpu = (Get-CimInstance Win32_Processor -ErrorAction SilentlyContinue | Measure-Object -Property LoadPercentage -Average).Average
-                if ($null -ne $cpu -and $cpu -gt $MaxCpuPercent) { Start-Sleep -Seconds 15; continue }
-                $rem = [int]($MaxSeconds - ((Get-Date) - $start).TotalSeconds)
-                if ($rem -le 0) { break }
-                $slice = [Math]::Min(300, $rem)
-                & $py -B (Join-Path $Root "scripts\run_op09_orchestrator.py") --action full --root $Root --source-batch $SourceBatch --merge-batch $MergeBatch --collect-files $CollectFiles --max-seconds $slice
-                $rep = Get-Content (Join-Path $Root "144_OP09_LAST_RUN_REPORT.json") -Raw | ConvertFrom-Json
-                $srcRem = $rep.sources_exploitation.remaining_sources
-                Write-Host ("OP09_PROGRESS sources_analyzed=" + $rep.sources_exploitation.total_analyzed_cumulative + " remaining=" + $srcRem + " merge_total=" + $rep.merge_individual.processed_total + " cpu=" + $cpu + "% ram_free_mb=" + $freeRamMb)
-                if ($srcRem -eq 0 -and $rep.merge_individual.processed_in_this_run -eq 0) { break }
-            }
+            & $py -B (Join-Path $Root "scripts\run_op09_orchestrator.py") --action full --root $Root --source-batch $SourceBatch --merge-batch $MergeBatch --collect-files $CollectFiles --max-seconds $MaxSeconds
         } finally {
             Remove-Item -LiteralPath $pidFile -Force -ErrorAction SilentlyContinue
         }
+    }
+    "live" {
+        $os = Get-CimInstance Win32_OperatingSystem -ErrorAction SilentlyContinue
+        $freeRamMb = if ($os) { [math]::Round($os.FreePhysicalMemory / 1024, 1) } else { -1 }
+        $cpu = (Get-CimInstance Win32_Processor -ErrorAction SilentlyContinue | Measure-Object -Property LoadPercentage -Average).Average
+        $liveJson = if (Test-Path $liveFile) { Get-Content $liveFile -Raw | ConvertFrom-Json } else { $null }
+        [pscustomobject]@{
+            cpu_percent = $cpu
+            ram_free_mb = $freeRamMb
+            disk_free_mb = $freeMb
+            pid_active = if (Test-Path $pidFile) { Get-Content $pidFile } else { $null }
+            live_status = $liveJson
+        } | ConvertTo-Json -Depth 6
     }
     "stop" {
         New-Item -ItemType File -Force -Path $stopFile | Out-Null
@@ -81,7 +78,7 @@ switch ($Action) {
             git add capitalisation/Brody/
             $diff = git status --porcelain capitalisation/Brody/
             if ($diff) {
-                git commit -m "capitalisation(OP09): exploitation patrimoniale integrale (0 LLM)"
+                git commit -m "capitalisation(OP09-BIS): mutualisation P1 et boucle continue (0 LLM)"
                 git fetch origin $TargetBranch
                 git merge --no-edit FETCH_HEAD
                 git push origin $TargetBranch

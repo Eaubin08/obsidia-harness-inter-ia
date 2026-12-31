@@ -1,0 +1,130 @@
+{
+  "schema": "obsidia/p1-convergence-summary/1",
+  "p1_sync_present": true,
+  "limitations_preserved": [
+    "static_indexing_only",
+    "lexical_matches_not_functionally_attested",
+    "transversal_chains_not_executed",
+    "1434_static_calls_not_1434_attested_functional_relations"
+  ],
+  "reports": {
+    "CONVERGENCE_01": {
+      "present": true,
+      "schema": "p1/convergence01/1",
+      "status": "INDEX_COMPLETE",
+      "metrics": {
+        "native_sources": 701,
+        "native_functions": 8860,
+        "native_parse_errors": 0,
+        "canonical_operations": 155,
+        "historical_document_locations": 2161,
+        "constitutional_documents_indexed": 38,
+        "constitutional_candidate_lines": 873,
+        "qualification_reports": 70,
+        "cross_functional_chains": 6,
+        "families": 12,
+        "historical_index_errors": 0,
+        "constitutional_extraction_errors": 0,
+        "report_errors": 0,
+        "canonical_introspection_errors": 0
+      }
+    },
+    "CONVERGENCE_02": {
+      "present": true,
+      "schema": "p1/convergence02/1",
+      "status": "STRUCTURAL_DOSSIERS_PARTIAL",
+      "metrics": {
+        "structural_engine_roles_expected": 7,
+        "structural_engine_roles_found": 6,
+        "structural_engine_files": 6,
+        "structural_engine_functions": 35,
+        "literal_declarations": 17,
+        "dynamic_declarations": 5,
+        "explicit_literal_references": 124,
+        "exact_structural_links": 0,
+        "ambiguous_name_links": 55,
+        "unresolved_literal_values": 69,
+        "constitutional_documents_recovered": 38,
+        "constitutional_document_errors": 0,
+        "constitutional_candidate_identifiers": 32,
+        "identifiers_with_engine_references": 0,
+        "canonical_handlers_indexed": 155,
+        "canonical_handler_errors": 0,
+        "static_call_expressions": 1434,
+        "qualification_reports_recovered": 70,
+        "qualification_report_errors": 0,
+        "transversal_dossiers": 6
+      }
+    },
+    "CONVERGENCE_03": {
+      "present": true,
+      "schema": "p1/convergence03/1",
+      "status": "PASS",
+      "metrics": {
+        "canonical_operations": 159,
+        "new_read_consumers": 4,
+        "commercial_contract_entries": 15,
+        "technical_contract_entries": 27,
+        "historical_sources_reconstructed": 0
+      }
+    }
+  },
+  "p1_capability_correspondence": [
+    {
+      "p1_source": "native20_gitinfo_engine.py + native_workstation_convergence.py",
+      "tooling_primitive": "observe_git_source",
+      "harness_consumer": "run_op09_orchestrator.py (exploit_discovery_sources)",
+      "classification": "reellement_mutualisee",
+      "observed_effect": "Observation branche/commit/worktree et détection travaux concurrents sans écriture"
+    },
+    {
+      "p1_source": "native_workstation_inventory.py + native20_inventory_full_engine.py",
+      "tooling_primitive": "classify_and_attach_inventory",
+      "harness_consumer": "run_op09_orchestrator.py",
+      "classification": "reellement_mutualisee",
+      "observed_effect": "Rattachement par organisation, chantier, moteur et machine en préservant l'indépendance des périmètres"
+    },
+    {
+      "p1_source": "native_workstation_bindings.py",
+      "tooling_primitive": "record_workstation_binding",
+      "harness_consumer": "queues/PC_FIXE/op09/workstation_bindings.json",
+      "classification": "reellement_mutualisee",
+      "observed_effect": "Rattachements persistants chantier<->machine<->venv avec frontière authorization_to_execute=False"
+    },
+    {
+      "p1_source": "native_workstation_local.py",
+      "tooling_primitive": "observe_local_sessions_and_runs",
+      "harness_consumer": "run_op09_orchestrator.py (protection runs actifs)",
+      "classification": "reellement_mutualisee",
+      "observed_effect": "Détection des runs actifs et checkpoints locaux sans lecture de secrets"
+    },
+    {
+      "p1_source": "native_workstation_composed.py + native_workstation_connected.py",
+      "tooling_primitive": "build_consumption_chain_record",
+      "harness_consumer": "operational09_engine.py / concordance_matrix.py",
+      "classification": "reellement_mutualisee",
+      "observed_effect": "Séparation brute entre observation, projection, rattachement, composition et consommation effective"
+    },
+    {
+      "p1_source": "P1_CONVERGENCE_01.py + P1_CONVERGENCE_02.py + CONVERGENCE03.json",
+      "tooling_primitive": "ingest_convergence_summaries",
+      "harness_consumer": "145_OP09_BIS_P1_CONVERGENCE_INDEX.json",
+      "classification": "reellement_mutualisee",
+      "observed_effect": "Reprise des index statiques CONVERGENCE01-03 en conservant leurs limites (1434 appels statiques != relations attestées)"
+    },
+    {
+      "p1_source": "native20_intent_guard/brody/orchestration/readonly_intent_guard.py + native_workstation_intent.py",
+      "tooling_primitive": "N/A (gouvernance constitutionnelle P1)",
+      "harness_consumer": "Garde constitutionnel P1",
+      "classification": "specifique_p1",
+      "observed_effect": "Conservé sous gouvernance P1 sans importation de contrats commerciaux dans le Harness"
+    },
+    {
+      "p1_source": "obsidia_p1_canonical_runtime_v1.py (installateurs P1)",
+      "tooling_primitive": "N/A (non exécuté sur Harness)",
+      "harness_consumer": "Aucun",
+      "classification": "soumise_autorite",
+      "observed_effect": "Installateurs P1 jamais exécutés sur le runtime Harness (P1_RUNTIME_MUTATION=FALSE)"
+    }
+  ]
+}
