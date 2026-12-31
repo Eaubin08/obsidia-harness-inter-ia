@@ -113,7 +113,14 @@ def main() -> None:
             qp = root / "queues" / "PC_FIXE" / qname
             if qp.exists():
                 out.append(reactivate_resolved_qualifications(queue_path=qp, available_modules=RESOLVED_PY311_MODULES, target_python=str(vision_py)))
-        print(json.dumps({"reactivated_summary": out}, indent=2, ensure_ascii=False))
+        totals = {
+            "reactivated_now": sum(x["reactivated"] for x in out),
+            "pending_execution": sum(x["pending_execution"] for x in out),
+            "executed_passed": sum(x["executed_passed"] for x in out),
+            "executed_failed": sum(x["executed_failed"] for x in out),
+            "still_blocked": sum(x["still_blocked"] for x in out),
+        }
+        print(json.dumps({"stages": totals, "reactivated_summary": out}, indent=2, ensure_ascii=False))
 
     elif args.mode == "status":
         status = {

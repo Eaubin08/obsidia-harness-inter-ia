@@ -42,7 +42,7 @@ switch ($Action) {
     }
     "requalify" {
         & $py -B (Join-Path $Root "scripts\run_op08_resolution.py") --mode requalify --root $Root
-        powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $Root "scripts\run_pc_fixe_autonomous.ps1") -TotalMaxSeconds $TotalMaxSeconds -SliceSeconds $SliceSeconds -MaxDiskMb $MaxDiskMb
+        powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $Root "scripts\run_pc_fixe_autonomous.ps1") -Chantiers @("Brody","Education","World_Physique") -TotalMaxSeconds $TotalMaxSeconds -SliceSeconds $SliceSeconds -MaxDiskMb $MaxDiskMb
     }
     "loop" {
         Remove-Item -LiteralPath $stopFile -Force -ErrorAction SilentlyContinue

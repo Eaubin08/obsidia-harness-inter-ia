@@ -1,0 +1,66 @@
+{
+  "schema": "obsidia/brody-integral-coverage/1",
+  "generated_at": "2026-12-31T15:33:50+00:00",
+  "denominator_complete": false,
+  "arbitrary_cap": null,
+  "ten_state_summary": {
+    "discovered_sources_pc_fixe": 186,
+    "discovered_test_files": 1774,
+    "discovered_collectable_scenarios": 16627,
+    "discovered_merge_rows": 25088,
+    "analyzed_queue_items": 1910,
+    "deduplicated_merge_units": 6,
+    "wired_items": 18537,
+    "executable_pending": 14185,
+    "executed_in_queues": 1297,
+    "qualified_valid_proofs": 821,
+    "blocked_or_authority_or_deps": 2811,
+    "unavailable_or_missing_sources": 59,
+    "not_yet_analyzed_external_sources": 184
+  },
+  "denominators_by_object_type": {
+    "brody_queue_items": 1710,
+    "brody_queue_by_state": {
+      "TEST_ECHOUE": 476,
+      "PREUVE_EXISTANTE_VALIDE": 821,
+      "TEST_DISPONIBLE_NON_EXECUTE": 167,
+      "EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE": 140,
+      "DEPENDANCE_MANQUANTE": 62,
+      "TEST_ABSENT": 44
+    },
+    "exhaustive_12_queues_items": 200,
+    "exhaustive_12_queues_by_state": {
+      "PREUVE_EXISTANTE_VALIDE": 177,
+      "EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE": 7,
+      "DEPENDANCE_MANQUANTE": 15,
+      "TEST_ECHOUE": 1
+    },
+    "collectable_scenarios": {
+      "queue_path": "C:\\Users\\Aubin\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\queues\\PC_FIXE\\brody_integral\\brody_scenarios_collectable_queue.json",
+      "test_files": 1774,
+      "collectable_scenarios": 16627,
+      "executable_scenarios": 14018,
+      "blocked_unsafe": 2609
+    },
+    "merge_concordance_units": {
+      "queue_path": "C:\\Users\\Aubin\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\queues\\PC_FIXE\\brody_integral\\brody_merge_concordance_queue.json",
+      "merge01_rows": 12544,
+      "merge01_by_status": {
+        "NO_PATH_MATCH": 8990,
+        "PATH_VARIANT": 3554
+      },
+      "merge02_rows": 12544,
+      "merge02_by_triage": {
+        "OUTSIDE_FIRST_CORE_PASS": 9993,
+        "RECONCILE_VARIANT_OR_SYMBOL": 528,
+        "NO_UNMATCHED_AST": 797,
+        "BODY_NOT_EXPORTED": 1226
+      },
+      "concordance_units_created": 6
+    }
+  },
+  "notes": [
+    "denominator_complete reste False tant que les 184 autres sources PC_FIXE et les 14 sources manquantes ne sont pas integralement couvertes.",
+    "OP32-B, F10_RF et P1 restent proteges et non interrompus."
+  ]
+}

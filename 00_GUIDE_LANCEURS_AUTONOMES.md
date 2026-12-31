@@ -164,6 +164,22 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op08_a
 powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_op08_autonomous.ps1" -Action publish
 ```
 
+- **Couverture intégrale Brody (`scripts\run_brody_integral.ps1` : 16 627 scénarios AST + unités MERGE01/02, 0 LLM)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+
+# 1. Découverte & collecte granulaire (scénarios AST + MERGE01/02)
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_brody_integral.ps1" -Action discover
+# 2. Analyse des résultats & dépendances sur tout le corpus
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_brody_integral.ps1" -Action analyze
+# 3. Collecte dédiée des scénarios
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_brody_integral.ps1" -Action collect-scenarios
+# 4. Qualification autonome longue sur scénarios & unités MERGE (4 heures)
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_brody_integral.ps1" -Action qualify -MaxSeconds 14400 -MaxDiskMb 2048
+# 5. Suivi du bilan 10 états
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_brody_integral.ps1" -Action status
+```
+
 ---
 
 ### C. `scripts\run_maturity_campaign.ps1` *(Soumis à préconditions)*
@@ -278,6 +294,7 @@ $Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
 - `scripts/run_all_autonomous.ps1`
 - `scripts/run_analysis_knowledge.ps1`
 - `scripts/run_brody_exhaustive.ps1`
+- `scripts/run_brody_integral.ps1`
 - `scripts/run_brody_workflow.ps1`
 - `scripts/run_capitalisation.ps1`
 - `scripts/run_chantier_queue.ps1`
