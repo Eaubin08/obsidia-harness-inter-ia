@@ -86,6 +86,12 @@ New-Item -ItemType File -Force -Path "$Harness\logs\autonomous_campaign.stop" | 
 ### B bis. `scripts\run_pc_fixe_autonomous.ps1` *(Validé — Campagne autonome PC_FIXE sur source commune + patrimoine Brody, 0 LLM)*
 - **Fonction exacte** : exécute les files `queues\PC_FIXE\` (`Brody`, `Education`, `World_Physique`, `Harness_Inter_IA`) sans réinitialiser les acquis, en bloquant les tests à risque d'écriture sur worktree actif (`UNSAFE_WRITE_BLOCKED_ON_ACTIVE_WORKTREE`), en contrôlant les dépendances manquantes via `registres\controlled_deps_plan.json`, en réutilisant les preuves partagées (`queues\PC_FIXE\shared_proofs_index.json`) et les preuves historiques `BRODY_X138_R50_PORTABLE`, et en préservant `F10_RF`, `OP32-B` et `GPS_Defense_Aviation`.
 - **Préconditions / Dépendances** : `.venv\Scripts\python.exe` du Harness ; `registres\pc_fixe_sources.json` présent (`-RebuildQueues` complète les files `PC_FIXE` sans écraser les preuves existantes).
+- **Exploitation cumulative Brody par matrice de concordance (`A0–A8`, 0 LLM, sans campagne générale préalable)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+& "$Harness\.venv\Scripts\python.exe" -B "$Harness\scripts\build_brody_concordance.py"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_pc_fixe_autonomous.ps1" -BrodyOnly -TotalMaxSeconds 14400 -SliceSeconds 600 -MaxDiskMb 2048 -MaxCpuPercent 85 -MinFreeRamMb 1024 -PushPreuves
+```
 - **Campagne ciblée exclusivement Brody (pilote 5 minutes = 300 s, sans plafond patrimonial)** :
 ```powershell
 $Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
