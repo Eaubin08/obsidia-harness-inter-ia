@@ -92,6 +92,16 @@ $Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
 & "$Harness\.venv\Scripts\python.exe" -B "$Harness\scripts\build_brody_concordance.py"
 powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_pc_fixe_autonomous.ps1" -BrodyOnly -TotalMaxSeconds 14400 -SliceSeconds 600 -MaxDiskMb 2048 -MaxCpuPercent 85 -MinFreeRamMb 1024 -PushPreuves
 ```
+- **Commandes séparées Brody (`scripts\run_brody_workflow.ps1` : inventaire, qualifications, expériences, ablations, reprise, publication)** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_brody_workflow.ps1" -Action inventory
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_brody_workflow.ps1" -Action qualifications -TotalMaxSeconds 300 -SliceSeconds 300
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_brody_workflow.ps1" -Action experiments
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_brody_workflow.ps1" -Action ablations
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_brody_workflow.ps1" -Action resume -TotalMaxSeconds 14400 -SliceSeconds 600
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_brody_workflow.ps1" -Action publish
+```
 - **Campagne ciblée exclusivement Brody (pilote 5 minutes = 300 s, sans plafond patrimonial)** :
 ```powershell
 $Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
@@ -231,6 +241,7 @@ $Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
 - `scripts/restore_and_verify_fixed.ps1`
 - `scripts/run_all_autonomous.ps1`
 - `scripts/run_analysis_knowledge.ps1`
+- `scripts/run_brody_workflow.ps1`
 - `scripts/run_capitalisation.ps1`
 - `scripts/run_chantier_queue.ps1`
 - `scripts/run_maturity_campaign.ps1`
