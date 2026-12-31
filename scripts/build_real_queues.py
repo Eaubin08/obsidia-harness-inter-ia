@@ -15,8 +15,12 @@ if str(HARNESS_ROOT) not in sys.path:
 from obsidia_tooling.harness.lot23_machine_sync import declare_machine_profile
 from obsidia_tooling.harness.maturity_qualification import enqueue_qualification
 from obsidia_tooling.harness.pc_fixe_adapter import (
+    BRODY_HOLD_FOUNDER_ITEMS,
     COMMON_LOGICAL_SCOPES,
+    PRESERVED_F10_OP32_QUEUES,
+    assess_test_write_safety,
     compute_qualification_uid,
+    inspect_brody_heritage,
     inspect_common_source,
     inspect_gps_scope,
 )
@@ -81,6 +85,8 @@ def build_pc_fixe_queues(
         src_sha = _file_sha16(tf)
         imports = tinfo["third_party_imports"]
         missing = [f"python_pkg:{p}" for p in imports if not pkg_avail.get(p, False)]
+        safety = assess_test_write_safety(tf, common_root)
+        unsafe_write = not safety["safe_for_active_worktree"]
         deps_hash = hashlib.sha256(",".join(sorted(imports) or ["stdlib"]).encode("utf-8")).hexdigest()[:16]
         uid = compute_qualification_uid(
             source_id=common_spec["source_id"],
@@ -93,6 +99,15 @@ def build_pc_fixe_queues(
         for scope in tinfo["scopes"]:
             q_path = queue_dir / f"{scope}_queue.json"
             prefix = {"Brody": "BRODY", "Education": "EDU", "World_Physique": "WP"}[scope]
+            preconds = [
+                "isolated_copy",
+                "no_global_pip",
+                "no_jarvis_openjarvis_env",
+                "BRODY_MUTATION=FALSE",
+                "KX108_MUTATION=FALSE",
+            ]
+            if unsafe_write:
+                preconds.append("UNSAFE_WRITE_BLOCKED_ON_ACTIVE_WORKTREE:" + ",".join(safety["risks"]))
             enqueue_qualification(
                 q_path,
                 qual_id=f"{prefix}-{idx+1:03d}-{tf.stem}",
@@ -106,25 +121,201 @@ def build_pc_fixe_queues(
                 exec_context_hash=exec_ctx_hash,
                 origin_machine=origin_machine,
                 qualification_machine=qual_machine,
-                priority=85 if not missing else 20,
+                priority=85 if (not missing and not unsafe_write) else 20,
+                authority_required=unsafe_write,
+                authority_granted=not unsafe_write,
                 missing_dependencies=missing or None,
                 isolated_copy=True,
-                preconditions=[
-                    "isolated_copy",
-                    "no_global_pip",
-                    "no_jarvis_openjarvis_env",
-                    "BRODY_MUTATION=FALSE",
-                    "KX108_MUTATION=FALSE",
-                ],
+                preconditions=preconds,
                 preserve_existing=preserve_existing,
             )
-            if missing:
+            if unsafe_write:
+                scope_counts[scope]["blocked"] += 1
+            elif missing:
                 scope_counts[scope]["missing_deps"] += 1
             else:
                 scope_counts[scope]["executable"] += 1
 
     for scope in COMMON_LOGICAL_SCOPES:
         summary["scopes"][scope] = scope_counts[scope]
+
+    # Complément patrimonial BRODY_X138_R50_PORTABLE (sans reset, sans plafond, preuves historiques réutilisées)
+    brody_spec = cfg.get("brody_heritage_source")
+    if brody_spec:
+        brody_root = _resolve_declared_path(brody_spec, home)
+        brody_inv = inspect_brody_heritage(brody_root, runtime_python=harness_py)
+        brody_commit = brody_inv["git"].get("commit") or brody_spec.get("expected_commit", "unknown")
+        b_pkg = brody_inv["package_availability"]
+        q_brody = queue_dir / "Brody_queue.json"
+
+        # Plan de résolution contrôlée des dépendances manquantes
+        plan_rel = cfg.get("runtime_policy", {}).get("controlled_deps_plan")
+        if plan_rel:
+            plan_path = HARNESS_ROOT / plan_rel
+            plan_path.parent.mkdir(parents=True, exist_ok=True)
+            plan_path.write_text(
+                json.dumps(brody_inv["controlled_dependency_plan"], indent=2, ensure_ascii=False),
+                encoding="utf-8",
+            )
+
+        b_stats = {"historical_reused": 0, "native_verifiers": 0, "executable": 0, "missing_deps": 0, "unsafe_write_blocked": 0, "hold_preserved": 0}
+
+        # 1. Preuves historiques vérifiées réutilisées (0 rejeu inutile)
+        hist_proofs = [
+            ("BRODY-HIST-AUDIT-21-ROUTES", "audit/legacy_root/audit_regression_report.json", "21/21 routes PASS readonly KX108_ONLY"),
+            ("BRODY-HIST-F10-RF-CHECKPOINT", "F10_RF_POST_QUALIFICATION_CHECKPOINT.json", "X138-X144 396/400 + Lot E KX108"),
+            ("BRODY-HIST-F10-RF-MATRIX", "F10_RF_CUMULATIVE_FUNCTIONAL_MATRIX.json", "MILLION 1M/1M PASS, HARD 20k/20k PASS, W14-W20 12/12, X101 4/4, ablations 12/14"),
+        ]
+        for qid, art_rel, detail in hist_proofs:
+            art_sha = brody_inv["historical_proof_artifacts"].get(art_rel)
+            if art_sha:
+                enqueue_qualification(
+                    q_brody,
+                    qual_id=qid,
+                    scope="Brody",
+                    command=None,
+                    cwd=str(brody_root),
+                    source_sha256=art_sha[:16],
+                    deps_hash="historical_verified",
+                    params_hash=detail[:64],
+                    origin_machine=origin_machine,
+                    qualification_machine=qual_machine,
+                    priority=98,
+                    existing_proof={
+                        "passed": True,
+                        "source_sha256": art_sha[:16],
+                        "deps_hash": "historical_verified",
+                        "params_hash": detail[:64],
+                        "corroborated": True,
+                        "provenance": art_rel,
+                        "detail": detail,
+                    },
+                    preserve_existing=preserve_existing,
+                )
+                b_stats["historical_reused"] += 1
+
+        # 2. Vérifieurs natifs prioritaires (P1: 95)
+        for v_rel in brody_inv["native_verifiers"]:
+            vf = brody_root / v_rel
+            v_sha = _file_sha16(vf)
+            enqueue_qualification(
+                q_brody,
+                qual_id=f"BRODY-NATIVE-{vf.stem}",
+                qual_uid=compute_qualification_uid(
+                    source_id=brody_spec["source_id"],
+                    source_commit=brody_commit,
+                    scenario=v_rel,
+                    source_sha256=v_sha,
+                    deps_hash="stdlib",
+                    exec_context_hash=exec_ctx_hash,
+                ),
+                scope="Brody",
+                command=[harness_py, "-B", v_rel],
+                cwd=str(brody_root),
+                source_sha256=v_sha,
+                deps_hash="stdlib",
+                params_hash="pc_fixe_native_verifier_v1",
+                exec_context_hash=exec_ctx_hash,
+                origin_machine=origin_machine,
+                qualification_machine=qual_machine,
+                priority=95,
+                isolated_copy=True,
+                preconditions=["isolated_copy", "BRODY_MUTATION=FALSE", "KX108_MUTATION=FALSE"],
+                preserve_existing=preserve_existing,
+            )
+            b_stats["native_verifiers"] += 1
+
+        # 3. Tests réels BRODY_X138_R50_PORTABLE sans plafond patrimonial, avec garde écriture worktree
+        core_dirs = ("tests/orchestration", "tests/cognition", "tests/memory", "tests/learning", "tests/ir", "tests/translator", "tests/linguistic", "tests/non_sovereignty", "tests/gates", "tests/periphery")
+        for idx, tinfo in enumerate(brody_inv["real_tests"]):
+            rel = tinfo["rel_path"]
+            tf = brody_root / rel
+            src_sha = _file_sha16(tf)
+            imports = tinfo["third_party_imports"]
+            missing = [f"python_pkg:{p}" for p in imports if not b_pkg.get(p, False)]
+            unsafe_write = not tinfo["safe_for_active_worktree"]
+            deps_hash = hashlib.sha256(",".join(sorted(imports) or ["stdlib"]).encode("utf-8")).hexdigest()[:16]
+            uid = compute_qualification_uid(
+                source_id=brody_spec["source_id"],
+                source_commit=brody_commit,
+                scenario=rel,
+                source_sha256=src_sha,
+                deps_hash=deps_hash,
+                exec_context_hash=exec_ctx_hash,
+            )
+            prio = 90 if rel.startswith(core_dirs) else 70
+            if missing or unsafe_write:
+                prio = 15
+            preconds = ["isolated_copy", "no_global_pip", "no_jarvis_openjarvis_env", "BRODY_MUTATION=FALSE", "KX108_MUTATION=FALSE"]
+            if unsafe_write:
+                preconds.append("UNSAFE_WRITE_BLOCKED_ON_ACTIVE_WORKTREE:" + ",".join(tinfo["write_risks"]))
+            enqueue_qualification(
+                q_brody,
+                qual_id=f"BRODY-R50-{idx+1:04d}-{tf.stem}",
+                qual_uid=uid,
+                scope="Brody",
+                command=[harness_py, "-B", "-m", "pytest", "-p", "no:cacheprovider", "-q", rel],
+                cwd=str(brody_root),
+                source_sha256=src_sha,
+                deps_hash=deps_hash,
+                params_hash="pc_fixe_brody_r50_v1",
+                exec_context_hash=exec_ctx_hash,
+                origin_machine=origin_machine,
+                qualification_machine=qual_machine,
+                priority=prio,
+                authority_required=unsafe_write,
+                authority_granted=not unsafe_write,
+                missing_dependencies=missing or None,
+                isolated_copy=True,
+                preconditions=preconds,
+                preserve_existing=preserve_existing,
+            )
+            if unsafe_write:
+                b_stats["unsafe_write_blocked"] += 1
+            elif missing:
+                b_stats["missing_deps"] += 1
+            else:
+                b_stats["executable"] += 1
+
+        # 4. Préservation explicite F10_RF, OP32-B, oracles et HOLD fondateur
+        for qname in PRESERVED_F10_OP32_QUEUES:
+            if brody_inv["preserved_queues"].get(qname):
+                enqueue_qualification(
+                    q_brody,
+                    qual_id=f"BRODY-PRESERVE-{qname.replace('.json', '')}",
+                    scope="Brody",
+                    command=None,
+                    cwd=str(brody_root),
+                    source_sha256="preserved_active_queue",
+                    priority=10,
+                    authority_required=True,
+                    authority_granted=False,
+                    preconditions=["PRESERVE_F10_RF_AND_OP32B_ACTIVE"],
+                    preserve_existing=preserve_existing,
+                )
+                b_stats["hold_preserved"] += 1
+
+        for hold_id in BRODY_HOLD_FOUNDER_ITEMS:
+            enqueue_qualification(
+                q_brody,
+                qual_id=f"BRODY-HOLD-{hold_id}",
+                scope="Brody",
+                command=None,
+                cwd=str(brody_root),
+                source_sha256="founder_hold",
+                priority=10,
+                authority_required=True,
+                authority_granted=False,
+                preconditions=["FOUNDER_HOLD_KX108_ONLY"],
+                preserve_existing=preserve_existing,
+            )
+            b_stats["hold_preserved"] += 1
+
+        summary["brody_heritage"] = {
+            "source_id": brody_spec["source_id"],
+            "scientific_oracle_files": brody_inv["counts"]["scientific_oracle_files"],
+            "stats": b_stats,
+        }
 
     # GPS inventorié séparément, raccordements confirmés, campagnes non lancées
     gps_spec = cfg.get("separate_sources", {}).get("GPS_Defense_Aviation")

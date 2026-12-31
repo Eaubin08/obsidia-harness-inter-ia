@@ -13,6 +13,15 @@
       "World_Physique"
     ]
   },
+  "brody_heritage_source": {
+    "source_id": "BRODY_X138_R50_PORTABLE",
+    "relative_to_home": "Desktop/BRODY_X138_R50_PORTABLE",
+    "expected_branch": "obsidia/x138-native-convergence-20261215",
+    "expected_commit": "3b4975bc",
+    "registry_base_commit": "8a7e8075",
+    "no_patrimonial_cap": true,
+    "preserve_f10_rf_and_op32b": true
+  },
   "separate_sources": {
     "GPS_Defense_Aviation": {
       "source_id": "obsidia-gps-c41",
@@ -27,6 +36,8 @@
       "openjarvis"
     ],
     "isolated_copy": true,
-    "preserve_portable_queues": true
+    "block_unsafe_active_worktree_writes": true,
+    "preserve_portable_queues": true,
+    "controlled_deps_plan": "registres/controlled_deps_plan.json"
   }
 }

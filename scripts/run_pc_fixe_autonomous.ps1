@@ -8,10 +8,15 @@ param(
     [string]$Root = $(Split-Path -Parent $PSScriptRoot),
     [string]$MachineProfile = "PC_FIXE",
     [string]$TargetBranch = "integration/capitalisation-scientifique",
+    [switch]$BrodyOnly,
     [switch]$RebuildQueues,
     [switch]$PushPreuves
 )
 $ErrorActionPreference = "Stop"
+
+if ($BrodyOnly) {
+    $Chantiers = @("Brody")
+}
 
 # Garde-fous explicites (0 mutation, 0 auto-repair, 0 interruption d'autres runs)
 $env:KX108_MUTATION = "FALSE"

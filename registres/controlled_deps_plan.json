@@ -1,0 +1,471 @@
+{
+  "schema": "obsidia/controlled-deps-plan/1",
+  "global_pip_allowed": false,
+  "borrow_jarvis_or_openjarvis_allowed": false,
+  "target_isolated_venv": ".venv_vision_pc_fixe",
+  "packages_to_resolve": [
+    {
+      "import_name": "PIL",
+      "pip_package": "pillow",
+      "version_spec": "pillow",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "bounded_execution_policy_v1",
+      "pip_package": "bounded_execution_policy_v1",
+      "version_spec": "bounded_execution_policy_v1",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "brody_memory_intake_gate",
+      "pip_package": "brody_memory_intake_gate",
+      "version_spec": "brody_memory_intake_gate",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "brody_memory_pipeline_locator",
+      "pip_package": "brody_memory_pipeline_locator",
+      "version_spec": "brody_memory_pipeline_locator",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "brody_terminal_chat",
+      "pip_package": "brody_terminal_chat",
+      "version_spec": "brody_terminal_chat",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "click",
+      "pip_package": "click",
+      "version_spec": "click",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "entrypoint",
+      "pip_package": "entrypoint",
+      "version_spec": "entrypoint",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "fastapi",
+      "pip_package": "fastapi",
+      "version_spec": "fastapi>=0.110.0",
+      "source": "requirements_constraint"
+    },
+    {
+      "import_name": "obsidia_agent_pre_execution_context_v1",
+      "pip_package": "obsidia_agent_pre_execution_context_v1",
+      "version_spec": "obsidia_agent_pre_execution_context_v1",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_batch_execution",
+      "pip_package": "obsidia_batch_execution",
+      "version_spec": "obsidia_batch_execution",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_batch_selector",
+      "pip_package": "obsidia_batch_selector",
+      "version_spec": "obsidia_batch_selector",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_bounded_mission_v0",
+      "pip_package": "obsidia_bounded_mission_v0",
+      "version_spec": "obsidia_bounded_mission_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_branching_ledger",
+      "pip_package": "obsidia_branching_ledger",
+      "version_spec": "obsidia_branching_ledger",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_build",
+      "pip_package": "obsidia_build",
+      "version_spec": "obsidia_build",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_candidate_patch_v1",
+      "pip_package": "obsidia_candidate_patch_v1",
+      "version_spec": "obsidia_candidate_patch_v1",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_capability_graph_v0",
+      "pip_package": "obsidia_capability_graph_v0",
+      "version_spec": "obsidia_capability_graph_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_cli",
+      "pip_package": "obsidia_cli",
+      "version_spec": "obsidia_cli",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_cognitive_capability_lease_v0",
+      "pip_package": "obsidia_cognitive_capability_lease_v0",
+      "version_spec": "obsidia_cognitive_capability_lease_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_cognitive_governed_runtime_handoff_v0",
+      "pip_package": "obsidia_cognitive_governed_runtime_handoff_v0",
+      "version_spec": "obsidia_cognitive_governed_runtime_handoff_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_cognitive_ingress_v0",
+      "pip_package": "obsidia_cognitive_ingress_v0",
+      "version_spec": "obsidia_cognitive_ingress_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_commit_scope_guard",
+      "pip_package": "obsidia_commit_scope_guard",
+      "version_spec": "obsidia_commit_scope_guard",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_constitutional_jurisdiction_v1",
+      "pip_package": "obsidia_constitutional_jurisdiction_v1",
+      "version_spec": "obsidia_constitutional_jurisdiction_v1",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_content_apply",
+      "pip_package": "obsidia_content_apply",
+      "version_spec": "obsidia_content_apply",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_execution_closure",
+      "pip_package": "obsidia_execution_closure",
+      "version_spec": "obsidia_execution_closure",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_family_wiring",
+      "pip_package": "obsidia_family_wiring",
+      "version_spec": "obsidia_family_wiring",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_family_wiring_apply_bridge_v0",
+      "pip_package": "obsidia_family_wiring_apply_bridge_v0",
+      "version_spec": "obsidia_family_wiring_apply_bridge_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_forbidden_write_check",
+      "pip_package": "obsidia_forbidden_write_check",
+      "version_spec": "obsidia_forbidden_write_check",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_gateway",
+      "pip_package": "obsidia_gateway",
+      "version_spec": "obsidia_gateway",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_gateway_route_decision_v0",
+      "pip_package": "obsidia_gateway_route_decision_v0",
+      "version_spec": "obsidia_gateway_route_decision_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_governance_cli_v1",
+      "pip_package": "obsidia_governance_cli_v1",
+      "version_spec": "obsidia_governance_cli_v1",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_governed_apply_v0",
+      "pip_package": "obsidia_governed_apply_v0",
+      "version_spec": "obsidia_governed_apply_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_governed_execution_driver_v0",
+      "pip_package": "obsidia_governed_execution_driver_v0",
+      "version_spec": "obsidia_governed_execution_driver_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_governed_rollback_v0",
+      "pip_package": "obsidia_governed_rollback_v0",
+      "version_spec": "obsidia_governed_rollback_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_governed_runtime_cycle_v1",
+      "pip_package": "obsidia_governed_runtime_cycle_v1",
+      "version_spec": "obsidia_governed_runtime_cycle_v1",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_governed_write_guard_v0",
+      "pip_package": "obsidia_governed_write_guard_v0",
+      "version_spec": "obsidia_governed_write_guard_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_isolated_work_unit_v0",
+      "pip_package": "obsidia_isolated_work_unit_v0",
+      "version_spec": "obsidia_isolated_work_unit_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_jarvis_candidate_materializer_v0",
+      "pip_package": "obsidia_jarvis_candidate_materializer_v0",
+      "version_spec": "obsidia_jarvis_candidate_materializer_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_jarvis_governed_chat_v0",
+      "pip_package": "obsidia_jarvis_governed_chat_v0",
+      "version_spec": "obsidia_jarvis_governed_chat_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_jarvis_governed_mutation_v0",
+      "pip_package": "obsidia_jarvis_governed_mutation_v0",
+      "version_spec": "obsidia_jarvis_governed_mutation_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_jarvis_governed_prepare_builder_v0",
+      "pip_package": "obsidia_jarvis_governed_prepare_builder_v0",
+      "version_spec": "obsidia_jarvis_governed_prepare_builder_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_jarvis_ingress_v0",
+      "pip_package": "obsidia_jarvis_ingress_v0",
+      "version_spec": "obsidia_jarvis_ingress_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_jarvis_workspace_binding_v0",
+      "pip_package": "obsidia_jarvis_workspace_binding_v0",
+      "version_spec": "obsidia_jarvis_workspace_binding_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_jarvis_workspace_launcher_v0",
+      "pip_package": "obsidia_jarvis_workspace_launcher_v0",
+      "version_spec": "obsidia_jarvis_workspace_launcher_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_kernel",
+      "pip_package": "obsidia_kernel",
+      "version_spec": "obsidia_kernel",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_kernel_boundary_check",
+      "pip_package": "obsidia_kernel_boundary_check",
+      "version_spec": "obsidia_kernel_boundary_check",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_kx108_decision_store",
+      "pip_package": "obsidia_kx108_decision_store",
+      "version_spec": "obsidia_kx108_decision_store",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_kx108_evidence_adapter",
+      "pip_package": "obsidia_kx108_evidence_adapter",
+      "version_spec": "obsidia_kx108_evidence_adapter",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_kx108_pre_execution_evidence_adapter_v0",
+      "pip_package": "obsidia_kx108_pre_execution_evidence_adapter_v0",
+      "version_spec": "obsidia_kx108_pre_execution_evidence_adapter_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_law_registry_v1",
+      "pip_package": "obsidia_law_registry_v1",
+      "version_spec": "obsidia_law_registry_v1",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_lean_manifest_guard",
+      "pip_package": "obsidia_lean_manifest_guard",
+      "version_spec": "obsidia_lean_manifest_guard",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_mission_authority_freshness_lock_v0",
+      "pip_package": "obsidia_mission_authority_freshness_lock_v0",
+      "version_spec": "obsidia_mission_authority_freshness_lock_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_mission_authority_integration_v0",
+      "pip_package": "obsidia_mission_authority_integration_v0",
+      "version_spec": "obsidia_mission_authority_integration_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_mission_authority_pre_adapter_v0",
+      "pip_package": "obsidia_mission_authority_pre_adapter_v0",
+      "version_spec": "obsidia_mission_authority_pre_adapter_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_mission_authority_v0",
+      "pip_package": "obsidia_mission_authority_v0",
+      "version_spec": "obsidia_mission_authority_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_mission_capability_scope_v0",
+      "pip_package": "obsidia_mission_capability_scope_v0",
+      "version_spec": "obsidia_mission_capability_scope_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_mission_local_snapshot_v0",
+      "pip_package": "obsidia_mission_local_snapshot_v0",
+      "version_spec": "obsidia_mission_local_snapshot_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_mission_sequencer_v0",
+      "pip_package": "obsidia_mission_sequencer_v0",
+      "version_spec": "obsidia_mission_sequencer_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_openjarvis_adapter_v0",
+      "pip_package": "obsidia_openjarvis_adapter_v0",
+      "version_spec": "obsidia_openjarvis_adapter_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_openjarvis_native_cli_bridge_v0",
+      "pip_package": "obsidia_openjarvis_native_cli_bridge_v0",
+      "version_spec": "obsidia_openjarvis_native_cli_bridge_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_os4_registry_sigma_bridge_v1",
+      "pip_package": "obsidia_os4_registry_sigma_bridge_v1",
+      "version_spec": "obsidia_os4_registry_sigma_bridge_v1",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_post_execution_disposition_v0",
+      "pip_package": "obsidia_post_execution_disposition_v0",
+      "version_spec": "obsidia_post_execution_disposition_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_pre_execution_context",
+      "pip_package": "obsidia_pre_execution_context",
+      "version_spec": "obsidia_pre_execution_context",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_pretool_shadow_v0",
+      "pip_package": "obsidia_pretool_shadow_v0",
+      "version_spec": "obsidia_pretool_shadow_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_relay_v0",
+      "pip_package": "obsidia_relay_v0",
+      "version_spec": "obsidia_relay_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_repair_execution_adapter_v0",
+      "pip_package": "obsidia_repair_execution_adapter_v0",
+      "version_spec": "obsidia_repair_execution_adapter_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_sealed_evidence_v0",
+      "pip_package": "obsidia_sealed_evidence_v0",
+      "version_spec": "obsidia_sealed_evidence_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_sigma_non_sovereignty_check",
+      "pip_package": "obsidia_sigma_non_sovereignty_check",
+      "version_spec": "obsidia_sigma_non_sovereignty_check",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_stack_native_routes_v0",
+      "pip_package": "obsidia_stack_native_routes_v0",
+      "version_spec": "obsidia_stack_native_routes_v0",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_terminal",
+      "pip_package": "obsidia_terminal",
+      "version_spec": "obsidia_terminal",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidia_test_contract",
+      "pip_package": "obsidia_test_contract",
+      "version_spec": "obsidia_test_contract",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidure_candidate_export_v1",
+      "pip_package": "obsidure_candidate_export_v1",
+      "version_spec": "obsidure_candidate_export_v1",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "obsidure_tooling_candidate_v1",
+      "pip_package": "obsidure_tooling_candidate_v1",
+      "version_spec": "obsidure_tooling_candidate_v1",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "openjarvis",
+      "pip_package": "openjarvis",
+      "version_spec": "openjarvis",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "pydantic",
+      "pip_package": "pydantic",
+      "version_spec": "pydantic>=2.0.0",
+      "source": "requirements_constraint"
+    },
+    {
+      "import_name": "studio_native_editorial",
+      "pip_package": "studio_native_editorial",
+      "version_spec": "studio_native_editorial",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "test_p1_g4q_policy_succession_consumers",
+      "pip_package": "test_p1_g4q_policy_succession_consumers",
+      "version_spec": "test_p1_g4q_policy_succession_consumers",
+      "source": "ast_import_detected"
+    },
+    {
+      "import_name": "unified_interface",
+      "pip_package": "unified_interface",
+      "version_spec": "unified_interface",
+      "source": "ast_import_detected"
+    }
+  ],
+  "status": "PLAN_READY_NO_GLOBAL_INSTALL"
+}
