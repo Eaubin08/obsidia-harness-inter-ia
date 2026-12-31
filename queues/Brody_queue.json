@@ -151,7 +151,19 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "9933e91f7b4a7956",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": true,
+        "executed_at": "2026-12-31T06:45:20+00:00",
+        "raw_stdout_sha256": "28f94f35a697eb110a559cd36372f2edb63dbb960fb282482e1dcc485cb9a73e",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 0.10s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": true,
       "preconditions": [
@@ -159,7 +171,7 @@
         "BRODY_MUTATION=FALSE"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "BRODY-LOCAL-005-test_vector_generator": {
       "qual_id": "BRODY-LOCAL-005-test_vector_generator",
@@ -182,7 +194,19 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": false,
+        "returncode": 5,
+        "source_sha256": "04da40d95dc4f1a1",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": true,
+        "executed_at": "2026-12-31T06:45:21+00:00",
+        "raw_stdout_sha256": "24f0b6026255df17440df650134db1c767346a9d49b0d687d39847d5911a9e9a",
+        "stdout_tail": "\nno tests ran in 0.04s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": true,
       "preconditions": [
@@ -190,7 +214,7 @@
         "BRODY_MUTATION=FALSE"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "TEST_ECHOUE"
     },
     "BRODY-LOCAL-006-stress_test_gps_spoofing": {
       "qual_id": "BRODY-LOCAL-006-stress_test_gps_spoofing",
@@ -213,7 +237,19 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": false,
+        "returncode": 2,
+        "source_sha256": "8fdca68eb74e4cc1",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": true,
+        "executed_at": "2026-12-31T06:45:23+00:00",
+        "raw_stdout_sha256": "3f746aed86dbb004dd518c146dac35f26320d616bba7fec4378bef2d297e20e3",
+        "stdout_tail": "t_gps_spoofing.py:2: in <module>\n    from _thermo_domain_stress_lib import cli_run\nE   ModuleNotFoundError: No module named '_thermo_domain_stress_lib'\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\..\\Desktop\\BRODY_X138\\tests\\stress_test_gps_spoofing.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.31s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": true,
       "preconditions": [
@@ -221,7 +257,7 @@
         "BRODY_MUTATION=FALSE"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "TEST_ECHOUE"
     },
     "BRODY-PC-FIXE-TRAVAUX-RECENTS": {
       "qual_id": "BRODY-PC-FIXE-TRAVAUX-RECENTS",
@@ -245,5 +281,11 @@
       "state": "DEPENDANCE_MANQUANTE"
     }
   },
-  "missing_proof_obligations": []
+  "missing_proof_obligations": [
+    {
+      "qual_id": "BRODY-PC-FIXE-TRAVAUX-RECENTS",
+      "scope": "Brody",
+      "state": "DEPENDANCE_MANQUANTE"
+    }
+  ]
 }

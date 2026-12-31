@@ -1,0 +1,2445 @@
+{
+  "schema": "obsidia/anomaly-triage-queue/1",
+  "generated_at": "2026-12-31T08:32:43+00:00",
+  "machine_provenance": "PC_PORTABLE",
+  "llm_calls": 0,
+  "auto_repair_allowed": false,
+  "triage_counts": {
+    "analysable_immediatement": 33,
+    "qualification_a_corroborer": 0,
+    "dependance_a_resoudre": 309,
+    "intervention_autorite": 1,
+    "intervention_llm_eventuelle": 0
+  },
+  "triage_queues": {
+    "analysable_immediatement": [
+      {
+        "qual_id": "BRODY-LOCAL-005-test_vector_generator",
+        "scope": "Brody",
+        "cause": "erreur_chemin_ou_configuration",
+        "evidence": "pytest_rc_5_no_tests_ran",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-236-test_stateful_engine_adapters_v1",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-278-test_world_physique_wp281_320",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-287-test_world_physique_wp961_1040",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-320-test_wp7001_8000_additional_family_compositions",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-321-test_wp7001_8000_cross_representation_stateful",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-322-test_wp7001_8000_derived_measurement_cycles",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-324-test_wp7001_8000_full_stateful_family_cycle",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-325-test_wp7001_8000_functional_observation_stateful",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-326-test_wp7001_8000_historical_family_compositions",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-327-test_wp7001_8000_historical_memory_restoration",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-328-test_wp7001_8000_historical_organized_memory_cycle",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-336-test_wp7001_8000_physics_family_cycles",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-337-test_wp7001_8000_resolved_historical_families",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-338-test_wp7001_8000_resolved_interinstitutional_avdr",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-339-test_wp7001_8000_resolved_stateful_families",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-347-test_wp7001_8000_stateful_engine_deeper_cycles",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-348-test_wp7001_8000_stateful_engine_memory_next_pass",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-350-test_wp7001_8000_stateful_engine_positive_composition",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-351-test_wp7001_8000_stateful_engine_restore",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-352-test_wp7001_8000_stateful_historical_class_pass",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-353-test_wp7001_8000_stateful_historical_cycles",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-354-test_wp7001_8000_stateful_historical_families",
+        "scope": "Education",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "OBSIDURE-037-test_obsidia_session_inspect_cli",
+        "scope": "Obsidure",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "OBSIDURE-038-test_obsidia_session_simulate_cli",
+        "scope": "Obsidure",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "OBSIDURE-055-test_obsidure_repair_cycle",
+        "scope": "Obsidure",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "OBSIDURE-060-test_terminal_session_adapter",
+        "scope": "Obsidure",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "OBSIDURE-061-test_vector_generator",
+        "scope": "Obsidure",
+        "cause": "erreur_chemin_ou_configuration",
+        "evidence": "pytest_rc_5_no_tests_ran",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "UWG-032-test_explorer_v122",
+        "scope": "Universal_World_Graph",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "UWG-046-test_interactive_explorer_v112",
+        "scope": "Universal_World_Graph",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "UWG-069-test_readonly_ui_v111",
+        "scope": "Universal_World_Graph",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "UWG-087-test_tree34_taxonomy_v118",
+        "scope": "Universal_World_Graph",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "UWG-121-test_universe_overview_v113",
+        "scope": "Universal_World_Graph",
+        "cause": "defaut_fonctionnel",
+        "evidence": "assertion_ou_test_failed_rc_1",
+        "auto_repair_allowed": false
+      }
+    ],
+    "qualification_a_corroborer": [],
+    "dependance_a_resoudre": [
+      {
+        "qual_id": "BRODY-LOCAL-001-test_obsidia_governance_routes",
+        "scope": "Brody",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "BRODY-LOCAL-002-test_obsidia_governed_model_surface_lock",
+        "scope": "Brody",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "BRODY-LOCAL-003-test_obsidia_governed_stream_route",
+        "scope": "Brody",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "BRODY-LOCAL-006-stress_test_gps_spoofing",
+        "scope": "Brody",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "BRODY-PC-FIXE-TRAVAUX-RECENTS",
+        "scope": "Brody",
+        "cause": "dependance_manquante",
+        "evidence": "missing_dependencies=['PC_FIXE_BRODY_PRINCIPAL_RECENT']",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-015-test_active_experiment_e35",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-016-test_anti_ouroboros_v8_audit_hv261_280",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-017-test_auto_ball_demo_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-018-test_candidate_skill_retrieval_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-019-test_cognitive_avdr_experiential_hv241_260",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-020-test_cognitive_composition_orchestrator_ucr13_hv491_510",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-021-test_cognitive_composition_ucr14_hv511_530",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-022-test_cognitive_memory_timeline_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-023-test_cognitive_transfer_memory_v13_hv401_420",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-024-test_color_agnostic_perception_p165d3",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-025-test_compare_experience_stages_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-026-test_consolidated_education_replay_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-027-test_contextual_scene_graph_p165c",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-029-test_contracts_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-030-test_cross_representation_learning_hv361_380",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-031-test_discriminative_knowledge_transfer_hv301_320",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-033-test_drawing_memory_school_v3",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-034-test_drawing_school_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-035-test_drawing_school_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-036-test_dynamics_education_e11",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-037-test_e1_cumulative_structural_school_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-038-test_e2_e3_temporal_structural_generation_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-039-test_e4_e5_active_cumulative_school_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-040-test_e6_e8_linked_evidence_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-041-test_experience_memory_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-042-test_experiential_skill_learning_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-043-test_experiential_video_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-044-test_f1a_three_school_wiring_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-045-test_f1b_physical_memory_bridge_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-046-test_f1c_memory_utility_audit_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-047-test_f1h_historical_reconciliation_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-048-test_f1i_f1l_batch_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-049-test_factorial_counterfactual_school_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-050-test_functional_observation_learning_hv281_300",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-051-test_fusion_f10_contextual_1000_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-052-test_fusion_f11_visual_context_1000_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-053-test_fusion_f12_adversarial_spoof_1000_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-054-test_fusion_f13_provenance_guard_audit_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-055-test_fusion_f14_multisource_fuzz_1000_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-056-test_fusion_f15_periphery_contract_bridge_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-057-test_fusion_f15b_real_guard_sigma_diagnostic_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-058-test_fusion_f16_canonical_route_inventory_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-059-test_fusion_f17_agent_context_dryrun_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-060-test_fusion_f2_historical_scorecard_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-061-test_fusion_f2_school_regression_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-062-test_fusion_f3_integrated_visual_lesson_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-063-test_fusion_f3b_multilesson_school_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-064-test_fusion_f3c_cumulative_skill_archive_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-065-test_fusion_f4_education_journal_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-066-test_fusion_f5_multiskill_course_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-067-test_fusion_f6_instrument_education_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-068-test_fusion_f7_train_only_correction_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-069-test_fusion_f8_adversarial_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-070-test_fusion_f9_intensive_education_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-071-test_fusion_historical_evidence_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-073-test_goal_multi_continuity_p165d7",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-074-test_goal_track_bridge_p165d8",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-075-test_hard_scene_angles_p165d2",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-076-test_historical_archive_recovery_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-077-test_historical_exam_engine_r3h016",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-078-test_historical_generalization_r3h020_022",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-079-test_historical_memory_r3h",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-080-test_historical_multirepresentation_r3h019",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-081-test_historical_provenance_r3h029r1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-082-test_historical_r3h029r1_exam",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-083-test_historical_school_r3h009",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-085-test_historical_structural_knowledge_hv321_340",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-086-test_historical_transport_bundle_integrity",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-087-test_historical_visual_bridge",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-088-test_historical_visual_extension_hv007_011",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-089-test_historical_visual_hv012_016",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-090-test_historical_visual_hv018_021",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-091-test_historical_visual_hv022_026",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-092-test_historical_visual_hv027_031",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-093-test_historical_visual_hv032_036",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-094-test_historical_visual_hv037_041",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-095-test_historical_visual_hv042_046",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-096-test_historical_visual_hv047_050",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-097-test_historical_visual_hv051_055",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-098-test_historical_visual_hv056_060",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-099-test_historical_visual_hv061_065",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-100-test_historical_visual_hv066_070",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-101-test_historical_visual_hv071_075",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-102-test_historical_visual_hv076_080",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-103-test_historical_visual_hv081_100",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-104-test_historical_visual_hv102_120",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-105-test_historical_visual_hv122_140",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-106-test_historical_visual_hv141_160",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-107-test_historical_visual_hv161_180",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-108-test_historical_visual_hv181_200",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-109-test_historical_visual_hv201_220",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-110-test_historical_visual_hv221_240",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-111-test_historical_visual_learning_hv004_006",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-112-test_image_active_context_probe_p158",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-113-test_image_adaptive_visual_lab_p138",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-114-test_image_background_adaptation_p146",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-115-test_image_blind_identity_transfer_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-116-test_image_blind_router_p144",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-117-test_image_blind_symbolic_regeneration_p135",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-118-test_image_camera_occlusion_gate_p163",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-119-test_image_context_coexistence_p157",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-120-test_image_context_transition_transfer_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-121-test_image_continuous_learning_cycle_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-122-test_image_cross_renderer_world_p145",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-123-test_image_cumulative_education_p156",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-124-test_image_education_retention_gate_p155",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-125-test_image_experience_guided_motion_v2",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-126-test_image_external_source_school_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-127-test_image_external_visual_gallery_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-128-test_image_family_blind_ablation_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-129-test_image_forty_distinct_school_p136",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-130-test_image_full_education_p154",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-131-test_image_geometric_transfer_p142",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-132-test_image_hard_visual_ood_p161",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-133-test_image_heterogeneous_capability_audit_p131",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-134-test_image_identity_appearance_p151",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-135-test_image_identity_beam_p152",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-136-test_image_identity_occlusion_p164",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-137-test_image_integrated_feedback_school_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-138-test_image_long_curriculum_p140",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-139-test_image_math_physical_bridge_p162",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-140-test_image_motion_independent_campaign_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-141-test_image_motion_memory_ablation_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-142-test_image_motion_one_shot_campaign_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-143-test_image_multiangle_experiments_p160",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-144-test_image_multiangle_temporal_p149",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-145-test_image_multicapability_lab_p133",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-146-test_image_multidirection_stress_10k_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-147-test_image_multihypothesis_motion_memory_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-148-test_image_multiview_identity_school_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-149-test_image_observed_motion_school_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-150-test_image_occlusion_epistemics_p147",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-151-test_image_ood_temporal_p153",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-152-test_image_persistent_identity_teacher_loop_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-153-test_image_persistent_tracks_p165d5",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-154-test_image_persistent_transfer_exam_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-155-test_image_probe_selection_p159",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-156-test_image_real_transfer_exam_v2",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-157-test_image_reciprocal_generation_school_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-158-test_image_reciprocal_shape_learning_p134",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-159-test_image_scene_adversarial_p165a",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-160-test_image_scene_relational_school_p132",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-161-test_image_stabilized_knowledge_school_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-162-test_image_structural_observation_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-163-test_image_temporal_occlusion_p148",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-164-test_image_tool_school_20k_campaign_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-165-test_image_tracking_beam_p150",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-166-test_image_transfer_stress_p141",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-167-test_image_unified_continuous_school_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-168-test_image_unified_multiview_knowledge_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-169-test_image_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-170-test_image_validation_router_p143",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-171-test_image_visible_reference_abstention_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-172-test_image_visual_reflex_teacher_loop_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-173-test_independent_gate_c_p165d11",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-174-test_instrument_school_v2",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-175-test_integrated_education_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-176-test_interinstitutional_cognitive_memory_v14_hv421_440",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-177-test_jarvis_vision_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-178-test_local_epistemic_diagnostic_p165d9",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-180-test_modal_signature_fusion_p165b",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-181-test_multidimensional_retrieval_v2",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-182-test_multirepresentation_ball_bridge_v5",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-183-test_multirepresentation_foundational_bridge_hv341_360",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-184-test_observed_cue_education_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-185-test_operator_education_e01",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-186-test_p0_p5_integrated_evidence_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-187-test_p156_full_family_guard_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-188-test_p160_open_set_evidence_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-189-test_p165d10_global_runner",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-190-test_p165d10_invariant_hardening",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-191-test_p165d10_repository_inventory",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-192-test_p210a_visual_loop_contract_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-193-test_p210bc_visual_correction_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-194-test_p210d_visual_error_memory_bridge_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-195-test_p210e_visual_transfer_benchmark_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-196-test_p211a_memory_routed_drawing_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-197-test_p211b_frozen_gesture_transfer_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-198-test_p211c_gesture_recomposition_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-199-test_p211d_paired_composition_audit_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-200-test_p211e_regression_diagnostic_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-201-test_p212a_bounded_gesture_revision_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-202-test_p212b_frozen_shift_transfer_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-203-test_p212c_mixed_visual_benchmark_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-204-test_p212d_conservative_correction_gate_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-205-test_p24_contextual_fluctuation_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-206-test_p25_pixel_context_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-207-test_p26_adversarial_pixels_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-208-test_p27_experience_hierarchy_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-209-test_p28_epistemic_reversal_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-210-test_p28b_pixel_reversal_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-211-test_p28c_guarded_reversal_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-212-test_p29_layer_contracts_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-213-test_p29b_layer_wiring_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-214-test_p29c_transfer_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-215-test_p29d_reconnect_organs_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-216-test_p29e_reciprocal_multiview_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-217-test_p29f_original_organs_bridge_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-218-test_p29g_one_video_bridge_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-219-test_p29h_position_ablation_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-220-test_p29i_paired_audit_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-221-test_p29j_frozen_hybrid_audit_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-222-test_p2_ablation_diagnostic_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-223-test_p2_raster_forecast_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-224-test_p2_streaming_precommit_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-225-test_persistent_world_state_p165d4",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-227-test_preverbal_prediction_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-228-test_progressive_cognitive_memory_v15_hv441_460",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-229-test_reappearance_gate_p165d6",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-230-test_refutable_experiential_memory_hv381_400",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-231-test_reverso_learning_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-232-test_scene_event_epistemic_p165d",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-233-test_selective_risk_calibration_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-234-test_session_restart_replay_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-235-test_skill_applicability_review_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-237-test_u1_u2_shared_candidate_learning_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-238-test_u3_u4_visual_context_shared_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-239-test_u5_u7_video_multiview_evidence_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-240-test_u5b_u8_integrated_big_batch_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-241-test_u8_shared_shape_motion_generation_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-242-test_v13_memory_reader_adapter_hv481_490",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-243-test_video_observation_v0",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-244-test_visual_memory_pipeline_r3g218",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-245-test_visual_memory_pipeline_r3g222_225",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-246-test_visual_memory_pipeline_r3g227_229",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-247-test_visual_memory_pipeline_r3g230_234",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-248-test_visual_memory_pipeline_r3g235_239",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-249-test_visual_memory_pipeline_r3g240_244",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-250-test_visual_memory_pipeline_r3g245_249",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-251-test_visual_memory_pipeline_r3g250_254",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-252-test_visual_memory_pipeline_r3g255_259",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-253-test_visual_memory_pipeline_r3g260_264",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-254-test_visual_memory_pipeline_r3g265_269",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-255-test_visual_memory_pipeline_r3g270_274",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-256-test_visual_memory_pipeline_r3g275_279",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-257-test_visual_memory_pipeline_r3g280_284",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-258-test_visual_memory_pipeline_r3g285_289",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-259-test_visual_memory_pipeline_r3g290_294",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-260-test_visual_memory_pipeline_r3g295_299",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-261-test_visual_memory_pipeline_r3g300_r1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-262-test_visual_memory_pipeline_r3g301_304",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-263-test_visual_memory_pipeline_r3g305",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-264-test_visual_memory_pipeline_r3g306_310",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-265-test_visual_memory_pipeline_r3g311_315",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-266-test_world_camera_identity_p165d12",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-267-test_world_experience_bridge_v4",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-268-test_world_orientation_school_v4_2",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-269-test_world_physique_wp001_020",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-270-test_world_physique_wp021_040",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-271-test_world_physique_wp041_060",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-272-test_world_physique_wp061_120",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-273-test_world_physique_wp1041_1120",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-275-test_world_physique_wp1201_1280",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-276-test_world_physique_wp121_200",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-277-test_world_physique_wp201_280",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-279-test_world_physique_wp321_400",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-280-test_world_physique_wp401_480",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-281-test_world_physique_wp481_560",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-282-test_world_physique_wp561_640",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-288-test_world_relations_school_v4_1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-289-test_world_transfer_probe_v1",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-293-test_wp1521_1600_reunification",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-294-test_wp1601_1680_image_reunification",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-295-test_wp2001_2400_transfer_gate",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-296-test_wp2401_2800_visual_runtime",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-297-test_wp2801_3200_runtime",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-298-test_wp30000_bis_f6_f7_54_of_54_isolated",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-299-test_wp30000_bis_historical_f7_reconnection",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-300-test_wp30000_bis_historical_family_cycle_optin",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-301-test_wp30000_bis_historical_visual_reconnection",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-302-test_wp30000_bis_mega03_consultation_optin",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-303-test_wp30000_bis_mega04_consultation_optin",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-304-test_wp30000_bis_mega05_consultation_optin",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-305-test_wp30000_bis_mega06_consultation_optin",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-306-test_wp30000_bis_mega07_consultation_optin",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-307-test_wp30000_bis_mega08_consultation_optin",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-308-test_wp30000_bis_mega09_consultation_optin",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-309-test_wp30000_bis_multi_organ_reconnection",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-310-test_wp30000_bis_raster_transport",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-311-test_wp30000_bis_sadl_u27_collision_bench",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-312-test_wp30000_bis_train_recall_diagnostic",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-313-test_wp30000_bis_train_recall_telemetry",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-314-test_wp3201_3600_runtime",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-315-test_wp3601_4000_runtime",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-316-test_wp4001_5000_contract_batches",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-317-test_wp5001_6000_learning_feedback",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-318-test_wp6001_7000_operational_bindings",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-319-test_wp7001_8000_active_runtime",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-323-test_wp7001_8000_family_cycles",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-330-test_wp7001_8000_massive_continuation",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-332-test_wp7001_8000_massive_stateful_followup",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-340-test_wp7001_8000_runtime_bindings",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-356-test_wp7001_8000_stateful_organ_pass",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "erreur_import_observee_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "EDU-PC-FIXE-PATRIMOINE-PRINCIPAL",
+        "scope": "Education",
+        "cause": "dependance_manquante",
+        "evidence": "missing_dependencies=['PC_FIXE_EDUCATION_PRINCIPAL_NON_DISPONIBLE_SUR_PORTABLE']",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "OBSIDURE-012-test_bdf_non_decision",
+        "scope": "Obsidure",
+        "cause": "source_historique_indisponible",
+        "evidence": "fichier_absent_observe_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "OBSIDURE-013-test_constitution_o1_o8",
+        "scope": "Obsidure",
+        "cause": "source_historique_indisponible",
+        "evidence": "fichier_absent_observe_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "OBSIDURE-014-test_context_export",
+        "scope": "Obsidure",
+        "cause": "source_historique_indisponible",
+        "evidence": "fichier_absent_observe_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "OBSIDURE-015-test_friction_avdr",
+        "scope": "Obsidure",
+        "cause": "source_historique_indisponible",
+        "evidence": "fichier_absent_observe_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "OBSIDURE-016-test_hexaflux_non_decision",
+        "scope": "Obsidure",
+        "cause": "source_historique_indisponible",
+        "evidence": "fichier_absent_observe_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "OBSIDURE-017-test_mcp_bridge",
+        "scope": "Obsidure",
+        "cause": "source_historique_indisponible",
+        "evidence": "fichier_absent_observe_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "OBSIDURE-018-test_reverse_os_non_decision",
+        "scope": "Obsidure",
+        "cause": "source_historique_indisponible",
+        "evidence": "fichier_absent_observe_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "OBSIDURE-019-test_shazam_cognitif",
+        "scope": "Obsidure",
+        "cause": "source_historique_indisponible",
+        "evidence": "fichier_absent_observe_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "OBSIDURE-020-test_tree_space_34",
+        "scope": "Obsidure",
+        "cause": "source_historique_indisponible",
+        "evidence": "fichier_absent_observe_dans_sortie",
+        "auto_repair_allowed": false
+      },
+      {
+        "qual_id": "OBSIDURE-REMOTE-REPO-SYNC",
+        "scope": "Obsidure",
+        "cause": "dependance_manquante",
+        "evidence": "missing_dependencies=['Eaubin08/obsidia-obsidure_local_clone']",
+        "auto_repair_allowed": false
+      }
+    ],
+    "intervention_autorite": [
+      {
+        "qual_id": "P1-ACTIVE-CAMPAIGN-PROTECTED",
+        "scope": "P1",
+        "cause": "interruption_ou_budget",
+        "evidence": "autorite_requise_non_accordee_protection_run_actif",
+        "auto_repair_allowed": false
+      }
+    ],
+    "intervention_llm_eventuelle": []
+  },
+  "pc_fixe_continuity": [
+    {
+      "qual_id": "BRODY-PC-FIXE-TRAVAUX-RECENTS",
+      "scope": "Brody",
+      "missing_dependencies": [
+        "PC_FIXE_BRODY_PRINCIPAL_RECENT"
+      ],
+      "origin_machine": "PC_FIXE",
+      "portable_status": "DEPENDANCE_MANQUANTE"
+    },
+    {
+      "qual_id": "EDU-PC-FIXE-PATRIMOINE-PRINCIPAL",
+      "scope": "Education",
+      "missing_dependencies": [
+        "PC_FIXE_EDUCATION_PRINCIPAL_NON_DISPONIBLE_SUR_PORTABLE"
+      ],
+      "origin_machine": "PC_FIXE",
+      "portable_status": "DEPENDANCE_MANQUANTE"
+    }
+  ]
+}

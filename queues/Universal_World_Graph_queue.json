@@ -148,14 +148,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "5e8b9cf8db823146",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:40:13+00:00",
+        "raw_stdout_sha256": "00177abb722be3d7a33b391020ebc9d4a636c45efb405945a19dda2785087f0b",
+        "stdout_tail": "..............                                                           [100%]\n14 passed in 6.42s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-005-test_arbres34_native_anchor_v124": {
       "qual_id": "UWG-005-test_arbres34_native_anchor_v124",
@@ -178,14 +190,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "cb7f52f8e947dd04",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:40:25+00:00",
+        "raw_stdout_sha256": "630c8aea540c2ad7d2aadab4543eb2652a4f6f2422824ebdb14451ea904f8cec",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 10.96s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-006-test_auto_acquisition_v130": {
       "qual_id": "UWG-006-test_auto_acquisition_v130",
@@ -208,14 +232,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "7a7ebb883bb7a961",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:40:29+00:00",
+        "raw_stdout_sha256": "e0b952c2169a1f5b40cb75bedf100668d4dd8035327d0872b73edb2960629516",
+        "stdout_tail": ".....                                                                    [100%]\n5 passed in 3.70s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-007-test_autonomous_acquisition_v132": {
       "qual_id": "UWG-007-test_autonomous_acquisition_v132",
@@ -238,14 +274,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "48b4d2dd85cae401",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:40:49+00:00",
+        "raw_stdout_sha256": "df2ad99be4a51a1bd58256c5ea13599986772c67a3ffc81267a29c3e988f310c",
+        "stdout_tail": ".....                                                                    [100%]\n5 passed in 18.21s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-008-test_autonomous_growth_v134": {
       "qual_id": "UWG-008-test_autonomous_growth_v134",
@@ -268,14 +316,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "0a1ac78f6fe622d1",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:41:11+00:00",
+        "raw_stdout_sha256": "c7be48e37bf3014f879d8b0393cc1a13f54fe203f631809b3767d754eb04b9fb",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 21.27s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-009-test_autonomous_service_v135": {
       "qual_id": "UWG-009-test_autonomous_service_v135",
@@ -298,14 +358,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "14a15b503d3e15c2",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:41:30+00:00",
+        "raw_stdout_sha256": "293f36afa20b69da35c691a1dd4fb09465418bd7d01511e95dcb37aa1cef225a",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 17.66s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-010-test_blind_eval_v126_1": {
       "qual_id": "UWG-010-test_blind_eval_v126_1",
@@ -328,14 +400,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "be53d345382d7f81",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:42:50+00:00",
+        "raw_stdout_sha256": "22d578f85d587fe2d6217b50718ac6b59a3fd7ede1ed4cf7d6fee8e8b2d48f83",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 78.33s (0:01:18)\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-011-test_brody_mega11_bridge_v127": {
       "qual_id": "UWG-011-test_brody_mega11_bridge_v127",
@@ -358,14 +442,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "0c70436a6b7b1fc7",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:43:00+00:00",
+        "raw_stdout_sha256": "64b1acbee841f7e080a601b4a15446230a9a642db296654e64c45425dff5ec2b",
+        "stdout_tail": ".....                                                                    [100%]\n5 passed in 8.27s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-012-test_campaign_lifecycle_v147_2": {
       "qual_id": "UWG-012-test_campaign_lifecycle_v147_2",
@@ -388,14 +484,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "f48d431db0952866",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:43:02+00:00",
+        "raw_stdout_sha256": "ae3b75b54e5883291245ca9c3a5cc529497a68d5a10a84af97c2d4fa485e39da",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 1.12s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-013-test_canonical_unification_v086": {
       "qual_id": "UWG-013-test_canonical_unification_v086",
@@ -418,14 +526,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "ece9c967c6b947b5",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:43:07+00:00",
+        "raw_stdout_sha256": "835e128dfdda370d7047b63c4f618364657872cd1e5e75264f5e11aab482bb47",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 3.91s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-014-test_cognitive_exploitation_v128": {
       "qual_id": "UWG-014-test_cognitive_exploitation_v128",
@@ -448,14 +568,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "6ac02f5ef92fe41e",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:43:12+00:00",
+        "raw_stdout_sha256": "f14309f68322b5bbf6934db6d3a9dc1d8fb39cd5f082dcde6c4f991029c9e8fd",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 3.30s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-015-test_cognitive_spreading_v133": {
       "qual_id": "UWG-015-test_cognitive_spreading_v133",
@@ -478,14 +610,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "6af69f1191de3138",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:43:30+00:00",
+        "raw_stdout_sha256": "858b28441a5e73b42ad2c24a81925563cc5e5c99d51324787cd538fd9bbbd199",
+        "stdout_tail": ".....                                                                    [100%]\n5 passed in 16.97s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-016-test_combinatorial_exploitation_v070": {
       "qual_id": "UWG-016-test_combinatorial_exploitation_v070",
@@ -508,14 +652,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "da0c3489fbd94e49",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:44:52+00:00",
+        "raw_stdout_sha256": "012f8f310f1f487afb8cfc71203594ffac1c0f587bf8f5431303d010bdbbdd8e",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 3.38s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-017-test_combinatorial_synthesis_v078": {
       "qual_id": "UWG-017-test_combinatorial_synthesis_v078",
@@ -538,14 +694,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "3767adc1a99e2d3d",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:44:55+00:00",
+        "raw_stdout_sha256": "1d46897c3de465c5771ba34926b6a66a2ccfb5030319dd43937675bf6b3f5f6d",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 2.93s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-018-test_consolidation_v139": {
       "qual_id": "UWG-018-test_consolidation_v139",
@@ -568,14 +736,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "66b6225f8259c8a5",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:45:01+00:00",
+        "raw_stdout_sha256": "7a125e7176e57773d5b77a34eddea5fd497f89d3030d3f59c62831a94e8c61bd",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 4.55s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-019-test_consumer_facade_v098": {
       "qual_id": "UWG-019-test_consumer_facade_v098",
@@ -598,14 +778,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "a591238ea34bfa0f",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:45:05+00:00",
+        "raw_stdout_sha256": "6e126a793126c1ea73a9b4e04e7917db0d7d348e093189d17a258f8209cfe3cb",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 3.71s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-020-test_consumer_integration_v100": {
       "qual_id": "UWG-020-test_consumer_integration_v100",
@@ -628,14 +820,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "301f7665cb8b6102",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:45:09+00:00",
+        "raw_stdout_sha256": "a4976dddf28090a73229d07dc62e40cd1f9f7144c58af758069c31465cb68072",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 3.18s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-021-test_continuous_activation_v072": {
       "qual_id": "UWG-021-test_continuous_activation_v072",
@@ -658,14 +862,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "2a45046893a9adfa",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:45:13+00:00",
+        "raw_stdout_sha256": "6de1ed0031dce090051c4e14b626204db66ea92da7121d3ee09400699ca5fb15",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 3.00s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-022-test_continuous_retroactive_v138": {
       "qual_id": "UWG-022-test_continuous_retroactive_v138",
@@ -688,14 +904,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "7a39e44200fa2423",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:45:19+00:00",
+        "raw_stdout_sha256": "7861839e484a19dd9d0b43db5299938d272f2208a692010d99010e25f84c2051",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 4.50s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-023-test_correlation_v147": {
       "qual_id": "UWG-023-test_correlation_v147",
@@ -718,14 +946,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "33ee1d90b238422d",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:48:12+00:00",
+        "raw_stdout_sha256": "d93889f221cdc3bc84deebee275273e73d9bbcac5d2e8b030b80fca71478fc33",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 0.30s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-024-test_deep_exploitation_v071": {
       "qual_id": "UWG-024-test_deep_exploitation_v071",
@@ -748,14 +988,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "71e56230107dbb46",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:48:16+00:00",
+        "raw_stdout_sha256": "1661c955e44d715c636f48708d43097e62c4b580a2aa1f26bf736fdb79550c0a",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 2.84s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-025-test_deep_learning_v148": {
       "qual_id": "UWG-025-test_deep_learning_v148",
@@ -778,14 +1030,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "7fa5c6d990aa2d23",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:48:16+00:00",
+        "raw_stdout_sha256": "fa665775964cf05a4b8c9ca6f3bb541d55819b03a8e9277e22b2aa4799804700",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 0.25s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-026-test_deep_structural_v081": {
       "qual_id": "UWG-026-test_deep_structural_v081",
@@ -808,14 +1072,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "1bb2e146dc0c33f6",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:48:20+00:00",
+        "raw_stdout_sha256": "6827ca626a1ae9402c318628ca91a78c5be970809cfe33ab659386f62b82731b",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 2.42s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-027-test_deepening_v143": {
       "qual_id": "UWG-027-test_deepening_v143",
@@ -838,14 +1114,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "da5a4560944a3db2",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:48:21+00:00",
+        "raw_stdout_sha256": "83d38d292255b116bfa795aeeaa5612c941d418c80d43572e384ffaf8da6167f",
+        "stdout_tail": "......                                                                   [100%]\n6 passed in 1.00s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-028-test_derived_networks_v079": {
       "qual_id": "UWG-028-test_derived_networks_v079",
@@ -868,14 +1156,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "4908568e197ca590",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:48:25+00:00",
+        "raw_stdout_sha256": "00fbb378ce90adcdacd6a210d116394f06436c4e3befbd2520d1cafd9968fceb",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 2.50s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-029-test_discoveries_enrichment_v107": {
       "qual_id": "UWG-029-test_discoveries_enrichment_v107",
@@ -898,14 +1198,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "349a95cc8862a49b",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:48:25+00:00",
+        "raw_stdout_sha256": "e596cce97643441f2f2c7ef01ee068b6705ce1e028a07a32ba3bd3b3d35d7353",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 0.13s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-030-test_dynamic_exploration_v012": {
       "qual_id": "UWG-030-test_dynamic_exploration_v012",
@@ -928,14 +1240,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "8e199e81e6810993",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:48:34+00:00",
+        "raw_stdout_sha256": "2fb7b7f610ff42157ec038c27ab3a9d89b515761dec8eb2c533852aea4aaeb5e",
+        "stdout_tail": ".................                                                        [100%]\n17 passed in 8.33s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-031-test_explanatory_synthesis_v092": {
       "qual_id": "UWG-031-test_explanatory_synthesis_v092",
@@ -958,14 +1282,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "78a6975cf2868273",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:48:37+00:00",
+        "raw_stdout_sha256": "98b819a06bf72c79f1f58a43184d01ee6f551479b497bed319d89ef7b168a98c",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 2.20s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-032-test_explorer_v122": {
       "qual_id": "UWG-032-test_explorer_v122",
@@ -988,14 +1324,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": false,
+        "returncode": 1,
+        "source_sha256": "3e2160578986f144",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:49:20+00:00",
+        "raw_stdout_sha256": "476fcb2ddc430245992d598d37a0c14409f2e6f28ed6d9a4c89054fcf71f06ac",
+        "stdout_tail": "d_compatible_server_spawned\"] is True\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       AssertionError\n\nscripts\\validate_v122_3_native_stack.py:327: AssertionError\n=========================== short test summary info ===========================\nFAILED tests/test_explorer_v122.py::test_v122_2_autonomous_obsidia_stack_navigation_and_scope\n1 failed, 2 passed in 41.98s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "TEST_ECHOUE"
     },
     "UWG-033-test_extension_v145": {
       "qual_id": "UWG-033-test_extension_v145",
@@ -1018,14 +1366,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "fe6a1e195566ee99",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:50:50+00:00",
+        "raw_stdout_sha256": "4b231e3e3b01c3bee133f5136922dd4bcc7deb2c1c48305d8f8037a58c34b16d",
+        "stdout_tail": ".................                                                        [100%]\n17 passed in 2.58s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-034-test_fast_query_exec_v101": {
       "qual_id": "UWG-034-test_fast_query_exec_v101",
@@ -1048,14 +1408,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "6e6061b3d59bbb28",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:50:54+00:00",
+        "raw_stdout_sha256": "b5f0fa1e65f2708f2778cbef236a5ab96b0db87a4c881d55dc771985be32ec4c",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 3.28s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-035-test_frieze_and_consumer_v108_v109": {
       "qual_id": "UWG-035-test_frieze_and_consumer_v108_v109",
@@ -1078,14 +1450,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "1a52fcbe40589aae",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:50:59+00:00",
+        "raw_stdout_sha256": "e0b25ce8ded50c68614f416333836fdcbad02f81a0e33f0ae4edbd31f20515d0",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 3.53s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-036-test_fts5_sync_readonly_v102": {
       "qual_id": "UWG-036-test_fts5_sync_readonly_v102",
@@ -1108,14 +1492,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "f98db98a4889642c",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:51:02+00:00",
+        "raw_stdout_sha256": "dfc57cd82ca5a247bf00800f9b55c0612e97dc311847125b98158a83039c230b",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 2.96s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-037-test_generic_exploitation_v097": {
       "qual_id": "UWG-037-test_generic_exploitation_v097",
@@ -1138,14 +1534,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "f2dddc274bbed8f9",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:51:07+00:00",
+        "raw_stdout_sha256": "50c7b70751f9f2f3ad942159fe71edf0c5e1d08b3c82c96f0b575c157a8b4d1b",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 3.43s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-038-test_generic_transformation_engine_v129": {
       "qual_id": "UWG-038-test_generic_transformation_engine_v129",
@@ -1168,14 +1576,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "7c2ad7dd679f4a04",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:51:11+00:00",
+        "raw_stdout_sha256": "72d29ea82839de4ed76e4d684bbd689ec686e46ab47cf2711a4ee6fcd114acdb",
+        "stdout_tail": ".....                                                                    [100%]\n5 passed in 3.98s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-039-test_gpu_compute_v123": {
       "qual_id": "UWG-039-test_gpu_compute_v123",
@@ -1198,14 +1618,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "26d4a5aa5297eec6",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:51:22+00:00",
+        "raw_stdout_sha256": "aeb3a9a90b5193563d0e04182b8401b4315ab65e6a7a4c3c49bbe7bd6002fcb6",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 9.77s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-040-test_improvement_loop_v103": {
       "qual_id": "UWG-040-test_improvement_loop_v103",
@@ -1228,14 +1660,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "4af2053367163a97",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:52:28+00:00",
+        "raw_stdout_sha256": "fd5c644bd995d9d5f3bc3a01770be3fd380026a99467db23f0f390a7b2e48ae3",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 2.37s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-041-test_integral_activation_v088": {
       "qual_id": "UWG-041-test_integral_activation_v088",
@@ -1258,14 +1702,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "c1842591f1ad5f69",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:52:31+00:00",
+        "raw_stdout_sha256": "c51f9a87772f349d48fc4f1aaf76949d598bd33767b68e89fd32897be259826b",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 2.33s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-042-test_integral_combinatorial_v090": {
       "qual_id": "UWG-042-test_integral_combinatorial_v090",
@@ -1288,14 +1744,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "e82068f44f3fc50f",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:52:34+00:00",
+        "raw_stdout_sha256": "4cd661858c2f8cfada0c6607739209e8c0f88784937b8277f9328fcab94fb09a",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 2.70s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-043-test_integral_convergence_v080": {
       "qual_id": "UWG-043-test_integral_convergence_v080",
@@ -1318,14 +1786,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "97908c2da5358937",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:52:38+00:00",
+        "raw_stdout_sha256": "194b9d717475489cd90ce5e1ad4f4537cf87fecfa83569e68c7fd4a342160b15",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 2.60s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-044-test_integral_patrimony_v094": {
       "qual_id": "UWG-044-test_integral_patrimony_v094",
@@ -1348,14 +1828,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "29eb82d8eff31c96",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:52:41+00:00",
+        "raw_stdout_sha256": "43320ff4b79ea3894d108145d2d01a1409e5600f9c3e30bef26daff9cc27a2e7",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 2.35s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-045-test_intellectual_densification_v069": {
       "qual_id": "UWG-045-test_intellectual_densification_v069",
@@ -1378,14 +1870,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "6224b59c2d39a731",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:52:45+00:00",
+        "raw_stdout_sha256": "027914ef2da87233bfb352de855fdcba09e4eac38282906cabfc0be3d6ef8b70",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 3.11s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-046-test_interactive_explorer_v112": {
       "qual_id": "UWG-046-test_interactive_explorer_v112",
@@ -1408,14 +1912,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": false,
+        "returncode": 1,
+        "source_sha256": "e04f760e6e5021b2",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:52:49+00:00",
+        "raw_stdout_sha256": "992f0fb733b0c54f817d94cf88adcf1c85057c2748bd3dde54c81f731de7150b",
+        "stdout_tail": "ce-...tState(null, null);\\n  }\\n\\n  window.addEventListener(\"DOMContentLoaded\", boot);\\n})();\\n</script>\\n</body>\\n</html>\\n'\n\ntests\\test_interactive_explorer_v112.py:88: AssertionError\n=========================== short test summary info ===========================\nFAILED tests/test_interactive_explorer_v112.py::test_v112_interactive_explorer_french_search_and_cross_domain_links\n1 failed in 3.07s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "TEST_ECHOUE"
     },
     "UWG-047-test_interoperability_combinatorial_v076": {
       "qual_id": "UWG-047-test_interoperability_combinatorial_v076",
@@ -1438,14 +1954,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "e7eef17877d28013",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:52:52+00:00",
+        "raw_stdout_sha256": "a9529b61d1a1f1dac8f43379ae506d1a2fd8ab7c88e0d1709e05472fd4863500",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 2.85s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-048-test_knowledge_maps_cytoscape_v114": {
       "qual_id": "UWG-048-test_knowledge_maps_cytoscape_v114",
@@ -1468,14 +1996,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "97d1921dcbd16c78",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:52:56+00:00",
+        "raw_stdout_sha256": "49f07255a5f95843bbfc9fee11e2d33ab330ee261737b7051d4061f1549ebd3d",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 3.05s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-049-test_large_scale_exploitation_v065": {
       "qual_id": "UWG-049-test_large_scale_exploitation_v065",
@@ -1498,14 +2038,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "92e27a3bea917bf8",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:54:17+00:00",
+        "raw_stdout_sha256": "3fd700858b67e81420f3f5fac0b4f3e12a604d73ee1cca9db6afda3610765160",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 4.23s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-050-test_learning_workspace_v137": {
       "qual_id": "UWG-050-test_learning_workspace_v137",
@@ -1528,14 +2080,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "2e4253ba0dbb64b4",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:54:30+00:00",
+        "raw_stdout_sha256": "dec8a02506c6d7eaaed7cf395ac0aa8a076b623a8251c63efeace224e02434d1",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 12.45s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-051-test_massive_convergence_v089": {
       "qual_id": "UWG-051-test_massive_convergence_v089",
@@ -1558,14 +2122,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "02ab6d97349f2ad8",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:54:34+00:00",
+        "raw_stdout_sha256": "c94dceefada2220b095d850b1b40fcd6433587e83188f5b4249fb44a4cc8a055",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 3.18s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-052-test_massive_recursive_v067": {
       "qual_id": "UWG-052-test_massive_recursive_v067",
@@ -1588,14 +2164,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "27b761479f8ed52e",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:54:39+00:00",
+        "raw_stdout_sha256": "8fb0b034d7239d33356c47bc16efd3b0945dc8ddff37f9c8338262d6d36fca8a",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 3.83s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-053-test_massive_spreading_v126": {
       "qual_id": "UWG-053-test_massive_spreading_v126",
@@ -1618,14 +2206,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "71248139b67d1974",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:54:56+00:00",
+        "raw_stdout_sha256": "c90367a4c074f62e8f86d2a9ab7dbb7bdf4757847c208648965c6c73386d1225",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 15.36s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-054-test_math_spectral_v082": {
       "qual_id": "UWG-054-test_math_spectral_v082",
@@ -1648,14 +2248,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "ede045ff6712f731",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:55:01+00:00",
+        "raw_stdout_sha256": "4a23559c6c3fa769459ca471cb5dfa9ab74f050b4f20971bffa7a600cb13ece9",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 3.84s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-055-test_memory_activation_v011": {
       "qual_id": "UWG-055-test_memory_activation_v011",
@@ -1678,14 +2290,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "b2810e14c7689dbb",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:55:13+00:00",
+        "raw_stdout_sha256": "7511aab4792d3b7b371a7af028655ffbf09a29c8bc2c302a752944c43afcad28",
+        "stdout_tail": "...............                                                          [100%]\n15 passed in 11.00s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-056-test_multidim_relational_v068": {
       "qual_id": "UWG-056-test_multidim_relational_v068",
@@ -1708,14 +2332,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "1e95ce1b8adad5e9",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:57:04+00:00",
+        "raw_stdout_sha256": "d9ee8690bd83e4e0b3d845a2fbf3fdbde854f3a255f95028a95996253af02e3c",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 5.20s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-057-test_multidimensional_spreading_v125": {
       "qual_id": "UWG-057-test_multidimensional_spreading_v125",
@@ -1738,14 +2374,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "44805991bcf418b5",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:57:18+00:00",
+        "raw_stdout_sha256": "b22c582ec650185434c8adec9c647b8d32394ea6a65f61f54bf9035c23a7b4b6",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 12.19s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-058-test_multirepresentational_v085": {
       "qual_id": "UWG-058-test_multirepresentational_v085",
@@ -1768,14 +2416,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "0645552d8b110656",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:57:23+00:00",
+        "raw_stdout_sha256": "b386809d7b125f98f6cb5826d99b874f692772269c1077be7bf07f3ab5974e48",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 4.17s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-059-test_multiscale_fractal_v084": {
       "qual_id": "UWG-059-test_multiscale_fractal_v084",
@@ -1798,14 +2458,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "a64d15bce9efef19",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:57:27+00:00",
+        "raw_stdout_sha256": "989c289796958083415c5d97f57894c0fe88d50e41c5f21a64893a4bfcab38e0",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 3.41s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-060-test_native_memory_v010": {
       "qual_id": "UWG-060-test_native_memory_v010",
@@ -1828,14 +2500,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "f16bdd035c34e2a8",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:57:36+00:00",
+        "raw_stdout_sha256": "ec8dbad24ebf80cb09502459d06be1a7093d12f7e2520eab11e1993ecfb981a8",
+        "stdout_tail": "..........                                                               [100%]\n10 passed in 7.44s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-061-test_notifications_v142": {
       "qual_id": "UWG-061-test_notifications_v142",
@@ -1858,14 +2542,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "e1d7b73e600ef771",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:57:37+00:00",
+        "raw_stdout_sha256": "bc00cb9031800b93ccbd69445e2d7f8c9a9eef0a12e56e2ceca08bb8c13cd8ac",
+        "stdout_tail": ".......                                                                  [100%]\n7 passed in 0.54s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-062-test_obsidia_native_bridge_v120": {
       "qual_id": "UWG-062-test_obsidia_native_bridge_v120",
@@ -1888,14 +2584,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "19c75e857bc3a685",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:58:06+00:00",
+        "raw_stdout_sha256": "f2834486e75f50327c0c42bf7e0af07e66e8c519564f86d4b4d59a05f047b895",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 27.87s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-063-test_operational_convergence_v093": {
       "qual_id": "UWG-063-test_operational_convergence_v093",
@@ -1918,14 +2626,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "95d3f03215ca80ea",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:59:12+00:00",
+        "raw_stdout_sha256": "8234ecc694eaae8961590c8033b826b736853cc23a66fb55f74930ee5d33e19e",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 2.87s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-064-test_patrimony_audit_tree34_v115": {
       "qual_id": "UWG-064-test_patrimony_audit_tree34_v115",
@@ -1948,14 +2668,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "aeba2bb1ef8ebbce",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:59:17+00:00",
+        "raw_stdout_sha256": "48cf7e48812450aee051f1c19262a5e815414dc4b6d85aef11c529ffe6ad20d9",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 3.64s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-065-test_patrimony_pilot_v136": {
       "qual_id": "UWG-065-test_patrimony_pilot_v136",
@@ -1978,14 +2710,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "a57582a3a66215d4",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:59:28+00:00",
+        "raw_stdout_sha256": "a80b06bebe20f79904f4ec394092c38aa606b6aa5603036de4f13e850041595d",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 10.30s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-066-test_problem_exploitation_v073": {
       "qual_id": "UWG-066-test_problem_exploitation_v073",
@@ -2008,14 +2752,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "2c9d092adbb6a6f5",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:59:34+00:00",
+        "raw_stdout_sha256": "ecb73083e5fdea417bea13451d160719279e45301e44b9553255d2c738867b7f",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 4.32s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-067-test_qualification_v140": {
       "qual_id": "UWG-067-test_qualification_v140",
@@ -2038,14 +2794,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "1e9424556ba77621",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:59:39+00:00",
+        "raw_stdout_sha256": "845f606d036c8c4684c2ae8977df6a6af6c40b4f9b27ba22c1b4d9cb62b8078a",
+        "stdout_tail": "................                                                         [100%]\n16 passed in 4.72s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-068-test_readonly_consumer_activation_v110": {
       "qual_id": "UWG-068-test_readonly_consumer_activation_v110",
@@ -2068,14 +2836,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "5a05993bb1b849ea",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:59:45+00:00",
+        "raw_stdout_sha256": "0f447f3c79afd6088f67d6fb54e165068a5250875c72eb8dd4aba5057698fba9",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 4.48s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-069-test_readonly_ui_v111": {
       "qual_id": "UWG-069-test_readonly_ui_v111",
@@ -2098,14 +2878,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": false,
+        "returncode": 1,
+        "source_sha256": "a55dd59837fab407",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:59:51+00:00",
+        "raw_stdout_sha256": "ec612f10dab4fd88d94394742c7d17c5e3985de4f3aa517f9d799706a230a5a6",
+        "stdout_tail": "viewport\" content=\"width=device-...tState(null, null);\\n  }\\n\\n  window.addEventListener(\"DOMContentLoaded\", boot);\\n})();\\n</script>\\n</body>\\n</html>\\n'\n\ntests\\test_readonly_ui_v111.py:62: AssertionError\n=========================== short test summary info ===========================\nFAILED tests/test_readonly_ui_v111.py::test_v111_readonly_explorer_ui_and_strict_mutation_block\n1 failed in 4.43s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "TEST_ECHOUE"
     },
     "UWG-070-test_recovered_convergence_v087": {
       "qual_id": "UWG-070-test_recovered_convergence_v087",
@@ -2128,14 +2920,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "75b5452d79aa2474",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T06:59:55+00:00",
+        "raw_stdout_sha256": "61f6f96ba93dcfdfce2889fbddd4d446252456b02cd69e2ae7d7736c75672dc5",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 3.39s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-071-test_recursive_transformation_v066": {
       "qual_id": "UWG-071-test_recursive_transformation_v066",
@@ -2158,14 +2962,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "be60c7dff67ba914",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:00:01+00:00",
+        "raw_stdout_sha256": "2edd62902c4af101f7ec03134f90d5cb3002ec0d3d3202b5895110d587fe7fb7",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 4.65s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-072-test_reference_confrontation_v104": {
       "qual_id": "UWG-072-test_reference_confrontation_v104",
@@ -2188,14 +3004,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "f6db2113daad053c",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:00:05+00:00",
+        "raw_stdout_sha256": "4da0acde50ca91a5d50ccc3f4bb42d9372f0c60d20b3651c9e7d103c898a9536",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 3.37s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-073-test_runtime": {
       "qual_id": "UWG-073-test_runtime",
@@ -2218,14 +3046,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "9a35f5bc52d22fcb",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:01:13+00:00",
+        "raw_stdout_sha256": "da997d5631546bb1fd59a370883b7c6c3300587abbfa2dadba65638c29c2dfd7",
+        "stdout_tail": "............................................s                            [100%]\n44 passed, 1 skipped in 64.96s (0:01:04)\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-074-test_semantic_acquisition_v131": {
       "qual_id": "UWG-074-test_semantic_acquisition_v131",
@@ -2248,14 +3088,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "a2afbb032371e67f",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:02:21+00:00",
+        "raw_stdout_sha256": "5b5252c5bcb091308a4c5edb72528a121aa785aca06249351a7ca2ae9c9bf57c",
+        "stdout_tail": ".....                                                                    [100%]\n5 passed in 3.71s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-075-test_semantic_network_v091": {
       "qual_id": "UWG-075-test_semantic_network_v091",
@@ -2278,14 +3130,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "e93eb55008667b9c",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:02:25+00:00",
+        "raw_stdout_sha256": "b40307e8f303809355413848a6a81c33b612281ff8e50f28e7426da7a0593d34",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 2.44s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-076-test_semantic_qualification_v119": {
       "qual_id": "UWG-076-test_semantic_qualification_v119",
@@ -2308,14 +3172,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "d6048896c9bbd44e",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:02:30+00:00",
+        "raw_stdout_sha256": "e9f087e39ee0dc4fca1a08214a0b2a9f510afff07d2aa1ce24f14e3e2baaab93",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 4.25s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-077-test_semantic_specialization_v077": {
       "qual_id": "UWG-077-test_semantic_specialization_v077",
@@ -2338,14 +3214,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "8b8243f1960a5fd9",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:02:34+00:00",
+        "raw_stdout_sha256": "9221a13db52443d289e4afdd72bab2848423a0c9684dd9836868bc6b7a8eaed0",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 3.18s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-078-test_semantic_v144": {
       "qual_id": "UWG-078-test_semantic_v144",
@@ -2368,14 +3256,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "cf1159914caf2560",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:02:35+00:00",
+        "raw_stdout_sha256": "776001338cc333c1b88dded71d0729417feffdab091dd065f7e7a839e34ce672",
+        "stdout_tail": "..............                                                           [100%]\n14 passed in 0.48s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-079-test_structural_discovery_v083": {
       "qual_id": "UWG-079-test_structural_discovery_v083",
@@ -2398,14 +3298,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "369795131af707f2",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:02:39+00:00",
+        "raw_stdout_sha256": "11cb2f34ebc164c029e096bb0776701071a376a435c64a2f4162d4f39ccefd4c",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 2.83s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-080-test_structural_generalization_v095": {
       "qual_id": "UWG-080-test_structural_generalization_v095",
@@ -2428,14 +3340,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "02eb6a23fefad168",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:02:42+00:00",
+        "raw_stdout_sha256": "bb33dffc7f90fa16dec2c04086faaaa37e7df0e6208cdd382848b30ddc128470",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 2.45s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-081-test_structural_patrimony_v096": {
       "qual_id": "UWG-081-test_structural_patrimony_v096",
@@ -2458,14 +3382,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "eb308255cd9d0d93",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:02:45+00:00",
+        "raw_stdout_sha256": "f0f6b60bd0564c33d85f0a4824a8470857ccf43076cfc041966e4d7460786c00",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 2.59s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-082-test_tech_ai_geopolitics_v106": {
       "qual_id": "UWG-082-test_tech_ai_geopolitics_v106",
@@ -2488,14 +3424,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "6f89462920674f30",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:02:46+00:00",
+        "raw_stdout_sha256": "09229b326b028651d725fa47cd1bae9fd8e0145ff8779bdb84ae2762c00ab737",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 0.14s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-083-test_transfer_v146": {
       "qual_id": "UWG-083-test_transfer_v146",
@@ -2518,14 +3466,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "aa642d0795abb683",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:02:48+00:00",
+        "raw_stdout_sha256": "3834b447ba96661d0fb86481a51670043c9472547a153ef5213c7ba6f0bcf09a",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 1.36s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-084-test_transformation_networks_v064": {
       "qual_id": "UWG-084-test_transformation_networks_v064",
@@ -2548,14 +3508,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "97881bb04cf2ab24",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:02:52+00:00",
+        "raw_stdout_sha256": "ba53b99a1b3e9af9b131c2cb09a65214aa51a7967f6029e4b89832726bc84a33",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 3.45s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-085-test_tree34_anti_ouroboros_v117": {
       "qual_id": "UWG-085-test_tree34_anti_ouroboros_v117",
@@ -2578,14 +3550,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "d57fbd0376ea7e56",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:02:53+00:00",
+        "raw_stdout_sha256": "615346574e154b3beff92a0c3300cc216b1d715cbac6441c7dbf923797c8c68f",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 0.19s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-086-test_tree34_backbone_v116": {
       "qual_id": "UWG-086-test_tree34_backbone_v116",
@@ -2608,14 +3592,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "86a360a95bbe61df",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:02:54+00:00",
+        "raw_stdout_sha256": "7fefcaf66f6e7137767bc25d16d128cbf7b8617ad0b6f14fbf9a0b8e7fdd81cd",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 0.17s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-087-test_tree34_taxonomy_v118": {
       "qual_id": "UWG-087-test_tree34_taxonomy_v118",
@@ -2638,14 +3634,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": false,
+        "returncode": 1,
+        "source_sha256": "95db86afa9c87b8a",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:02:58+00:00",
+        "raw_stdout_sha256": "212211e60da2c666732a0ffb6581c62c76afc9ce16fbda8d16d094904dd38f7a",
+        "stdout_tail": "_canonical_verified\"] is True\n>       assert tree[\"canonical_db_bytes_unchanged\"] == before_bytes\nE       assert 3490471936 == 3494367232\n\ntests\\test_tree34_taxonomy_v118.py:223: AssertionError\n=========================== short test summary info ===========================\nFAILED tests/test_tree34_taxonomy_v118.py::test_v118_real_canonical_data_taxonomy_and_brody_cases\n1 failed, 2 passed in 3.61s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "TEST_ECHOUE"
     },
     "UWG-088-test_tree_science_v141": {
       "qual_id": "UWG-088-test_tree_science_v141",
@@ -2668,14 +3676,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "850f1fb76e9e8151",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:03:00+00:00",
+        "raw_stdout_sha256": "c928e2b325450f4fe53ea38feef281d6c7aed611956284bd9706a12f60e5c96a",
+        "stdout_tail": ".......                                                                  [100%]\n7 passed in 1.09s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-089-test_ui_tree34_v121": {
       "qual_id": "UWG-089-test_ui_tree34_v121",
@@ -2698,14 +3718,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "56dbbe7ac7e50d34",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:03:27+00:00",
+        "raw_stdout_sha256": "6d5fc4413fabf937dce3b146af7d109740bce23293e0deb801a66e81c461ad71",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 25.60s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-090-test_universal_activation_v063": {
       "qual_id": "UWG-090-test_universal_activation_v063",
@@ -2728,14 +3760,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "d2f7b4aa84331b83",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:04:37+00:00",
+        "raw_stdout_sha256": "51125e34a87d5c3b9ecf99c479170ccaac578ae1f9a147429f520de18de18a3e",
+        "stdout_tail": ".....                                                                    [100%]\n5 passed in 6.40s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-091-test_universal_canonical_v057": {
       "qual_id": "UWG-091-test_universal_canonical_v057",
@@ -2758,14 +3802,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "4a10b292c866cd6f",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:04:44+00:00",
+        "raw_stdout_sha256": "f9662ca1302786b219f0a3b11c2a9f6f2afb1f5f81457d8f0d7cd55f0ebee5bb",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 5.26s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-092-test_universal_closure_v039": {
       "qual_id": "UWG-092-test_universal_closure_v039",
@@ -2788,14 +3844,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "6a86e3e6e39d0ab6",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:04:51+00:00",
+        "raw_stdout_sha256": "5d34697d525519d4a598dbaa968809aa0ca2409d1d46695adce904380e3fd6f3",
+        "stdout_tail": ".........                                                                [100%]\n9 passed in 6.48s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-093-test_universal_combinatorial_v056": {
       "qual_id": "UWG-093-test_universal_combinatorial_v056",
@@ -2818,14 +3886,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "d77ab9123634f262",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:04:57+00:00",
+        "raw_stdout_sha256": "cd268e8959c0384b05bd0c7b48aeb445a67c333c2aa0d47ca1495eec0e7e72c8",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 4.74s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-094-test_universal_composition_v054": {
       "qual_id": "UWG-094-test_universal_composition_v054",
@@ -2848,14 +3928,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "2a9594622a080ec2",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:05:03+00:00",
+        "raw_stdout_sha256": "284fd4a7f4e10df8f100e46242296a696e63adfeee91c265dd2e615736914253",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 4.33s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-095-test_universal_consolidation_v051": {
       "qual_id": "UWG-095-test_universal_consolidation_v051",
@@ -2878,14 +3970,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "b7441f8b097cb42f",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:05:08+00:00",
+        "raw_stdout_sha256": "1c9eab653e6915f1909f9e708090944ae6fb111fae1e071c73ce555def757ae9",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 4.66s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-096-test_universal_construction_v046": {
       "qual_id": "UWG-096-test_universal_construction_v046",
@@ -2908,14 +4012,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "52c3b89a1d480fed",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:05:15+00:00",
+        "raw_stdout_sha256": "557dc28bf530cc1417ff84d5135ee2fa41fce2c875e8d24f37df01070636738c",
+        "stdout_tail": ".....                                                                    [100%]\n5 passed in 5.13s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-097-test_universal_convergence_v040": {
       "qual_id": "UWG-097-test_universal_convergence_v040",
@@ -2938,14 +4054,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "3ccabe82a6e0137d",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:05:22+00:00",
+        "raw_stdout_sha256": "75f025375ea2dc5715b70dedf39d2b784411cb0732169d199a4ff0fbc941f9e4",
+        "stdout_tail": "........                                                                 [100%]\n8 passed in 6.08s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-098-test_universal_convergence_v043": {
       "qual_id": "UWG-098-test_universal_convergence_v043",
@@ -2968,14 +4096,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "376f9ed038bf194c",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:05:29+00:00",
+        "raw_stdout_sha256": "edc41597ba96b8ee34654f6f1f420c00c860940d2a9810d81c0cce9aaf91f82e",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 5.45s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-099-test_universal_convergence_v075": {
       "qual_id": "UWG-099-test_universal_convergence_v075",
@@ -2998,14 +4138,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "d5bb2b6c2f3b825c",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:05:36+00:00",
+        "raw_stdout_sha256": "38309df01adc338c50cec930b8be2f754f74dba3c0650225ba0452f8680d6520",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 4.89s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-100-test_universal_crystallization_v060": {
       "qual_id": "UWG-100-test_universal_crystallization_v060",
@@ -3028,14 +4180,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "2ef43460ad851b83",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:06:46+00:00",
+        "raw_stdout_sha256": "57a0047b375c7cccfeed38aceaaa13dea74288de55f0b9790139d13e0cad7482",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 4.90s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-101-test_universal_deepening_v038": {
       "qual_id": "UWG-101-test_universal_deepening_v038",
@@ -3058,14 +4222,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "b1820132a6542016",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:06:55+00:00",
+        "raw_stdout_sha256": "18eeda5ad78948f2a2185684fd3b47e3806364b8e64534709d11a8e75df25190",
+        "stdout_tail": ".......                                                                  [100%]\n7 passed in 8.32s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-102-test_universal_deepening_v044": {
       "qual_id": "UWG-102-test_universal_deepening_v044",
@@ -3088,14 +4264,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "76069348a78e9197",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:07:03+00:00",
+        "raw_stdout_sha256": "4d268860242af3d9e6ef93340adabd7a713003046325f002f5381c9eebb6876d",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 6.18s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-103-test_universal_differential_v055": {
       "qual_id": "UWG-103-test_universal_differential_v055",
@@ -3118,14 +4306,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "89e18b69863360fb",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:07:10+00:00",
+        "raw_stdout_sha256": "06dd4fc9ebab646804a7ec2d92df16c3bcff1d2fc1933ca8f5fe081b10b551de",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 5.45s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-104-test_universal_expansion_v045": {
       "qual_id": "UWG-104-test_universal_expansion_v045",
@@ -3148,14 +4348,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "7d2b96f31475776b",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:07:17+00:00",
+        "raw_stdout_sha256": "cdbd0892e0a5d6460c8481558bf1890531cceb88fa223fe8f9adc3990f26a7be",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 6.04s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-105-test_universal_expansion_v047": {
       "qual_id": "UWG-105-test_universal_expansion_v047",
@@ -3178,14 +4390,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "255d3a510edd22ee",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:07:24+00:00",
+        "raw_stdout_sha256": "50013f56091823b16f71c2c0fa84e2440de8c4d06de036e9b1283169b5d855b8",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 5.84s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-106-test_universal_expansion_v049": {
       "qual_id": "UWG-106-test_universal_expansion_v049",
@@ -3208,14 +4432,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "e06d48a2cfe3aa56",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:07:31+00:00",
+        "raw_stdout_sha256": "ef7854f04c37ba1605a0dd8e9b3f8814f7a5ebb62b5a84732759675653df930f",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 5.41s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-107-test_universal_exploitability_v074": {
       "qual_id": "UWG-107-test_universal_exploitability_v074",
@@ -3238,14 +4474,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "46d2f7a9e2666753",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:07:36+00:00",
+        "raw_stdout_sha256": "4052203a885930775308d4af9315d2aa28ec2c1d697a8512332369c0bbe079f3",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 4.27s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-108-test_universal_exploitation_v035": {
       "qual_id": "UWG-108-test_universal_exploitation_v035",
@@ -3268,14 +4516,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "a0ee01f0db6faaf8",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:07:46+00:00",
+        "raw_stdout_sha256": "35130c813f2be95ffa439ec474ec0a035f4de2f240c8d92684206d96084a1a10",
+        "stdout_tail": "..............                                                           [100%]\n14 passed in 8.38s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-109-test_universal_fractal_v059": {
       "qual_id": "UWG-109-test_universal_fractal_v059",
@@ -3298,14 +4558,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "4d5c8cff69c6c028",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:08:54+00:00",
+        "raw_stdout_sha256": "dc97a0687668243d38cbb1dc636cedf1c369149391830a9812de51939eb27628",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 4.03s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-110-test_universal_frieze_v105": {
       "qual_id": "UWG-110-test_universal_frieze_v105",
@@ -3328,14 +4600,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "6d36f5d8bf92651c",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:08:55+00:00",
+        "raw_stdout_sha256": "93c97c10af4fc8b54296201243c032c5e8295479ca6b4adc06019033d6f9e282",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 0.20s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-111-test_universal_knowledge_circulation_v041": {
       "qual_id": "UWG-111-test_universal_knowledge_circulation_v041",
@@ -3358,14 +4642,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "eebf2b7ccd9acc23",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:09:01+00:00",
+        "raw_stdout_sha256": "03ce26f0f6da88c37d2171da7c824cad5500bbf6ec82506385d3c5d6b1383802",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 4.38s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-112-test_universal_networks_v061": {
       "qual_id": "UWG-112-test_universal_networks_v061",
@@ -3388,14 +4684,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "9b9fe8912b346165",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:09:06+00:00",
+        "raw_stdout_sha256": "b59a4daef991771cc829c9e046af8bf8d20718e039f0befbc6c288e97a5fb636",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 4.00s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-113-test_universal_patrimony_v048": {
       "qual_id": "UWG-113-test_universal_patrimony_v048",
@@ -3418,14 +4726,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "f7e78c66cef62d77",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:09:12+00:00",
+        "raw_stdout_sha256": "6ca051c5a339794fddefdd2520767b19beb93014dd0e7326782fb3e562d2fb4c",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 5.11s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-114-test_universal_recursive_v053": {
       "qual_id": "UWG-114-test_universal_recursive_v053",
@@ -3448,14 +4768,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "156dfe81447696ea",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:09:19+00:00",
+        "raw_stdout_sha256": "c53ea0e64d8f9bc1c57aa891246f63b6020cb8239abc26ceb09c1e836fdfe98b",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 5.27s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-115-test_universal_representation_v034": {
       "qual_id": "UWG-115-test_universal_representation_v034",
@@ -3478,14 +4810,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "6d01d0a17f5c4c30",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:09:28+00:00",
+        "raw_stdout_sha256": "1f0b84150e0f65ac4eea224c4ed72d0ad9f27e3ca0c89b6716fe13ab9b546b0b",
+        "stdout_tail": "..........                                                               [100%]\n10 passed in 7.81s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-116-test_universal_scale_v052": {
       "qual_id": "UWG-116-test_universal_scale_v052",
@@ -3508,14 +4852,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "cd2c31d045141760",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:09:34+00:00",
+        "raw_stdout_sha256": "ce3d50897cb3f8b0deb52622981176393c0be3f6597dbfcce91606935c84965d",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 5.03s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-117-test_universal_semantic_v062": {
       "qual_id": "UWG-117-test_universal_semantic_v062",
@@ -3538,14 +4894,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "f86046e2e289c046",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:09:39+00:00",
+        "raw_stdout_sha256": "3bf96d87f9c66e0840ced2b875f4d0dbf94561b40d41f737d431588e79101720",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 3.63s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-118-test_universal_structural_v050": {
       "qual_id": "UWG-118-test_universal_structural_v050",
@@ -3568,14 +4936,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "63b79e7e3a2a3582",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:09:44+00:00",
+        "raw_stdout_sha256": "37e946703ae61a760ffdb995f61836bbde4f35d8b0940c11cf71af66cec22012",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 4.12s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-119-test_universal_traversal_v036": {
       "qual_id": "UWG-119-test_universal_traversal_v036",
@@ -3598,14 +4978,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "7601bb566b745fbe",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:09:53+00:00",
+        "raw_stdout_sha256": "424b6cec6b1fec73000193e97ac779b9f9d79242fb78971ee21e3ae43c1fd631",
+        "stdout_tail": ".........                                                                [100%]\n9 passed in 7.73s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-120-test_universal_unified_v058": {
       "qual_id": "UWG-120-test_universal_unified_v058",
@@ -3628,14 +5020,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "7ac6021814f46672",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:11:00+00:00",
+        "raw_stdout_sha256": "52c9d921a383833533857f18811efe02aa0bedc1658a71aca28488da8b34df88",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 3.26s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-121-test_universe_overview_v113": {
       "qual_id": "UWG-121-test_universe_overview_v113",
@@ -3658,14 +5062,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": false,
+        "returncode": 1,
+        "source_sha256": "28d27542faebf8bf",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:11:05+00:00",
+        "raw_stdout_sha256": "6f3b9b725c2cbae1cee64216f1d9d22c400e5113f819997df88de93928476adb",
+        "stdout_tail": "content=\"width=device-...tState(null, null);\\n  }\\n\\n  window.addEventListener(\"DOMContentLoaded\", boot);\\n})();\\n</script>\\n</body>\\n</html>\\n'\n\ntests\\test_universe_overview_v113.py:96: AssertionError\n=========================== short test summary info ===========================\nFAILED tests/test_universe_overview_v113.py::test_v113_complete_overview_and_group_domain_drilldown\n1 failed in 3.54s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "TEST_ECHOUE"
     },
     "UWG-122-test_v013_semantic_epistemic": {
       "qual_id": "UWG-122-test_v013_semantic_epistemic",
@@ -3688,14 +5104,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "b578d23bce3557dc",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:11:10+00:00",
+        "raw_stdout_sha256": "72b02eec986076b9f4a9702ba83fb1bdc797a3b2368ece7708b373b3c38cc707",
+        "stdout_tail": ".............                                                            [100%]\n13 passed in 3.95s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-123-test_v014_comprehension": {
       "qual_id": "UWG-123-test_v014_comprehension",
@@ -3718,14 +5146,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "aeb18c892691aa87",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:11:22+00:00",
+        "raw_stdout_sha256": "454e704f8057fc503b85dd4b33ac7a65fc25a981728e42d119bafda197663045",
+        "stdout_tail": ".....                                                                    [100%]\n5 passed in 10.66s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-124-test_v015_semantic_composition": {
       "qual_id": "UWG-124-test_v015_semantic_composition",
@@ -3748,14 +5188,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "501df838a26e2a35",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:11:38+00:00",
+        "raw_stdout_sha256": "f71880d7dcccbf849d5a2869784f51cc569e2d6f74a70c536af720a76f298465",
+        "stdout_tail": "......                                                                   [100%]\n6 passed in 13.71s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-125-test_v016_dynamic_semantic_learning": {
       "qual_id": "UWG-125-test_v016_dynamic_semantic_learning",
@@ -3778,14 +5230,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "403322db697b3d41",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:11:52+00:00",
+        "raw_stdout_sha256": "0defd309ef79958d65f1aa3b4cf02604bfe3d2aa5ea58042b4e77b53bd393b84",
+        "stdout_tail": ".....                                                                    [100%]\n5 passed in 12.46s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-126-test_v017_functional_chains": {
       "qual_id": "UWG-126-test_v017_functional_chains",
@@ -3808,14 +5272,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "014c0fd23ac2f4c6",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:12:07+00:00",
+        "raw_stdout_sha256": "21a854ca10c7e8d09de6f77c5b51726747b7c3a50c2833fb0f08e7919c3e4e67",
+        "stdout_tail": "........                                                                 [100%]\n8 passed in 12.78s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-127-test_v018_method_experience": {
       "qual_id": "UWG-127-test_v018_method_experience",
@@ -3838,14 +5314,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "2166b225b90dce89",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:13:15+00:00",
+        "raw_stdout_sha256": "560442cc2496f0e306524a060f004faf6ddcf7474654dc1ed92493f0761662d4",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 3.86s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-128-test_v020_cognitive_synthesis": {
       "qual_id": "UWG-128-test_v020_cognitive_synthesis",
@@ -3868,14 +5356,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "392f8e794380053f",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:13:20+00:00",
+        "raw_stdout_sha256": "49f9b9299fc6cbd1822ac43b39fd81d8c69e25213a1e37385bb3ed89de72d5d3",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 3.76s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-129-test_v021_cognitive_reconstruction": {
       "qual_id": "UWG-129-test_v021_cognitive_reconstruction",
@@ -3898,14 +5398,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "df122e13acd51b97",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:13:25+00:00",
+        "raw_stdout_sha256": "669a68ddd35224bb48aa24514adf379f0849856932ce81a541b3e1807e7c5b6c",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 3.37s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-130-test_v022_method_composition": {
       "qual_id": "UWG-130-test_v022_method_composition",
@@ -3928,14 +5440,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "434f44d7dfab06fe",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:13:32+00:00",
+        "raw_stdout_sha256": "9a27e78bc0d12a2b8f09fc72f4d5b35a4e724e75ea0fc57f561d5e8d80399914",
+        "stdout_tail": "........                                                                 [100%]\n8 passed in 5.73s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-131-test_v024_scientific_campaign": {
       "qual_id": "UWG-131-test_v024_scientific_campaign",
@@ -3958,14 +5482,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "cb0bd88b9d94e8ca",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:13:44+00:00",
+        "raw_stdout_sha256": "62bc4e98d05e995db0f85932b58bb42aa18b3f086c0550154ee34e4e7eba63e0",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 10.11s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-132-test_v025_structural_intelligence": {
       "qual_id": "UWG-132-test_v025_structural_intelligence",
@@ -3988,14 +5524,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "d4d7c3231aaaf96b",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:13:51+00:00",
+        "raw_stdout_sha256": "8f33cfca7e440f9ead83560edf282fe9fcf77f4501f1faa3e96a64f0ce21d7c4",
+        "stdout_tail": ".........                                                                [100%]\n9 passed in 6.24s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-133-test_v026_vertical_cognition": {
       "qual_id": "UWG-133-test_v026_vertical_cognition",
@@ -4018,14 +5566,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "007daa949f88b426",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:13:55+00:00",
+        "raw_stdout_sha256": "dca83e9de72b001067ceb0e0fb834819ed85ee10867279b2a5909e3ca66203d2",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 3.06s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-134-test_v027_semantic_deepening": {
       "qual_id": "UWG-134-test_v027_semantic_deepening",
@@ -4048,14 +5608,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "56f59beb1af6bb50",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:14:00+00:00",
+        "raw_stdout_sha256": "43c007d932c5a12977e5b9f8a3e70d93b48f4a90af77c95deb0f1da14cf876c6",
+        "stdout_tail": "....                                                                     [100%]\n4 passed in 4.30s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-135-test_v028_native_closure": {
       "qual_id": "UWG-135-test_v028_native_closure",
@@ -4078,14 +5650,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "e263cb407c296bdb",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:14:14+00:00",
+        "raw_stdout_sha256": "bcc202dd90f63bbf0a26641d23dea54448d405eb075bf4053c03279c303fc553",
+        "stdout_tail": "..........                                                               [100%]\n10 passed in 11.81s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-136-test_v029_historical_flow_adapter": {
       "qual_id": "UWG-136-test_v029_historical_flow_adapter",
@@ -4108,14 +5692,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "3e0d3c268b715401",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:15:27+00:00",
+        "raw_stdout_sha256": "d46a5dc3d6e5b32f6fc559a38e3dee24c269a84dd060a286d070e9ab5933928e",
+        "stdout_tail": "...................                                                      [100%]\n19 passed in 7.54s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-137-test_v029_modal_partial_acquisition": {
       "qual_id": "UWG-137-test_v029_modal_partial_acquisition",
@@ -4138,14 +5734,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "436e01ab656afc8a",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:15:30+00:00",
+        "raw_stdout_sha256": "ebe7616af2106c5a70f8921beb67cd42a995ff8b95248ec550c72100dbbc6554",
+        "stdout_tail": ".                                                                        [100%]\n1 passed in 2.46s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-138-test_v029_typed_world_representation": {
       "qual_id": "UWG-138-test_v029_typed_world_representation",
@@ -4168,14 +5776,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "af6147bc0f49db28",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:15:34+00:00",
+        "raw_stdout_sha256": "2fccdf3af5d130ca3f3ec8f26f394791dba9ab568a27b1aad6bf0e5adb0fc659",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 2.81s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-139-test_v031_europepmc_jats": {
       "qual_id": "UWG-139-test_v031_europepmc_jats",
@@ -4198,14 +5818,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "1ed77ea3436161ac",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:15:35+00:00",
+        "raw_stdout_sha256": "e531f9807c48228f2aaa1736969d698b614219646b0162df322d768bfbaa6331",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 0.69s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-140-test_v031_scientific_generalization": {
       "qual_id": "UWG-140-test_v031_scientific_generalization",
@@ -4228,14 +5860,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "79c13abc8f0c9865",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:15:39+00:00",
+        "raw_stdout_sha256": "b2b904f9be22abafabd615aa568280b4b97f86afe5b9781e7d226e8884e7bb6a",
+        "stdout_tail": "..                                                                       [100%]\n2 passed in 3.09s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-141-test_v032_functional_expansion": {
       "qual_id": "UWG-141-test_v032_functional_expansion",
@@ -4258,14 +5902,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "b7d1d424f03ba9cd",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:15:47+00:00",
+        "raw_stdout_sha256": "c9cbb0677b63997a226d8dc8c52566a2531307161c34721b43a398b3d38806c9",
+        "stdout_tail": "...........                                                              [100%]\n11 passed in 6.74s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-142-test_v05_cumulative": {
       "qual_id": "UWG-142-test_v05_cumulative",
@@ -4288,14 +5944,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "87f7b6a285ee22c6",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:15:58+00:00",
+        "raw_stdout_sha256": "2fd2406d0097e0e039d650ca3b1c897a1226779411c11d940a1157a8a1f45598",
+        "stdout_tail": "...                                                                      [100%]\n3 passed in 9.25s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-143-test_v06_confrontation_transfer": {
       "qual_id": "UWG-143-test_v06_confrontation_transfer",
@@ -4318,14 +5986,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "33ae79e9ee0e621e",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:16:05+00:00",
+        "raw_stdout_sha256": "e95bd7fd82162d0be7382e4247b3023df7edd096ead71d8017e4f0ac272cc319",
+        "stdout_tail": "..........                                                               [100%]\n10 passed in 6.46s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-144-test_v07_semantic_revision": {
       "qual_id": "UWG-144-test_v07_semantic_revision",
@@ -4348,14 +6028,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "607d84192b3a842d",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:16:11+00:00",
+        "raw_stdout_sha256": "e34cff52bdcd8400e043b8a42533dc5325ec751f01f5a23577b58effec27d76c",
+        "stdout_tail": "..........                                                               [100%]\n10 passed in 4.59s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-145-test_v08_exploration": {
       "qual_id": "UWG-145-test_v08_exploration",
@@ -4378,14 +6070,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "8a3b434a8771132a",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:16:20+00:00",
+        "raw_stdout_sha256": "db25fd710160963e980ace2d253ec6abf8eb2f1b9a7ed094e5c9c470a3cbbd9d",
+        "stdout_tail": "..........                                                               [100%]\n10 passed in 7.76s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     },
     "UWG-146-test_v09_doctrine": {
       "qual_id": "UWG-146-test_v09_doctrine",
@@ -4408,14 +6112,26 @@
       "authority_required": false,
       "authority_granted": true,
       "missing_dependencies": [],
-      "existing_proof": null,
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "761cd83987ab8422",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "isolated_copy": false,
+        "executed_at": "2026-12-31T07:17:30+00:00",
+        "raw_stdout_sha256": "59675192c30ba8a530db5df6d4b4826706eb2afb45876857df29ad79d2cb6721",
+        "stdout_tail": ".....                                                                    [100%]\n5 passed in 5.31s\n",
+        "stderr_tail": ""
+      },
       "deferred": false,
       "isolated_copy": false,
       "preconditions": [
         "universal-world-graph_local_present"
       ],
       "auto_repair_allowed": false,
-      "state": "TEST_DISPONIBLE_NON_EXECUTE"
+      "state": "PREUVE_EXISTANTE_VALIDE"
     }
   },
   "missing_proof_obligations": []

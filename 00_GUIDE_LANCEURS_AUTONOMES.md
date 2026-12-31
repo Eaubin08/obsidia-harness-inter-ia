@@ -132,7 +132,17 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\qualification\run_
 
 ---
 
-### G. Qualification cumulative du Harness et actualisation de Tooling *(Validées)*
+### G. `scripts\run_analysis_knowledge.ps1` *(Validé — Analyse autonome des résultats existants, 0 LLM)*
+- **Fonction exacte** : classe déterministement les échecs et blocages (`9` causes), calcule le bilan scientifique par chantier, génère la file de traitement des anomalies (`130_FILE_TRAITEMENT_ANOMALIES.json`, `5` catégories) et le bilan (`131_BILAN_SCIENTIFIQUE_RESULTATS_EXISTANTS.json`, `132_CHECKPOINT_ANALYSE_RESULTATS.md`), sans relancer aucun test ni appeler de LLM.
+- **Commande prête à copier-coller** :
+```powershell
+$Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$Harness\scripts\run_analysis_knowledge.ps1" -MachineId "PC_PORTABLE"
+```
+
+---
+
+### H. Qualification cumulative du Harness et actualisation de Tooling *(Validées)*
 - **Qualification cumulative `142/142` du Harness (`run_prequalification.py`)** :
 ```powershell
 $Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
@@ -183,6 +193,7 @@ $Harness = Join-Path $env:USERPROFILE "Desktop\HARNESS_INTER_IA_CANONIQUE_LOT13"
 - `qualification/run_wmi_observed.ps1`
 - `scripts/restore_and_verify_fixed.ps1`
 - `scripts/run_all_autonomous.ps1`
+- `scripts/run_analysis_knowledge.ps1`
 - `scripts/run_capitalisation.ps1`
 - `scripts/run_chantier_queue.ps1`
 - `scripts/run_maturity_campaign.ps1`

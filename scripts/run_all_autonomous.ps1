@@ -1,4 +1,4 @@
-param(
+﻿param(
     [string[]]$Chantiers = @("Universal_World_Graph","Brody","Obsidure","Education"),
     [int]$SliceSeconds = 600,
     [int]$TotalMaxSeconds = 14400,
@@ -57,7 +57,24 @@ try {
         # Verifier s'il reste des items executables dans les files ciblees
         $py = Join-Path $Root ".venv\Scripts\python.exe"
         if (!(Test-Path $py)) { $py = "python" }
-        $pending = & $py -B -c "import json, pathlib; r=pathlib.Path(r'$Root')/'queues'; ch=$('$($Chantiers -join ",")').split(','); print(sum(1 for c in ch for it in json.loads((r/f'{c}_queue.json').read_text(encoding='utf-8'))['items'].values() if it['state'] in ('TEST_DISPONIBLE_NON_EXECUTE','PREUVE_OBSOLETE','PREUVE_A_CORROBORER')))"
+        $pendingCode = @"
+import json, pathlib, sys
+r = pathlib.Path(sys.argv[1]) / 'queues'
+states = ('TEST_DISPONIBLE_NON_EXECUTE', 'PREUVE_OBSOLETE', 'PREUVE_A_CORROBORER')
+print(sum(1 for c in sys.argv[2:] for it in json.loads((r / (c + '_queue.json')).read_text(encoding='utf-8-sig'))['items'].values() if it['state'] in states))
+"@
+        $pending = & $py -B -c $pendingCode $Root @Chantiers
+
+        if ($LASTEXITCODE -ne 0) {
+            throw "PENDING_COUNT_FAILED"
+        }
+
+        if ("$pending" -notmatch '^\d+$') {
+            throw "PENDING_COUNT_INVALID"
+        }
+
+        Write-Host "QUALIFICATIONS_RESTANTES=$pending"
+
         if ([int]$pending -eq 0) { break }
     }
 
