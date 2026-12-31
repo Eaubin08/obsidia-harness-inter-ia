@@ -1,0 +1,75 @@
+{
+  "schema": "lot10_quater/def08-sealing-results/1",
+  "executed_at": "2026-12-31T05:23:07+00:00",
+  "all_ok": true,
+  "campaign_cases": [
+    {
+      "campaign_id": "CAMP-SUCCESS",
+      "final_state": "PASS",
+      "sealed": true,
+      "verify_ok": true,
+      "checked_files": 4,
+      "self_excluded": true,
+      "checkpoint_bytes_match": true,
+      "receipt_covered": true,
+      "passed": true
+    },
+    {
+      "campaign_id": "CAMP-FUNC-FAIL",
+      "final_state": "FAIL",
+      "sealed": true,
+      "verify_ok": true,
+      "checked_files": 4,
+      "self_excluded": true,
+      "checkpoint_bytes_match": true,
+      "receipt_covered": true,
+      "passed": true
+    },
+    {
+      "campaign_id": "CAMP-INTERRUPTED",
+      "final_state": "ABORTED_INTERRUPTED",
+      "sealed": true,
+      "verify_ok": true,
+      "checked_files": 4,
+      "self_excluded": true,
+      "checkpoint_bytes_match": true,
+      "receipt_covered": true,
+      "passed": true
+    },
+    {
+      "campaign_id": "CAMP-TECH-ERR",
+      "final_state": "ERROR:simulated_technical_error",
+      "sealed": true,
+      "verify_ok": true,
+      "checked_files": 4,
+      "self_excluded": true,
+      "checkpoint_bytes_match": true,
+      "receipt_covered": true,
+      "passed": true
+    },
+    {
+      "campaign_id": "CAMP-DEP-UNAVAIL",
+      "final_state": "FAIL_DEPENDENCY_UNAVAILABLE",
+      "sealed": true,
+      "verify_ok": true,
+      "checked_files": 4,
+      "self_excluded": true,
+      "checkpoint_bytes_match": true,
+      "receipt_covered": true,
+      "passed": true
+    },
+    {
+      "campaign_id": "CAMP-TIMEOUT",
+      "final_state": "ABORTED_BUDGET:prequalification_max_seconds_exceeded",
+      "sealed": true,
+      "verify_ok": true,
+      "checked_files": 4,
+      "self_excluded": true,
+      "checkpoint_bytes_match": true,
+      "receipt_covered": true,
+      "passed": true
+    }
+  ],
+  "new_campaign_isolation_ok": true,
+  "post_seal_checkpoint_rewrite_detected": true
+}

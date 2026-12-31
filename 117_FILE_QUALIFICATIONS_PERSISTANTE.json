@@ -1,0 +1,144 @@
+{
+  "schema": "obsidia/qual-queue/1",
+  "items": {
+    "Q-OP01": {
+      "qual_id": "Q-OP01",
+      "scope": "Harness_Inter_IA",
+      "command": [
+        "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "tests.test_operational_01"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13",
+      "source_sha256": "op01",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 95,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "op01",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "executed_at": "2026-12-31T05:41:15+00:00",
+        "raw_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "deferred": false,
+      "auto_repair_allowed": false,
+      "state": "PREUVE_EXISTANTE_VALIDE"
+    },
+    "Q-OP03-LOT04": {
+      "qual_id": "Q-OP03-LOT04",
+      "scope": "P1",
+      "command": [
+        "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "tests.test_operational_03"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13",
+      "source_sha256": "op03",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 90,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "op03",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "executed_at": "2026-12-31T05:41:18+00:00",
+        "raw_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "deferred": false,
+      "auto_repair_allowed": false,
+      "state": "PREUVE_EXISTANTE_VALIDE"
+    },
+    "Q-OP04-TRANSPORT": {
+      "qual_id": "Q-OP04-TRANSPORT",
+      "scope": "Harness_Inter_IA",
+      "command": [
+        "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "tests.test_operational_04"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13",
+      "source_sha256": "op04",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 85,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": {
+        "passed": true,
+        "returncode": 0,
+        "source_sha256": "op04",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "executed_at": "2026-12-31T05:41:20+00:00",
+        "raw_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "deferred": false,
+      "auto_repair_allowed": false,
+      "state": "PREUVE_EXISTANTE_VALIDE"
+    },
+    "Q-BRODY-ACTIVE-DEFERRED": {
+      "qual_id": "Q-BRODY-ACTIVE-DEFERRED",
+      "scope": "Brody",
+      "command": null,
+      "cwd": null,
+      "source_sha256": "brody",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 10,
+      "authority_required": true,
+      "authority_granted": false,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "auto_repair_allowed": false,
+      "state": "EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
+    },
+    "Q-KX108-FROZEN-AUTH": {
+      "qual_id": "Q-KX108-FROZEN-AUTH",
+      "scope": "P1",
+      "command": null,
+      "cwd": null,
+      "source_sha256": "kx108",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 10,
+      "authority_required": true,
+      "authority_granted": false,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "auto_repair_allowed": false,
+      "state": "EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
+    }
+  },
+  "missing_proof_obligations": [
+    {
+      "qual_id": "Q-BRODY-ACTIVE-DEFERRED",
+      "scope": "Brody",
+      "state": "EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
+    },
+    {
+      "qual_id": "Q-KX108-FROZEN-AUTH",
+      "scope": "P1",
+      "state": "EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
+    }
+  ]
+}

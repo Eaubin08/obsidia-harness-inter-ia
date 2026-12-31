@@ -1,0 +1,36 @@
+{
+  "schema": "obsidia/qual-queue/1",
+  "items": {
+    "HARNESS-CUMULATIVE-142": {
+      "qual_id": "HARNESS-CUMULATIVE-142",
+      "scope": "Harness_Inter_IA",
+      "command": [
+        ".\\.venv\\Scripts\\python.exe",
+        "-B",
+        "run_prequalification.py",
+        "--max-seconds",
+        "1800"
+      ],
+      "cwd": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13",
+      "source_sha256": "c45ae16ea3432313",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 100,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": {
+        "passed": true,
+        "source_sha256": "c45ae16ea3432313",
+        "deps_hash": "default",
+        "params_hash": "default",
+        "corroborated": true,
+        "campaign_id": "CAMP-LOT13-20261231T052219Z-0fee59"
+      },
+      "deferred": false,
+      "auto_repair_allowed": false,
+      "state": "PREUVE_EXISTANTE_VALIDE"
+    }
+  },
+  "missing_proof_obligations": []
+}

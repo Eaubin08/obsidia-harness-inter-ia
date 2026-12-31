@@ -1,0 +1,186 @@
+{
+  "schema": "lot13/final-cumulative-register/1",
+  "generated_at": "2026-12-30T18:36:25+00:00",
+  "isolated_historical_and_canonical_suites": {
+    "suites_total": 13,
+    "suites_passed": 13,
+    "suites_failed": 0,
+    "protected_spaces_intact": true,
+    "suites": [
+      {
+        "lot": "LOT02",
+        "reported_historical": "Référentiel normatif & matrice permissions",
+        "present": true,
+        "wired": true,
+        "executable": false,
+        "executed": true,
+        "isolated_workspace": true,
+        "status": "PASS"
+      },
+      {
+        "lot": "LOT03",
+        "reported_historical": "40 scénarios",
+        "present": true,
+        "wired": true,
+        "executable": true,
+        "executed": true,
+        "isolated_workspace": true,
+        "returncode": 0,
+        "duration_ms": 99314.7,
+        "status": "PASS"
+      },
+      {
+        "lot": "LOT04",
+        "reported_historical": "50 scénarios + 74 contre-exemples",
+        "present": true,
+        "wired": true,
+        "executable": true,
+        "executed": true,
+        "isolated_workspace": true,
+        "returncode": 0,
+        "duration_ms": 42462.5,
+        "status": "PASS"
+      },
+      {
+        "lot": "LOT05",
+        "reported_historical": "60 scénarios + 85 contre-exemples",
+        "present": true,
+        "wired": true,
+        "executable": true,
+        "executed": true,
+        "isolated_workspace": true,
+        "returncode": 0,
+        "duration_ms": 48945.0,
+        "status": "PASS"
+      },
+      {
+        "lot": "LOT06",
+        "reported_historical": "70 scénarios + 101 contre-exemples",
+        "present": true,
+        "wired": true,
+        "executable": true,
+        "executed": true,
+        "isolated_workspace": true,
+        "returncode": 0,
+        "duration_ms": 79367.7,
+        "status": "PASS"
+      },
+      {
+        "lot": "LOT07",
+        "reported_historical": "80 scénarios + 114 contre-exemples",
+        "present": true,
+        "wired": true,
+        "executable": true,
+        "executed": true,
+        "isolated_workspace": true,
+        "returncode": 0,
+        "duration_ms": 30756.4,
+        "status": "PASS"
+      },
+      {
+        "lot": "LOT07_BIS",
+        "reported_historical": "25 scénarios",
+        "present": true,
+        "wired": true,
+        "executable": true,
+        "executed": true,
+        "isolated_workspace": true,
+        "returncode": 0,
+        "duration_ms": 4494.2,
+        "status": "PASS"
+      },
+      {
+        "lot": "LOT08_TER",
+        "reported_historical": "120 scénarios + delta",
+        "present": true,
+        "wired": true,
+        "executable": true,
+        "executed": true,
+        "isolated_workspace": true,
+        "returncode": 0,
+        "duration_ms": 4934.4,
+        "status": "PASS"
+      },
+      {
+        "lot": "LOT09_BIS",
+        "reported_historical": "105 scénarios + 105 contre-exemples + 36 CLI",
+        "present": true,
+        "wired": true,
+        "executable": true,
+        "executed": true,
+        "isolated_workspace": true,
+        "returncode": 0,
+        "duration_ms": 27761.9,
+        "status": "PASS"
+      },
+      {
+        "lot": "LOT10_CONVERGENCE",
+        "reported_historical": "130 vérifications + DEF06-R/DEF08",
+        "present": true,
+        "wired": true,
+        "executable": true,
+        "executed": true,
+        "isolated_workspace": true,
+        "returncode": 0,
+        "duration_ms": 33085.3,
+        "status": "PASS"
+      },
+      {
+        "lot": "LOT11",
+        "reported_historical": "8 contrôles + agents A0",
+        "present": true,
+        "wired": true,
+        "executable": true,
+        "executed": true,
+        "isolated_workspace": true,
+        "returncode": 0,
+        "duration_ms": 3611.5,
+        "status": "PASS"
+      },
+      {
+        "lot": "LOT12",
+        "reported_historical": "21 contrôles critiques",
+        "present": true,
+        "wired": true,
+        "executable": true,
+        "executed": true,
+        "isolated_workspace": true,
+        "returncode": 0,
+        "duration_ms": 993.6,
+        "status": "PASS"
+      },
+      {
+        "lot": "LOT13",
+        "reported_historical": "18 étapes E2E + 12 négatifs",
+        "present": true,
+        "wired": true,
+        "executable": true,
+        "executed": true,
+        "isolated_workspace": true,
+        "returncode": 0,
+        "duration_ms": 17065.6,
+        "status": "PASS"
+      }
+    ]
+  },
+  "self_exploitation_and_ah": {
+    "all_ok": true,
+    "llm_calls": 0
+  },
+  "lot09_restitution": {
+    "schema": "lot13/lot09-registry-restitution-proof/1",
+    "source_path": "C:\\Users\\User\\Desktop\\LOT09_AGENTS_DELEGATION_INTER_IA_20261229\\13_REGISTRE_AGENTS_INITIAUX.json",
+    "destination_path": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\runtimes\\LOT09_BIS_CORRECTIONS_20261230\\13_REGISTRE_AGENTS_INITIAUX.json",
+    "source_sha256": "46bc0ce9e49e2cfee66059af036974070a874cbf62413fe0fc535d48dff9b8af",
+    "destination_sha256": "46bc0ce9e49e2cfee66059af036974070a874cbf62413fe0fc535d48dff9b8af",
+    "byte_identical": true,
+    "root_cause": [
+      "omission_de_restitution_dans_LOT09_BIS_CORRECTIONS_20261230",
+      "mauvaise_racine_laboratoire"
+    ],
+    "before_failure": "FileNotFoundError: 13_REGISTRE_AGENTS_INITIAUX.json (rc=1)",
+    "after_isolated_rc": 0
+  },
+  "scientific_categories_92_titles": 92,
+  "no_blind_addition_policy": true
+}

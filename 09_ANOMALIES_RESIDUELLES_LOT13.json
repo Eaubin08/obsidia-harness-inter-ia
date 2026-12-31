@@ -1,0 +1,11 @@
+{
+  "schema": "lot13/residual-anomalies/1",
+  "generated_at": "2026-12-30T17:56:55+00:00",
+  "anomalies": [
+    "12 originaux historiques indisponibles (conservés comme limites documentées)",
+    "Authentification réelle du fondateur non établie (Ed25519/HMAC labo uniquement)",
+    "Hooks Git OS globaux non déployés sur les dépôts utilisateurs (DEPLOYMENT=NONE)",
+    "WMI sans compteur de perte (borné par témoin subprocess.run)",
+    "Télémétrie crédits et tokens : UNKNOWN"
+  ]
+}

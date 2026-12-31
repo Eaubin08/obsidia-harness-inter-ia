@@ -1,0 +1,17 @@
+{
+  "schema": "operational-02/campaign-summary/1",
+  "campaign_id": "CAMP-OP02-20261231T041845Z-a758c4",
+  "executed_at": "2026-12-31T04:49:21+00:00",
+  "checks": 220,
+  "passed": 220,
+  "failed": 0,
+  "skipped": 0,
+  "final_state": "PASS",
+  "campaign_status": "COMPLETED",
+  "elapsed_active_s": 1800.2,
+  "interruptions": 0,
+  "runs": 1,
+  "disk_peak_mb": 0.891,
+  "llm_calls": 0,
+  "offline_no_ai_api": true
+}

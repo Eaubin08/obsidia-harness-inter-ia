@@ -1,0 +1,279 @@
+{
+  "schema": "consumption-probe/1",
+  "module_call_counts": {
+    "adaptateurs/inter_ia_adapters.py": 90,
+    "moteur/campaign_ledger.py": 169,
+    "moteur/cli_probe.py": 60,
+    "moteur/consumption_probe.py": 1,
+    "moteur/ext_tools_bridge.py": 230,
+    "moteur/lot11_resources.py": 1118,
+    "moteur/lot12_obligations.py": 22,
+    "moteur/lot14_io_optimizer.py": 440,
+    "moteur/lot15_graphify.py": 400,
+    "moteur/lot16_superpowers.py": 33,
+    "moteur/lot17_ponytail.py": 74,
+    "moteur/lot18_floorplan.py": 10,
+    "moteur/lot19_cli_anything.py": 43,
+    "moteur/lot21_coordination.py": 1056,
+    "moteur/lot22_quota_router.py": 272,
+    "moteur/lot23_machine_sync.py": 44,
+    "moteur/lot25_monitoring.py": 88,
+    "moteur/push_guard.py": 737,
+    "moteur/storage.py": 11487,
+    "obsidia_tooling/heritage.py": 8840
+  },
+  "per_context": {
+    "default": {
+      "moteur/campaign_ledger.py": 3,
+      "moteur/storage.py": 22,
+      "moteur/lot21_coordination.py": 2,
+      "moteur/lot11_resources.py": 2,
+      "moteur/lot22_quota_router.py": 1
+    },
+    "resource_contention": {
+      "moteur/lot11_resources.py": 242,
+      "moteur/storage.py": 1155,
+      "moteur/lot21_coordination.py": 44,
+      "moteur/lot22_quota_router.py": 11,
+      "moteur/campaign_ledger.py": 6
+    },
+    "kill_resume_no_double_effect": {
+      "moteur/lot11_resources.py": 44,
+      "moteur/storage.py": 462,
+      "moteur/lot21_coordination.py": 44,
+      "moteur/lot22_quota_router.py": 11,
+      "moteur/campaign_ledger.py": 9
+    },
+    "authority_denials": {
+      "moteur/lot19_cli_anything.py": 33,
+      "moteur/storage.py": 561,
+      "moteur/lot22_quota_router.py": 33,
+      "moteur/push_guard.py": 11,
+      "moteur/lot11_resources.py": 44,
+      "moteur/lot21_coordination.py": 44,
+      "moteur/campaign_ledger.py": 9
+    },
+    "obligation_gating": {
+      "moteur/lot12_obligations.py": 22,
+      "moteur/lot11_resources.py": 44,
+      "moteur/storage.py": 462,
+      "moteur/lot21_coordination.py": 44,
+      "moteur/campaign_ledger.py": 9,
+      "moteur/lot22_quota_router.py": 11
+    },
+    "tdd_observed": {
+      "moteur/lot16_superpowers.py": 33,
+      "moteur/lot11_resources.py": 44,
+      "moteur/storage.py": 462,
+      "moteur/lot21_coordination.py": 44,
+      "moteur/lot22_quota_router.py": 11,
+      "moteur/campaign_ledger.py": 6
+    },
+    "behavior_preservation": {
+      "moteur/lot17_ponytail.py": 44,
+      "moteur/lot11_resources.py": 44,
+      "moteur/storage.py": 462,
+      "moteur/lot21_coordination.py": 44,
+      "moteur/lot22_quota_router.py": 11,
+      "moteur/campaign_ledger.py": 9
+    },
+    "coordination_isolation": {
+      "moteur/lot21_coordination.py": 220,
+      "moteur/storage.py": 1243,
+      "moteur/lot11_resources.py": 44,
+      "moteur/lot22_quota_router.py": 11,
+      "moteur/campaign_ledger.py": 9
+    },
+    "monitoring_process_identity": {
+      "moteur/lot25_monitoring.py": 88,
+      "moteur/storage.py": 726,
+      "moteur/lot11_resources.py": 44,
+      "moteur/lot21_coordination.py": 44,
+      "moteur/campaign_ledger.py": 9,
+      "moteur/lot22_quota_router.py": 11
+    },
+    "sync_boundaries_junction": {
+      "moteur/lot23_machine_sync.py": 44,
+      "moteur/lot11_resources.py": 44,
+      "moteur/storage.py": 462,
+      "moteur/lot21_coordination.py": 44,
+      "moteur/lot22_quota_router.py": 11,
+      "moteur/campaign_ledger.py": 6
+    },
+    "git_push_guard_lab": {
+      "moteur/push_guard.py": 726,
+      "moteur/lot11_resources.py": 42,
+      "moteur/storage.py": 440,
+      "moteur/lot21_coordination.py": 42,
+      "moteur/lot22_quota_router.py": 10,
+      "moteur/campaign_ledger.py": 10,
+      "moteur/consumption_probe.py": 1
+    },
+    "floorplan_external": {
+      "moteur/ext_tools_bridge.py": 30,
+      "moteur/lot11_resources.py": 40,
+      "moteur/storage.py": 420,
+      "moteur/lot21_coordination.py": 40,
+      "moteur/lot22_quota_router.py": 10,
+      "moteur/campaign_ledger.py": 9
+    },
+    "graphify_external": {
+      "moteur/ext_tools_bridge.py": 30,
+      "moteur/lot11_resources.py": 40,
+      "moteur/storage.py": 420,
+      "moteur/lot21_coordination.py": 40,
+      "moteur/campaign_ledger.py": 9,
+      "moteur/lot22_quota_router.py": 10
+    },
+    "rtk_external": {
+      "moteur/ext_tools_bridge.py": 80,
+      "moteur/lot11_resources.py": 40,
+      "moteur/storage.py": 420,
+      "moteur/lot21_coordination.py": 40,
+      "moteur/lot22_quota_router.py": 10,
+      "moteur/campaign_ledger.py": 6
+    },
+    "ponytail_external": {
+      "moteur/ext_tools_bridge.py": 50,
+      "moteur/lot11_resources.py": 40,
+      "moteur/storage.py": 420,
+      "moteur/lot21_coordination.py": 40,
+      "moteur/lot22_quota_router.py": 10,
+      "moteur/campaign_ledger.py": 6
+    },
+    "cli_anything_registry": {
+      "moteur/ext_tools_bridge.py": 40,
+      "moteur/lot19_cli_anything.py": 10,
+      "moteur/lot11_resources.py": 40,
+      "moteur/storage.py": 420,
+      "moteur/lot21_coordination.py": 40,
+      "moteur/lot22_quota_router.py": 10,
+      "moteur/campaign_ledger.py": 9
+    },
+    "telemetry_probe": {
+      "moteur/cli_probe.py": 30,
+      "moteur/lot11_resources.py": 80,
+      "moteur/storage.py": 430,
+      "moteur/lot21_coordination.py": 40,
+      "moteur/campaign_ledger.py": 9,
+      "moteur/lot22_quota_router.py": 10
+    },
+    "adapters_exploitation": {
+      "moteur/lot14_io_optimizer.py": 120,
+      "moteur/storage.py": 590,
+      "moteur/cli_probe.py": 30,
+      "adaptateurs/inter_ia_adapters.py": 90,
+      "moteur/lot22_quota_router.py": 40,
+      "moteur/lot11_resources.py": 40,
+      "moteur/lot21_coordination.py": 40,
+      "moteur/campaign_ledger.py": 6
+    },
+    "inventory_incremental": {
+      "obsidia_tooling/heritage.py": 4630,
+      "moteur/lot11_resources.py": 40,
+      "moteur/storage.py": 420,
+      "moteur/lot21_coordination.py": 40,
+      "moteur/lot22_quota_router.py": 10,
+      "moteur/campaign_ledger.py": 6
+    },
+    "dependency_graph": {
+      "moteur/lot15_graphify.py": 400,
+      "obsidia_tooling/heritage.py": 4210,
+      "moteur/storage.py": 450,
+      "moteur/lot18_floorplan.py": 10,
+      "moteur/lot11_resources.py": 40,
+      "moteur/lot21_coordination.py": 40,
+      "moteur/lot22_quota_router.py": 10,
+      "moteur/campaign_ledger.py": 9
+    },
+    "capability_reuse": {
+      "moteur/lot17_ponytail.py": 30,
+      "moteur/lot11_resources.py": 40,
+      "moteur/storage.py": 420,
+      "moteur/lot21_coordination.py": 40,
+      "moteur/campaign_ledger.py": 9,
+      "moteur/lot22_quota_router.py": 10
+    },
+    "io_optimization": {
+      "moteur/lot14_io_optimizer.py": 320,
+      "moteur/storage.py": 620,
+      "moteur/lot11_resources.py": 40,
+      "moteur/lot21_coordination.py": 40,
+      "moteur/lot22_quota_router.py": 10,
+      "moteur/campaign_ledger.py": 6
+    }
+  },
+  "edges": [
+    {
+      "caller": "adaptateurs/inter_ia_adapters.py",
+      "callee": "moteur/lot14_io_optimizer.py",
+      "calls": 30
+    },
+    {
+      "caller": "adaptateurs/inter_ia_adapters.py",
+      "callee": "moteur/lot22_quota_router.py",
+      "calls": 30
+    },
+    {
+      "caller": "adaptateurs/inter_ia_adapters.py",
+      "callee": "moteur/storage.py",
+      "calls": 60
+    },
+    {
+      "caller": "moteur/ext_tools_bridge.py",
+      "callee": "moteur/lot19_cli_anything.py",
+      "calls": 10
+    },
+    {
+      "caller": "moteur/lot11_resources.py",
+      "callee": "moteur/storage.py",
+      "calls": 1022
+    },
+    {
+      "caller": "moteur/lot14_io_optimizer.py",
+      "callee": "moteur/storage.py",
+      "calls": 280
+    },
+    {
+      "caller": "moteur/lot15_graphify.py",
+      "callee": "moteur/storage.py",
+      "calls": 20
+    },
+    {
+      "caller": "moteur/lot15_graphify.py",
+      "callee": "obsidia_tooling/heritage.py",
+      "calls": 30
+    },
+    {
+      "caller": "moteur/lot19_cli_anything.py",
+      "callee": "moteur/storage.py",
+      "calls": 66
+    },
+    {
+      "caller": "moteur/lot21_coordination.py",
+      "callee": "moteur/storage.py",
+      "calls": 1507
+    },
+    {
+      "caller": "moteur/lot25_monitoring.py",
+      "callee": "moteur/storage.py",
+      "calls": 88
+    },
+    {
+      "caller": "moteur/storage.py",
+      "callee": "moteur/lot11_resources.py",
+      "calls": 517
+    },
+    {
+      "caller": "moteur/storage.py",
+      "callee": "moteur/lot21_coordination.py",
+      "calls": 517
+    },
+    {
+      "caller": "moteur/storage.py",
+      "callee": "moteur/lot25_monitoring.py",
+      "calls": 22
+    }
+  ],
+  "sessions_note": "Consommation mesurée sur la dernière session de processus uniquement (runs=1, interruptions=0)."
+}

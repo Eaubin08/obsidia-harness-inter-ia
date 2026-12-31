@@ -1,0 +1,294 @@
+{
+  "schema": "operational-09/exhaustive-queue-and-maturity/1",
+  "inventory": {
+    "global_unique_shas": 48452,
+    "shared_across_scopes": 10104,
+    "per_scope": {
+      "Harness_Inter_IA": {
+        "total_files": 69,
+        "unique_within_scope": 69,
+        "binary_duplicates_within_scope": 0,
+        "total_mb": 0.47,
+        "code_files": 68,
+        "test_files": 21,
+        "scenarios_discovered": 142
+      },
+      "P1": {
+        "total_files": 6507,
+        "unique_within_scope": 5004,
+        "binary_duplicates_within_scope": 1503,
+        "total_mb": 2087.57,
+        "code_files": 3000,
+        "test_files": 935,
+        "scenarios_discovered": 10810
+      },
+      "Obsidure": {
+        "total_files": 9624,
+        "unique_within_scope": 7455,
+        "binary_duplicates_within_scope": 2169,
+        "total_mb": 375.95,
+        "code_files": 2700,
+        "test_files": 994,
+        "scenarios_discovered": 13228
+      },
+      "Brody": {
+        "total_files": 17742,
+        "unique_within_scope": 15634,
+        "binary_duplicates_within_scope": 2108,
+        "total_mb": 1565.13,
+        "code_files": 4876,
+        "test_files": 1645,
+        "scenarios_discovered": 18184
+      },
+      "Education": {
+        "total_files": 86357,
+        "unique_within_scope": 32947,
+        "binary_duplicates_within_scope": 53410,
+        "total_mb": 3323.79,
+        "code_files": 16214,
+        "test_files": 5928,
+        "scenarios_discovered": 55099
+      },
+      "Universal_World_Graph": {
+        "total_files": 3099,
+        "unique_within_scope": 2900,
+        "binary_duplicates_within_scope": 199,
+        "total_mb": 6632.75,
+        "code_files": 753,
+        "test_files": 148,
+        "scenarios_discovered": 673
+      }
+    }
+  },
+  "queue_breakdown": {
+    "Harness_Inter_IA": {
+      "scenarios_discovered": 142,
+      "commands_resolved": 142,
+      "reusable_proofs": 142,
+      "executable_tests": 0,
+      "blocked_tests": 0,
+      "missing_qualifications": 0
+    },
+    "P1": {
+      "scenarios_discovered": 10810,
+      "commands_resolved": 935,
+      "reusable_proofs": 0,
+      "executable_tests": 0,
+      "blocked_tests": 10810,
+      "missing_qualifications": 0,
+      "blocker": "ACTIVE_P1_RUN_AND_AUTHORITY"
+    },
+    "Obsidure": {
+      "scenarios_discovered": 13228,
+      "commands_resolved": 994,
+      "reusable_proofs": 0,
+      "executable_tests": 0,
+      "blocked_tests": 13228,
+      "missing_qualifications": 0,
+      "blocker": "AUTHORITY_REQUIRED"
+    },
+    "Brody": {
+      "scenarios_discovered": 18184,
+      "commands_resolved": 1645,
+      "reusable_proofs": 0,
+      "executable_tests": 0,
+      "blocked_tests": 18184,
+      "missing_qualifications": 0,
+      "blocker": "ACTIVE_BRODY_RUN_AND_AUTHORITY"
+    },
+    "Education": {
+      "scenarios_discovered": 55099,
+      "commands_resolved": 5928,
+      "reusable_proofs": 0,
+      "executable_tests": 55099,
+      "blocked_tests": 0,
+      "missing_qualifications": 0
+    },
+    "Universal_World_Graph": {
+      "scenarios_discovered": 673,
+      "commands_resolved": 148,
+      "reusable_proofs": 0,
+      "executable_tests": 673,
+      "blocked_tests": 0,
+      "missing_qualifications": 0
+    }
+  },
+  "maturity_summary": {
+    "schema": "obsidia/maturity-summary/1",
+    "total_objects": 6,
+    "by_scope": {
+      "Harness_Inter_IA": 1,
+      "P1": 1,
+      "Obsidure": 1,
+      "Brody": 1,
+      "Education": 1,
+      "Universal_World_Graph": 1
+    },
+    "by_engine": {
+      "harness_lot01_26": 1,
+      "kx108_p1_convergence": 1,
+      "obsidure_linguistique": 1,
+      "brody_x138_wp": 1,
+      "education_r00": 1,
+      "uwg_v096": 1
+    },
+    "by_organ": {
+      "orchestrator_sealing": 1,
+      "governance_constitution": 1,
+      "grammar_meaning_bridge": 1,
+      "cognitive_memory": 1,
+      "curriculum_experience": 1,
+      "knowledge_graph": 1
+    },
+    "by_family": {
+      "governance": 2,
+      "linguistique": 1,
+      "cognitive": 1,
+      "educational": 1,
+      "graph": 1
+    },
+    "by_dimension": {
+      "patrimoniale": {
+        "QUALIFIE": 1,
+        "REUNI": 5
+      },
+      "architecturale": {
+        "QUALIFIE": 1,
+        "REUNI": 1
+      },
+      "fonctionnelle": {
+        "EXPLOITE_REELLEMENT": 1
+      },
+      "operationnelle": {
+        "EXPLOITE_REELLEMENT": 1
+      },
+      "probatoire": {
+        "QUALIFIE": 1,
+        "DECLARE": 5
+      },
+      "linguistique": {
+        "PRESENT": 1
+      },
+      "scientifique": {
+        "PRESENT": 2
+      },
+      "educative": {
+        "PRESENT": 1
+      }
+    }
+  },
+  "profiles": [
+    {
+      "object_id": "Harness_Inter_IA",
+      "scope": "Harness_Inter_IA",
+      "engine": "harness_lot01_26",
+      "organ": "orchestrator_sealing",
+      "family": "governance",
+      "dimension_levels": {
+        "patrimoniale": "QUALIFIE",
+        "architecturale": "QUALIFIE",
+        "fonctionnelle": "EXPLOITE_REELLEMENT",
+        "operationnelle": "EXPLOITE_REELLEMENT",
+        "probatoire": "QUALIFIE"
+      },
+      "evidence_v1_mapping": {
+        "patrimoniale": "QUALIFICATION",
+        "architecturale": "QUALIFICATION",
+        "fonctionnelle": "REAL_EXPLOITATION",
+        "operationnelle": "REAL_EXPLOITATION",
+        "probatoire": "QUALIFICATION"
+      },
+      "global_score": "UNKNOWN_DENOMINATOR"
+    },
+    {
+      "object_id": "P1_Runtime",
+      "scope": "P1",
+      "engine": "kx108_p1_convergence",
+      "organ": "governance_constitution",
+      "family": "governance",
+      "dimension_levels": {
+        "patrimoniale": "REUNI",
+        "architecturale": "REUNI",
+        "probatoire": "DECLARE"
+      },
+      "evidence_v1_mapping": {
+        "patrimoniale": "PRESENCE",
+        "architecturale": "PRESENCE",
+        "probatoire": "DECLARATION"
+      },
+      "global_score": "UNKNOWN_DENOMINATOR"
+    },
+    {
+      "object_id": "Obsidure_Engine",
+      "scope": "Obsidure",
+      "engine": "obsidure_linguistique",
+      "organ": "grammar_meaning_bridge",
+      "family": "linguistique",
+      "dimension_levels": {
+        "patrimoniale": "REUNI",
+        "linguistique": "PRESENT",
+        "probatoire": "DECLARE"
+      },
+      "evidence_v1_mapping": {
+        "patrimoniale": "PRESENCE",
+        "linguistique": "PRESENCE",
+        "probatoire": "DECLARATION"
+      },
+      "global_score": "UNKNOWN_DENOMINATOR"
+    },
+    {
+      "object_id": "Brody_Engine",
+      "scope": "Brody",
+      "engine": "brody_x138_wp",
+      "organ": "cognitive_memory",
+      "family": "cognitive",
+      "dimension_levels": {
+        "patrimoniale": "REUNI",
+        "scientifique": "PRESENT",
+        "probatoire": "DECLARE"
+      },
+      "evidence_v1_mapping": {
+        "patrimoniale": "PRESENCE",
+        "scientifique": "PRESENCE",
+        "probatoire": "DECLARATION"
+      },
+      "global_score": "UNKNOWN_DENOMINATOR"
+    },
+    {
+      "object_id": "Education_Engine",
+      "scope": "Education",
+      "engine": "education_r00",
+      "organ": "curriculum_experience",
+      "family": "educational",
+      "dimension_levels": {
+        "patrimoniale": "REUNI",
+        "educative": "PRESENT",
+        "probatoire": "DECLARE"
+      },
+      "evidence_v1_mapping": {
+        "patrimoniale": "PRESENCE",
+        "educative": "PRESENCE",
+        "probatoire": "DECLARATION"
+      },
+      "global_score": "UNKNOWN_DENOMINATOR"
+    },
+    {
+      "object_id": "UWG_Engine",
+      "scope": "Universal_World_Graph",
+      "engine": "uwg_v096",
+      "organ": "knowledge_graph",
+      "family": "graph",
+      "dimension_levels": {
+        "patrimoniale": "REUNI",
+        "scientifique": "PRESENT",
+        "probatoire": "DECLARE"
+      },
+      "evidence_v1_mapping": {
+        "patrimoniale": "PRESENCE",
+        "scientifique": "PRESENCE",
+        "probatoire": "DECLARATION"
+      },
+      "global_score": "UNKNOWN_DENOMINATOR"
+    }
+  ]
+}

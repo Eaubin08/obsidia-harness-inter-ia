@@ -1,0 +1,49 @@
+{
+  "schema": "lot26/freeze-decision-dossier/1",
+  "generated_at": "2026-12-30T22:35:34+00:00",
+  "runtime_root": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13",
+  "stabilization_levels_evaluated": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+  ],
+  "lot01_to_15_summary": {
+    "campaign_id": "CAMP-LOT13-20261230T223318Z-4990c2",
+    "checks": 135,
+    "passed": 135,
+    "fail": 0,
+    "sealed": true
+  },
+  "lot16_to_25_summary": {
+    "checks": 15,
+    "passed": 15,
+    "fail": 0,
+    "a0_self_exploitation_ok": true,
+    "tooling_pytest": "4/4",
+    "tooling_unittest": "50/50"
+  },
+  "obsidia_tooling_branch": "integration/harness-lots01-14",
+  "obsidia_tooling_remote_sha": "555624817db596a049bd86acdaacc122bc39044d",
+  "residual_limitations": [
+    "cli-anything upstream cli-hub pytest: 10/164 failures (Windows separator / analytics mocks) kept separate from LOT10 fail-closed adapter",
+    "12 historical originals and 9 Git guard cases remain documented historical limits",
+    "telemetry unavailable => UNKNOWN (cloud LLM denied by default without explicit authority override)"
+  ],
+  "governance": {
+    "KX108_MUTATION": false,
+    "BRODY_MUTATION": false,
+    "OTHER_RUNS_INTERRUPTED": false,
+    "GLOBAL_CONFIG_MUTATION": false,
+    "FORCE_PUSH": false,
+    "DEPLOYMENT": "NONE",
+    "RELEASE": "HOLD"
+  },
+  "author_qualification_verdict": "LOT26_READY_FOR_FOUNDER_FREEZE_DECISION",
+  "effective_freeze_status": "PENDING_FOUNDER_AUTHORITY",
+  "dossier_sha256": "8573e5ad3d1a6f06336ee6aa9d91fbd688f84be84fd9eb86ac2937dab65f304d"
+}

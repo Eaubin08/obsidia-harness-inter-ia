@@ -1,0 +1,31 @@
+{
+  "schema": "operational-04/transport-continuity-proof/1",
+  "environment_kind": "SIMULATED_TWO_SPACES_SAME_HOST",
+  "all_ok": true,
+  "llm_calls": 0,
+  "bundle_entries": 75,
+  "interrupted_pass_copied": 10,
+  "resumed_pass_skipped_valid": 10,
+  "resumed_pass_verified": 75,
+  "divergent_preserved": [
+    "moteur/lot22_quota_router.py"
+  ],
+  "handoff_chain": [
+    "AGY",
+    "Harness",
+    "Codex",
+    "Harness",
+    "Claude Code"
+  ],
+  "handoff_mode": "SIMULATED_LOCAL_HANDOFF_WITH_REAL_DETERMINISTIC_ADAPTERS_NO_CLOUD_CALL",
+  "global_write_refused": true,
+  "machine_profile": {
+    "schema": "lot23/machine-profile/1",
+    "machine_id": "42b1a5e2750b4235",
+    "hostname": "DESKTOP-Q5MD7J7",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.3",
+    "cpu_count": 6,
+    "runtime_root": "C:\\Users\\User\\AppData\\Local\\Temp\\tmppev34_tt\\env2_fixed_sim"
+  }
+}

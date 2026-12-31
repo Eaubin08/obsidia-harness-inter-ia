@@ -1,0 +1,110 @@
+{
+  "schema": "lot13/canonical-qualification/1",
+  "executed_at": "2026-12-31T05:23:22+00:00",
+  "all_ok": true,
+  "e2e_heritage_mission": {
+    "schema": "lot13/e2e-heritage-mission/1",
+    "executed_at": "2026-12-31T05:23:14+00:00",
+    "all_passed": true,
+    "llm_calls_observed": 0,
+    "duration_ms": 4537.26,
+    "steps_count": 18,
+    "steps_ok": {
+      "01_register_instruction": true,
+      "02_create_chantier": true,
+      "03_define_mission": true,
+      "04_phase_and_obligations": true,
+      "05_select_capability": true,
+      "06_build_context": true,
+      "07_verify_authority": true,
+      "08_reserve_resources": true,
+      "09_launch_authorized_agent": true,
+      "10_observe_execution": true,
+      "11_verify_effects": true,
+      "12_receipt_and_post": true,
+      "13_record_provenance": true,
+      "14_update_obligations": true,
+      "15_qualify_progression": true,
+      "16_persist_checkpoint": true,
+      "17_release_resources": true,
+      "18_authorize_next_progression": true
+    },
+    "obsidia_tooling_metrics": {
+      "divergent_preserved": 1,
+      "cache_reused_scan2": 2,
+      "provenances_count": 2,
+      "copied_py": 2,
+      "copied_data": 1
+    }
+  },
+  "negative_and_recovery": {
+    "schema": "lot13/negative-and-recovery/1",
+    "executed_at": "2026-12-31T05:23:22+00:00",
+    "all_passed": true,
+    "cases": {
+      "01_out_of_scope": {
+        "passed": true
+      },
+      "02_phase_incompatible": {
+        "passed": true
+      },
+      "03_capability_unavailable": {
+        "passed": true
+      },
+      "04_missing_obligation": {
+        "passed": true
+      },
+      "05_authority_denied": {
+        "passed": true
+      },
+      "06_concurrent_attempt": {
+        "passed": true
+      },
+      "07_operation_replay": {
+        "passed": true
+      },
+      "08_interruption_and_resume": {
+        "passed": true
+      },
+      "09_receipt_absent": {
+        "passed": true
+      },
+      "10_premature_closure": {
+        "passed": true
+      },
+      "11_context_leak_blocked": {
+        "passed": true,
+        "reason": "authorization_not_found"
+      },
+      "12_external_dep_unavail_independent_unblocked": {
+        "passed": true
+      }
+    }
+  },
+  "unified_agent_smoke": {
+    "ok": true,
+    "agent_id": "ag-lot11-capability-detector",
+    "llm_used": false,
+    "result": {
+      "obsidia_tooling_version": "0.4.8",
+      "ast_cache_version": 4,
+      "exports": [
+        "AST_CACHE_VERSION",
+        "__version__",
+        "analyze_structural_reunification",
+        "ast_structural_summary",
+        "build_reunification_queue",
+        "build_runtime_snapshot",
+        "classify_dependencies",
+        "classify_heritage_role",
+        "compute_heritage_coverage_report",
+        "compute_inter_pack_candidates",
+        "compute_provenance_map",
+        "copy_faithful_batch",
+        "refresh_coverage_against_snapshot",
+        "scan_heritage_source",
+        "verify_manifest_replay"
+      ]
+    }
+  }
+}

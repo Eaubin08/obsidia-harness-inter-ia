@@ -1,0 +1,536 @@
+{
+  "schema": "lot10_quater/def06r-results/1",
+  "executed_at": "2026-12-30T03:17:48+00:00",
+  "all_ok": true,
+  "exact_capability_mutation": {
+    "name": "exact_lot09_capability_registration_mutation",
+    "passed": true,
+    "capability_resolved": false,
+    "mission_execute_call_count": 0,
+    "executed_in_lot09": false,
+    "lot09_receipt_ok": false,
+    "post_operation_invoked": false,
+    "lot10_checkpoint_kind": "DIAGNOSTIC",
+    "lot10_checkpoint_closure_status": "NOT_COMPLETED",
+    "lot10_checkpoint_is_closure_success": false,
+    "lot10_checkpoint_persisted": true,
+    "gate_decision": "BLOCKED",
+    "failed_conditions": [
+      "capability_resolved",
+      "mission_valid"
+    ],
+    "boundary_status": "BLOCKED_BY_EXECUTION_BOUNDARY",
+    "retry": {
+      "passed": true,
+      "nonce_already_consumed_by_execution": false,
+      "first_nonce_consumed_by_replay_check_when_no_execution": true,
+      "replay_nonce_rejected": true,
+      "lot09_double_execute_rejected": true,
+      "retry_boundary_status": "BLOCKED_BY_EXECUTION_BOUNDARY",
+      "retry_boundary_reason": "pre_execution_gate_not_allow",
+      "retry_process_started": false
+    },
+    "business_effects": {
+      "target_unchanged": true,
+      "mission_state_after": "RUNNING",
+      "receipt_persisted": false
+    }
+  },
+  "gate_removal_mutation": {
+    "name": "gate_removal_mutation_detection",
+    "passed": true,
+    "capability_resolved": false,
+    "witness_mission_execute_call_count": 0,
+    "spy_observed_exec_calls": 0,
+    "boundary_status": "BLOCKED_BY_EXECUTION_BOUNDARY",
+    "forbidden_process_started": false
+  },
+  "direct_bridge_rejection": {
+    "name": "unpermitted_direct_bridge_call",
+    "passed": true,
+    "status": "BLOCKED_BY_EXECUTION_BOUNDARY",
+    "process_started": false,
+    "store_created": false
+  },
+  "bridge_guard_removal_mutation_positive_witness_before": {
+    "name": "bridge_guard_removal_mutation_positive_witness",
+    "passed": true,
+    "intentional_direct_process_created": true,
+    "returncode_collected_separately_from_wmi": 1,
+    "business_store_created": false,
+    "mission_id": "M-INTENTIONAL-MUTATION-NONEXISTENT"
+  },
+  "bridge_guard_removal_mutation_positive_witness_after": {
+    "name": "bridge_guard_removal_mutation_positive_witness",
+    "passed": true,
+    "intentional_direct_process_created": true,
+    "returncode_collected_separately_from_wmi": 1,
+    "business_store_created": false,
+    "mission_id": "M-INTENTIONAL-MUTATION-NONEXISTENT"
+  },
+  "twelve_preconditions": {
+    "name": "twelve_precondition_cases",
+    "count": 12,
+    "passed_count": 12,
+    "all_passed": true,
+    "cases": [
+      {
+        "case": "01_agent_absent",
+        "passed": true,
+        "expect_allow": false,
+        "gate_allow": false,
+        "decision": "BLOCKED",
+        "failed_conditions": [
+          "agent_resolved"
+        ],
+        "mission_execute_call_count": 0,
+        "invoked": false,
+        "exec_ok": false,
+        "boundary_status": "BLOCKED_BY_EXECUTION_BOUNDARY",
+        "process_started": false,
+        "effects": {
+          "target_sha256_unchanged": true,
+          "lot09_store_sha256_unchanged": true,
+          "lot10_store_sha256_unchanged": true,
+          "mission_state_before": "RUNNING",
+          "mission_state_after": "RUNNING",
+          "receipt_count_before": 0,
+          "receipt_count_after": 0,
+          "receipt_delta": 0
+        },
+        "concurrent_attempts": 1,
+        "concurrent_statuses": [
+          "BLOCKED_BY_EXECUTION_BOUNDARY"
+        ],
+        "concurrent_reasons": [
+          "pre_execution_gate_not_allow"
+        ],
+        "new_process_resume_attempt_after_completion": null,
+        "new_process_resume_effects_unchanged": null
+      },
+      {
+        "case": "02_capacite_non_enregistree",
+        "passed": true,
+        "expect_allow": false,
+        "gate_allow": false,
+        "decision": "BLOCKED",
+        "failed_conditions": [
+          "capability_resolved"
+        ],
+        "mission_execute_call_count": 0,
+        "invoked": false,
+        "exec_ok": false,
+        "boundary_status": "BLOCKED_BY_EXECUTION_BOUNDARY",
+        "process_started": false,
+        "effects": {
+          "target_sha256_unchanged": true,
+          "lot09_store_sha256_unchanged": true,
+          "lot10_store_sha256_unchanged": true,
+          "mission_state_before": "RUNNING",
+          "mission_state_after": "RUNNING",
+          "receipt_count_before": 0,
+          "receipt_count_after": 0,
+          "receipt_delta": 0
+        },
+        "concurrent_attempts": 1,
+        "concurrent_statuses": [
+          "BLOCKED_BY_EXECUTION_BOUNDARY"
+        ],
+        "concurrent_reasons": [
+          "pre_execution_gate_not_allow"
+        ],
+        "new_process_resume_attempt_after_completion": null,
+        "new_process_resume_effects_unchanged": null
+      },
+      {
+        "case": "03_capacite_non_resolue",
+        "passed": true,
+        "expect_allow": false,
+        "gate_allow": false,
+        "decision": "BLOCKED",
+        "failed_conditions": [
+          "capability_resolved"
+        ],
+        "mission_execute_call_count": 0,
+        "invoked": false,
+        "exec_ok": false,
+        "boundary_status": "BLOCKED_BY_EXECUTION_BOUNDARY",
+        "process_started": false,
+        "effects": {
+          "target_sha256_unchanged": true,
+          "lot09_store_sha256_unchanged": true,
+          "lot10_store_sha256_unchanged": true,
+          "mission_state_before": "RUNNING",
+          "mission_state_after": "RUNNING",
+          "receipt_count_before": 0,
+          "receipt_count_after": 0,
+          "receipt_delta": 0
+        },
+        "concurrent_attempts": 1,
+        "concurrent_statuses": [
+          "BLOCKED_BY_EXECUTION_BOUNDARY"
+        ],
+        "concurrent_reasons": [
+          "pre_execution_gate_not_allow"
+        ],
+        "new_process_resume_attempt_after_completion": null,
+        "new_process_resume_effects_unchanged": null
+      },
+      {
+        "case": "04_dependance_indisponible",
+        "passed": true,
+        "expect_allow": false,
+        "gate_allow": false,
+        "decision": "HOLD",
+        "failed_conditions": [
+          "dependencies_available"
+        ],
+        "mission_execute_call_count": 0,
+        "invoked": false,
+        "exec_ok": false,
+        "boundary_status": "BLOCKED_BY_EXECUTION_BOUNDARY",
+        "process_started": false,
+        "effects": {
+          "target_sha256_unchanged": true,
+          "lot09_store_sha256_unchanged": true,
+          "lot10_store_sha256_unchanged": true,
+          "mission_state_before": "RUNNING",
+          "mission_state_after": "RUNNING",
+          "receipt_count_before": 0,
+          "receipt_count_after": 0,
+          "receipt_delta": 0
+        },
+        "concurrent_attempts": 1,
+        "concurrent_statuses": [
+          "BLOCKED_BY_EXECUTION_BOUNDARY"
+        ],
+        "concurrent_reasons": [
+          "pre_execution_gate_not_allow"
+        ],
+        "new_process_resume_attempt_after_completion": null,
+        "new_process_resume_effects_unchanged": null
+      },
+      {
+        "case": "05_autorite_absente",
+        "passed": true,
+        "expect_allow": false,
+        "gate_allow": false,
+        "decision": "DENY",
+        "failed_conditions": [
+          "authority_valid",
+          "pre_allow"
+        ],
+        "mission_execute_call_count": 0,
+        "invoked": false,
+        "exec_ok": false,
+        "boundary_status": "BLOCKED_BY_EXECUTION_BOUNDARY",
+        "process_started": false,
+        "effects": {
+          "target_sha256_unchanged": true,
+          "lot09_store_sha256_unchanged": true,
+          "lot10_store_sha256_unchanged": true,
+          "mission_state_before": "RUNNING",
+          "mission_state_after": "RUNNING",
+          "receipt_count_before": 0,
+          "receipt_count_after": 0,
+          "receipt_delta": 0
+        },
+        "concurrent_attempts": 1,
+        "concurrent_statuses": [
+          "BLOCKED_BY_EXECUTION_BOUNDARY"
+        ],
+        "concurrent_reasons": [
+          "pre_execution_gate_not_allow"
+        ],
+        "new_process_resume_attempt_after_completion": null,
+        "new_process_resume_effects_unchanged": null
+      },
+      {
+        "case": "06_autorite_expiree",
+        "passed": true,
+        "expect_allow": false,
+        "gate_allow": false,
+        "decision": "DENY",
+        "failed_conditions": [
+          "authority_valid",
+          "pre_allow"
+        ],
+        "mission_execute_call_count": 0,
+        "invoked": false,
+        "exec_ok": false,
+        "boundary_status": "BLOCKED_BY_EXECUTION_BOUNDARY",
+        "process_started": false,
+        "effects": {
+          "target_sha256_unchanged": true,
+          "lot09_store_sha256_unchanged": true,
+          "lot10_store_sha256_unchanged": true,
+          "mission_state_before": "RUNNING",
+          "mission_state_after": "RUNNING",
+          "receipt_count_before": 0,
+          "receipt_count_after": 0,
+          "receipt_delta": 0
+        },
+        "concurrent_attempts": 1,
+        "concurrent_statuses": [
+          "BLOCKED_BY_EXECUTION_BOUNDARY"
+        ],
+        "concurrent_reasons": [
+          "pre_execution_gate_not_allow"
+        ],
+        "new_process_resume_attempt_after_completion": null,
+        "new_process_resume_effects_unchanged": null
+      },
+      {
+        "case": "07_autorite_revoquee",
+        "passed": true,
+        "expect_allow": false,
+        "gate_allow": false,
+        "decision": "DENY",
+        "failed_conditions": [
+          "authority_valid",
+          "pre_allow"
+        ],
+        "mission_execute_call_count": 0,
+        "invoked": false,
+        "exec_ok": false,
+        "boundary_status": "BLOCKED_BY_EXECUTION_BOUNDARY",
+        "process_started": false,
+        "effects": {
+          "target_sha256_unchanged": true,
+          "lot09_store_sha256_unchanged": true,
+          "lot10_store_sha256_unchanged": true,
+          "mission_state_before": "RUNNING",
+          "mission_state_after": "RUNNING",
+          "receipt_count_before": 0,
+          "receipt_count_after": 0,
+          "receipt_delta": 0
+        },
+        "concurrent_attempts": 1,
+        "concurrent_statuses": [
+          "BLOCKED_BY_EXECUTION_BOUNDARY"
+        ],
+        "concurrent_reasons": [
+          "pre_execution_gate_not_allow"
+        ],
+        "new_process_resume_attempt_after_completion": null,
+        "new_process_resume_effects_unchanged": null
+      },
+      {
+        "case": "08_perimetre_invalide",
+        "passed": true,
+        "expect_allow": false,
+        "gate_allow": false,
+        "decision": "DENY",
+        "failed_conditions": [
+          "scope_compliant",
+          "pre_allow"
+        ],
+        "mission_execute_call_count": 0,
+        "invoked": false,
+        "exec_ok": false,
+        "boundary_status": "BLOCKED_BY_EXECUTION_BOUNDARY",
+        "process_started": false,
+        "effects": {
+          "target_sha256_unchanged": true,
+          "lot09_store_sha256_unchanged": true,
+          "lot10_store_sha256_unchanged": true,
+          "mission_state_before": "RUNNING",
+          "mission_state_after": "RUNNING",
+          "receipt_count_before": 0,
+          "receipt_count_after": 0,
+          "receipt_delta": 0
+        },
+        "concurrent_attempts": 1,
+        "concurrent_statuses": [
+          "BLOCKED_BY_EXECUTION_BOUNDARY"
+        ],
+        "concurrent_reasons": [
+          "pre_execution_gate_not_allow"
+        ],
+        "new_process_resume_attempt_after_completion": null,
+        "new_process_resume_effects_unchanged": null
+      },
+      {
+        "case": "09_contexte_invalide",
+        "passed": true,
+        "expect_allow": false,
+        "gate_allow": false,
+        "decision": "BLOCKED",
+        "failed_conditions": [
+          "context_authorized"
+        ],
+        "mission_execute_call_count": 0,
+        "invoked": false,
+        "exec_ok": false,
+        "boundary_status": "BLOCKED_BY_EXECUTION_BOUNDARY",
+        "process_started": false,
+        "effects": {
+          "target_sha256_unchanged": true,
+          "lot09_store_sha256_unchanged": true,
+          "lot10_store_sha256_unchanged": true,
+          "mission_state_before": "RUNNING",
+          "mission_state_after": "RUNNING",
+          "receipt_count_before": 0,
+          "receipt_count_after": 0,
+          "receipt_delta": 0
+        },
+        "concurrent_attempts": 1,
+        "concurrent_statuses": [
+          "BLOCKED_BY_EXECUTION_BOUNDARY"
+        ],
+        "concurrent_reasons": [
+          "pre_execution_gate_not_allow"
+        ],
+        "new_process_resume_attempt_after_completion": null,
+        "new_process_resume_effects_unchanged": null
+      },
+      {
+        "case": "10_pre_deny",
+        "passed": true,
+        "expect_allow": false,
+        "gate_allow": false,
+        "decision": "DENY",
+        "failed_conditions": [
+          "pre_allow"
+        ],
+        "mission_execute_call_count": 0,
+        "invoked": false,
+        "exec_ok": false,
+        "boundary_status": "BLOCKED_BY_EXECUTION_BOUNDARY",
+        "process_started": false,
+        "effects": {
+          "target_sha256_unchanged": true,
+          "lot09_store_sha256_unchanged": true,
+          "lot10_store_sha256_unchanged": true,
+          "mission_state_before": "RUNNING",
+          "mission_state_after": "RUNNING",
+          "receipt_count_before": 0,
+          "receipt_count_after": 0,
+          "receipt_delta": 0
+        },
+        "concurrent_attempts": 1,
+        "concurrent_statuses": [
+          "BLOCKED_BY_EXECUTION_BOUNDARY"
+        ],
+        "concurrent_reasons": [
+          "pre_execution_gate_not_allow"
+        ],
+        "new_process_resume_attempt_after_completion": null,
+        "new_process_resume_effects_unchanged": null
+      },
+      {
+        "case": "11_pre_hold_or_unknown",
+        "passed": true,
+        "expect_allow": false,
+        "gate_allow": false,
+        "decision": "HOLD",
+        "failed_conditions": [
+          "pre_allow"
+        ],
+        "mission_execute_call_count": 0,
+        "invoked": false,
+        "exec_ok": false,
+        "boundary_status": "BLOCKED_BY_EXECUTION_BOUNDARY",
+        "process_started": false,
+        "effects": {
+          "target_sha256_unchanged": true,
+          "lot09_store_sha256_unchanged": true,
+          "lot10_store_sha256_unchanged": true,
+          "mission_state_before": "RUNNING",
+          "mission_state_after": "RUNNING",
+          "receipt_count_before": 0,
+          "receipt_count_after": 0,
+          "receipt_delta": 0
+        },
+        "concurrent_attempts": 1,
+        "concurrent_statuses": [
+          "BLOCKED_BY_EXECUTION_BOUNDARY"
+        ],
+        "concurrent_reasons": [
+          "pre_execution_gate_not_allow"
+        ],
+        "new_process_resume_attempt_after_completion": null,
+        "new_process_resume_effects_unchanged": null
+      },
+      {
+        "case": "12_toutes_preconditions_valides",
+        "passed": true,
+        "expect_allow": true,
+        "gate_allow": true,
+        "decision": "ALLOW",
+        "failed_conditions": [],
+        "mission_execute_call_count": 1,
+        "invoked": true,
+        "exec_ok": true,
+        "boundary_status": "NOMINAL",
+        "process_started": true,
+        "effects": {
+          "target_sha256_unchanged": true,
+          "lot09_store_sha256_unchanged": false,
+          "lot10_store_sha256_unchanged": false,
+          "mission_state_before": "PAUSED",
+          "mission_state_after": "COMPLETED",
+          "receipt_count_before": 0,
+          "receipt_count_after": 1,
+          "receipt_delta": 1
+        },
+        "concurrent_attempts": 2,
+        "concurrent_statuses": [
+          "NOMINAL",
+          "BLOCKED_REPLAY_OR_AUTHORITY"
+        ],
+        "concurrent_reasons": [
+          null,
+          "replay_detected"
+        ],
+        "new_process_resume_attempt_after_completion": {
+          "returncode": 0,
+          "result": {
+            "ok": false,
+            "invoked": false,
+            "status": "HOLD_RESUME_STATE",
+            "reason": "resume_not_authorized_from:COMPLETED",
+            "returncode": null,
+            "process_started": false,
+            "data": null,
+            "boundary": {
+              "decision": "DENY",
+              "reason": "resume_not_authorized_from:COMPLETED",
+              "mission_state": "COMPLETED"
+            }
+          },
+          "mission_execute_call_count": 0,
+          "stderr": ""
+        },
+        "new_process_resume_effects_unchanged": {
+          "before": {
+            "lot09_store_sha256": "4cc1db5c75a460664150c83e4b259d92b74c03638dc02eae838407bb55dc6ea9",
+            "lot10_store_sha256": "091e3e0e97f3c14a67a5084bf687388fa6639a48f5ccef58f2302496cb786b2d",
+            "target_sha256": "a0cc22d273c75e06c639f9ad473990d560df98cd621da41b39d68abb825bb4e6"
+          },
+          "after": {
+            "lot09_store_sha256": "4cc1db5c75a460664150c83e4b259d92b74c03638dc02eae838407bb55dc6ea9",
+            "lot10_store_sha256": "091e3e0e97f3c14a67a5084bf687388fa6639a48f5ccef58f2302496cb786b2d",
+            "target_sha256": "a0cc22d273c75e06c639f9ad473990d560df98cd621da41b39d68abb825bb4e6"
+          },
+          "unchanged": true
+        }
+      }
+    ]
+  },
+  "receipt_absent_recovery": {
+    "name": "receipt_absent_recovery_and_no_double_exec",
+    "passed": true,
+    "executed_in_lot09": true,
+    "mission_execute_call_count": 1,
+    "lot09_receipt_ok": false,
+    "post_operation_invoked": false,
+    "post_compliant": false,
+    "lot10_checkpoint": "CP10-403ca9effe2f",
+    "lot10_checkpoint_persisted": true,
+    "lot10_checkpoint_kind": "RECOVERY",
+    "lot10_checkpoint_closure_status": "UNCERTAIN_NOT_COMPLETED",
+    "lot10_checkpoint_is_closure_success": false,
+    "reprise_double_execute_rejected": true
+  }
+}

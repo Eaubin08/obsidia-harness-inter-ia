@@ -1,0 +1,14 @@
+{
+  "schema": "lot13/obsidia-tooling-candidate/1",
+  "generated_at": "2026-12-30T18:36:25+00:00",
+  "active_qualified_version": {
+    "tag": "v0.4.1",
+    "commit": "9dd043e918f66deb317c77e927a20f7675db0118"
+  },
+  "remote_candidates_observed": {
+    "v0.4.2": "a23ad59a4f3422e6e0861cdfb99f199cddfccd20",
+    "v0.4.3": "20ee75cb7889299993502c56942b049cf4d60fe2",
+    "v0.4.4": "e6058bf6157a17a0e768415726d0d45acce1ca8a"
+  },
+  "status": "CANDIDATE_FOR_QUALIFICATION_NOT_AUTO_REPLACED"
+}

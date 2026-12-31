@@ -1,0 +1,9 @@
+{
+  "schema": "lot10/registre-politiques/1",
+  "policies": [
+    "matrice_permissions.csv",
+    "05_POLITIQUE_AUTONOMIE.md",
+    "12_POLITIQUE_PROTECTION_SECRETS.md"
+  ],
+  "operations_count": 24
+}

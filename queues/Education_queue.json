@@ -1,0 +1,23 @@
+{
+  "schema": "obsidia/qual-queue/1",
+  "items": {
+    "EDUCATION-R00-AND-UNIFIED-396-TESTS": {
+      "qual_id": "EDUCATION-R00-AND-UNIFIED-396-TESTS",
+      "scope": "Education",
+      "command": null,
+      "cwd": "C:\\Users\\User\\Desktop\\OBSIDIA_WP_EDUCATION_R00_20261224",
+      "source_sha256": "edu_15752_unique",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 85,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": true,
+      "auto_repair_allowed": false,
+      "state": "TEST_ABSENT"
+    }
+  },
+  "missing_proof_obligations": []
+}

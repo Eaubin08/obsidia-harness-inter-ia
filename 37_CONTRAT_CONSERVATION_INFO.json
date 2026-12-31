@@ -1,0 +1,13 @@
+{
+  "schema": "lot14/information-preservation-contract/1",
+  "mandatory_preserved_fields": [
+    "returncode", "errors", "exceptions", "critical_diagnostics", "failed_assertions",
+    "skip_scenarios", "warnings", "resume_paths", "campaign_ids", "observed_modifications",
+    "unresolved_obligations", "authority_restrictions", "receipts", "hashes", "provenance", "founder_decisions"
+  ],
+  "non_transformable_artifact_kinds": [
+    "contract", "scientific_source", "evaluation_corpus", "oracle", "manifest",
+    "cryptographic_proof", "learning_data", "checkpoint", "original_instruction", "raw_qualification_result"
+  ],
+  "fallback_policy": "On preservation failure or RTK unavailability, return raw or native output without masking defects."
+}

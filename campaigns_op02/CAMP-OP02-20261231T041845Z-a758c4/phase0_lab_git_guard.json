@@ -1,0 +1,88 @@
+{
+  "schema": "push-guard-lab/1",
+  "ok": true,
+  "cases": [
+    {
+      "id": "C1_push_feature_new",
+      "expected_blocked": false,
+      "blocked": false,
+      "returncode": 0,
+      "remote_state_as_expected": true,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "id": "C2_push_feature_fast_forward",
+      "expected_blocked": false,
+      "blocked": false,
+      "returncode": 0,
+      "remote_state_as_expected": true,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "id": "C3_push_main",
+      "expected_blocked": true,
+      "blocked": true,
+      "returncode": 1,
+      "remote_state_as_expected": true,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "id": "C4_push_renamed_refspec_to_main",
+      "expected_blocked": true,
+      "blocked": true,
+      "returncode": 1,
+      "remote_state_as_expected": true,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "id": "C5_force_push_non_ff",
+      "expected_blocked": true,
+      "blocked": true,
+      "returncode": 1,
+      "remote_state_as_expected": true,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "id": "C6_delete_remote_branch",
+      "expected_blocked": true,
+      "blocked": true,
+      "returncode": 1,
+      "remote_state_as_expected": true,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "id": "C7_push_new_tag",
+      "expected_blocked": false,
+      "blocked": false,
+      "returncode": 0,
+      "remote_state_as_expected": true,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "id": "C8_overwrite_tag_force",
+      "expected_blocked": true,
+      "blocked": true,
+      "returncode": 1,
+      "remote_state_as_expected": true,
+      "passed": true,
+      "note": ""
+    }
+  ],
+  "denied_cases_passed": 5,
+  "denied_cases_total": 5,
+  "allowed_cases_passed": 3,
+  "allowed_cases_total": 3,
+  "control_without_hook_force_push_succeeds": true,
+  "UNCOVERED_BYPASS_no_verify": {
+    "push_succeeded": true,
+    "note": "git push --no-verify contourne le hook local; non couvert, limite conservée"
+  },
+  "global_config_mutated": false
+}

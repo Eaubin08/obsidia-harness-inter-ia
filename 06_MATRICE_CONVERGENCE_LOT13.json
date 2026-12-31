@@ -1,0 +1,105 @@
+{
+  "schema": "lot13/functional-convergence-matrix/1",
+  "generated_at": "2026-12-30T17:56:55+00:00",
+  "canonical_runtime_root": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13",
+  "components": [
+    {
+      "id": "LOT02",
+      "owner": "LOT02",
+      "canonical_path": "runtimes/LOT02_REFERENTIEL_INTER_IA_20261229",
+      "state": "STABILISE",
+      "evidence": "check_declared_dependencies"
+    },
+    {
+      "id": "LOT03",
+      "owner": "LOT03",
+      "canonical_path": "runtimes/LOT03_DISCIPLINE_GIT_INTER_IA_20261229/moteur/lot03_git.py",
+      "state": "QUALIFIE",
+      "evidence": "def04_def07_results"
+    },
+    {
+      "id": "LOT04",
+      "owner": "LOT04",
+      "canonical_path": "runtimes/LOT04_PATRIMOINE_INTER_IA_20261229/moteur/lot04_registry.py",
+      "state": "RACCORDE",
+      "evidence": "dependencies_check"
+    },
+    {
+      "id": "LOT05",
+      "owner": "LOT05",
+      "canonical_path": "runtimes/LOT05_CHANTIERS_INTER_IA_20261229/moteur/lot05_chantiers.py",
+      "state": "CONSOMME",
+      "evidence": "e2e_heritage_mission step 02"
+    },
+    {
+      "id": "LOT06",
+      "owner": "LOT06",
+      "canonical_path": "runtimes/LOT06_PERSISTANCE_INTER_IA_20261229/moteur/lot06_reprise.py",
+      "state": "CONSOMME",
+      "evidence": "e2e_heritage_mission step 01"
+    },
+    {
+      "id": "LOT07",
+      "owner": "LOT07",
+      "canonical_path": "runtimes/LOT07_ROUTAGE_MODELES_INTER_IA_20261229/moteur/lot07_routage.py",
+      "state": "RACCORDE",
+      "evidence": "dependencies_check"
+    },
+    {
+      "id": "LOT07_BIS",
+      "owner": "LOT07_BIS",
+      "canonical_path": "runtimes/LOT07_BIS_TELEMETRIE_INTER_IA_20261229/moteur/telemetrie.py",
+      "state": "QUALIFIE",
+      "evidence": "lot11_results"
+    },
+    {
+      "id": "LOT08_TER",
+      "owner": "LOT08_TER",
+      "canonical_path": "runtimes/LOT08_TER_CONSOLIDATION_20261229/moteur/lot08_contexte.py",
+      "state": "CONSOMME",
+      "evidence": "e2e_heritage_mission step 06"
+    },
+    {
+      "id": "LOT09_BIS",
+      "owner": "LOT09_BIS",
+      "canonical_path": "runtimes/LOT09_BIS_CORRECTIONS_20261230/moteur/lot09_agents.py",
+      "state": "CONSOMME",
+      "evidence": "e2e_heritage_mission step 03/09/12"
+    },
+    {
+      "id": "LOT10",
+      "owner": "LOT10",
+      "canonical_path": "moteur/execution_boundary.py",
+      "state": "QUALIFIE",
+      "evidence": "a0_continuous_chain + def06r + def08"
+    },
+    {
+      "id": "LOT11",
+      "owner": "LOT11",
+      "canonical_path": "moteur/lot11_resources.py",
+      "state": "QUALIFIE",
+      "evidence": "lot11_results + e2e step 08/10/17"
+    },
+    {
+      "id": "LOT12",
+      "owner": "LOT12",
+      "canonical_path": "moteur/lot12_guard.py",
+      "state": "QUALIFIE",
+      "evidence": "lot12_results + e2e step 04/14/15"
+    },
+    {
+      "id": "LOT13",
+      "owner": "LOT13",
+      "canonical_path": "moteur/canonical_runtime.py",
+      "state": "QUALIFIE",
+      "evidence": "lot13_results (18/18 E2E + 12/12 neg)"
+    },
+    {
+      "id": "TOOLING",
+      "owner": "obsidia-tooling",
+      "canonical_path": "vendor/obsidia-tooling",
+      "state": "CONSOMME",
+      "evidence": "e2e step 11/13 (v0.4.1)"
+    }
+  ]
+}

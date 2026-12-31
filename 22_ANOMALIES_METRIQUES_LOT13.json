@@ -1,0 +1,20 @@
+{
+  "schema": "lot13/consolidation-anomalies-metrics/1",
+  "generated_at": "2026-12-30T18:19:18+00:00",
+  "status": "LOT13_PARTIAL_WITH_RESIDUAL_OBLIGATIONS",
+  "historical_suites_summary": {
+    "total": 11,
+    "passed": 10,
+    "failed": 1
+  },
+  "self_exploitation": {
+    "all_ok": true,
+    "llm_calls": 0
+  },
+  "residual_obligations": [
+    "LOT09_BIS/qualification/run_qualification.py: FileNotFoundError 13_REGISTRE_AGENTS_INITIAUX.json",
+    "OB-CAT01-CAT92-SCIENTIFIC-DEFINITIONS: 92 scientific category definitions unavailable in LOT02-LOT12",
+    "12 historical originals unavailable; 9/11 Git guard paths; lab-only founder auth; WMI loss counter UNKNOWN"
+  ],
+  "credit_telemetry": "UNKNOWN"
+}

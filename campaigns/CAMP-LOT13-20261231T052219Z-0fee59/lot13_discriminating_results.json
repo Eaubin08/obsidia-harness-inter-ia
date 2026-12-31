@@ -1,0 +1,49 @@
+{
+  "schema": "lot13/discriminating-tests/1",
+  "executed_at": "2026-12-31T05:23:22+00:00",
+  "all_ok": true,
+  "cases": {
+    "01_92_exact_titles_preserved": {
+      "passed": true
+    },
+    "02_closure_refused_if_applicable_category_open": {
+      "passed": true
+    },
+    "03_justified_non_applicability_accepted": {
+      "passed": true
+    },
+    "04_multiple_logical_obligations_shared_content": {
+      "passed": true
+    },
+    "05_scientific_metric_distinct_from_operational_stat": {
+      "passed": true
+    },
+    "06_static_candidate_distinct_from_attested": {
+      "passed": true
+    },
+    "07_authentic_lot09_registry_resolved": {
+      "passed": true
+    },
+    "08_explicit_failure_if_lot09_registry_unavailable": {
+      "passed": true
+    },
+    "09_no_write_in_protected_spaces_by_tests": {
+      "passed": true
+    },
+    "10_canonical_source_modification_detected": {
+      "passed": true
+    },
+    "11_interrupted_campaign_resumable_and_sealed": {
+      "passed": true
+    },
+    "12_other_campaigns_preserved": {
+      "passed": true
+    },
+    "13_final_sealing_after_producers_stop": {
+      "passed": true
+    },
+    "14_portability_spaces_accents": {
+      "passed": true
+    }
+  }
+}

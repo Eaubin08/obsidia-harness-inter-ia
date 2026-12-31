@@ -1,0 +1,9 @@
+{
+  "schema": "operational-02/distribution-contract/1",
+  "designated_cumulative_manifest": "92_MANIFEST_CUMULATIF_OP02_SHA256.json",
+  "preserved_2011_base": "74_MANIFEST_CUMULATIF_LOT26_SHA256.json",
+  "obsidia_tooling_repo": "https://github.com/Eaubin08/obsidia-tooling",
+  "obsidia_tooling_branch": "integration/harness-lots01-14",
+  "obsidia_tooling_commit": "65d1c9cf3cf33728e82a33d28aee23485ac92878",
+  "portable_fixed_sync_prep": "91_SYNCHRONISATION_PORTABLE_FIXE.json"
+}

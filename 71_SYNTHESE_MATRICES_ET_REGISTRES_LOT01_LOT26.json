@@ -1,0 +1,103 @@
+{
+  "schema": "lot01_26/canonical-synthesis/1",
+  "verdict": "HARNESS_LOT01_LOT26_CANONICAL_READY_FOR_INDEPENDENT_REVIEW",
+  "patrimonial_inventory_summary": {
+    "moteur_py_count": 32,
+    "adaptateurs_py_count": 3,
+    "tests_py_count": 19,
+    "categories_scientifiques": "CAT01-CAT92"
+  },
+  "functional_connections": [
+    {
+      "lot": "LOT14",
+      "module": "moteur/lot14_io_optimizer.py",
+      "status": "CONNECTED_QUALIFIED"
+    },
+    {
+      "lot": "LOT15",
+      "module": "moteur/lot15_graphify.py",
+      "status": "CONNECTED_QUALIFIED_MUTUALIZED"
+    },
+    {
+      "lot": "LOT16",
+      "module": "moteur/lot16_superpowers.py",
+      "status": "CONNECTED_QUALIFIED_MUTUALIZED"
+    },
+    {
+      "lot": "LOT17",
+      "module": "moteur/lot17_ponytail.py",
+      "status": "CONNECTED_QUALIFIED_MUTUALIZED"
+    },
+    {
+      "lot": "LOT18",
+      "module": "moteur/lot18_floorplan.py",
+      "status": "CONNECTED_QUALIFIED_MUTUALIZED"
+    },
+    {
+      "lot": "LOT19",
+      "module": "moteur/lot19_cli_anything.py",
+      "status": "CONNECTED_QUALIFIED_HARNESS_SPECIFIC"
+    },
+    {
+      "lot": "LOT20",
+      "module": "moteur/lot20_tools_audit.py",
+      "status": "CONNECTED_QUALIFIED_MUTUALIZED"
+    },
+    {
+      "lot": "LOT21",
+      "module": "moteur/lot21_coordination.py",
+      "status": "CONNECTED_QUALIFIED_HARNESS_SPECIFIC"
+    },
+    {
+      "lot": "LOT22",
+      "module": "moteur/lot22_quota_router.py",
+      "status": "CONNECTED_QUALIFIED_MUTUALIZED"
+    },
+    {
+      "lot": "LOT23",
+      "module": "moteur/lot23_machine_sync.py",
+      "status": "CONNECTED_QUALIFIED_MUTUALIZED"
+    },
+    {
+      "lot": "LOT24",
+      "module": "moteur/lot24_rust_contract.py",
+      "status": "CONNECTED_QUALIFIED_HARNESS_SPECIFIC"
+    },
+    {
+      "lot": "LOT25",
+      "module": "moteur/lot25_monitoring.py",
+      "status": "CONNECTED_QUALIFIED_HARNESS_SPECIFIC"
+    },
+    {
+      "lot": "LOT26",
+      "module": "moteur/lot26_global_freeze.py",
+      "status": "CONNECTED_QUALIFIED_HARNESS_SPECIFIC"
+    }
+  ],
+  "cumulative_tests": {
+    "canonical_campaign": "CAMP-LOT13-20261230T223318Z-4990c2",
+    "checks": 137,
+    "pass": 137,
+    "fail": 0,
+    "tooling_pytest": "4/4",
+    "tooling_unittest": "50/50"
+  },
+  "tooling_mutualization": {
+    "repo": "https://github.com/Eaubin08/obsidia-tooling",
+    "branch": "integration/harness-lots01-14",
+    "remote_sha": "555624817db596a049bd86acdaacc122bc39044d"
+  },
+  "residual_obligations": [
+    "cli-anything upstream cli-hub pytest: 10/164 failures (Windows separator / analytics mocks) kept separate from LOT10 fail-closed adapter",
+    "12 historical originals and 9 Git guard cases remain documented historical limits",
+    "telemetry unavailable => UNKNOWN (cloud LLM denied by default without explicit authority override)"
+  ],
+  "a0_self_exploitation": {
+    "llm_calls": 0,
+    "status": "PASS"
+  },
+  "distribution_contract": {
+    "designated_final_manifest": "73_MANIFEST_FINAL_LOT01_LOT26_SHA256.json",
+    "historical_manifests_preserved": true
+  }
+}

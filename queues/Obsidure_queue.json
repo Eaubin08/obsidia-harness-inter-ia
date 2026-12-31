@@ -1,0 +1,23 @@
+{
+  "schema": "obsidia/qual-queue/1",
+  "items": {
+    "OBSIDURE-RECONCILIATION-994-TESTS": {
+      "qual_id": "OBSIDURE-RECONCILIATION-994-TESTS",
+      "scope": "Obsidure",
+      "command": null,
+      "cwd": "C:\\Users\\User\\Desktop\\OBSIDIA_REORGANISATION\\OBSIDURE",
+      "source_sha256": "obsidure_7455_unique",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 90,
+      "authority_required": true,
+      "authority_granted": false,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": false,
+      "auto_repair_allowed": false,
+      "state": "EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
+    }
+  },
+  "missing_proof_obligations": []
+}

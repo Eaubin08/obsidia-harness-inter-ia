@@ -1,0 +1,12 @@
+{
+  "schema": "lot14/modes-policy/1",
+  "modes": {
+    "A": "RAW_INTEGRAL",
+    "B": "NATIVE_LOT08_TER_SELECTION",
+    "C": "RTK_ONLY_WITH_NATIVE_FALLBACK",
+    "D": "NATIVE_AND_RTK_COMBINED",
+    "E": "DETERMINISTIC_LOCAL_ZERO_LLM",
+    "F": "INCREMENTAL_DELTA"
+  },
+  "default_routing_rule": "Privilégier le mode E (0 LLM) lorsqu'aucun raisonnement génératif n'est nécessaire."
+}

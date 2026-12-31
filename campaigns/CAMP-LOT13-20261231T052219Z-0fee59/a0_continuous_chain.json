@@ -1,0 +1,265 @@
+{
+  "schema": "lot10_bis/a0-continuous-chain/1",
+  "executed_at": "2026-12-31T05:22:41+00:00",
+  "agent_id": "ag-a0-security-policy-verifier",
+  "all_passed": true,
+  "cases": {
+    "1_mission_autorisee": {
+      "passed": true,
+      "chantier_id": "CH-A0-CHAIN",
+      "session_id": "SES-A0-CHAIN",
+      "mission_id": "M-A0-AUTH",
+      "scope": "C:\\Users\\User\\AppData\\Local\\Temp\\tmpqhqj8d18\\lab_scope",
+      "authority_id": "AUTH-A0-OK",
+      "bundle_id": "BND-5fe9e46a3633",
+      "capability_resolved": true,
+      "capabilities": [
+        "CAP-LOT10-POLICY-EVAL",
+        "CAP-PYTHON-SHA256"
+      ],
+      "pre_decision": "ALLOW",
+      "pre_execution_gate": {
+        "schema": "lot10_quater/pre-execution-gate/1",
+        "evaluated_at": "2026-12-31T05:22:37+00:00",
+        "gate_allow": true,
+        "decision": "ALLOW",
+        "failed_conditions": [],
+        "conditions": {
+          "agent_resolved": {
+            "ok": true,
+            "observed": true
+          },
+          "capability_resolved": {
+            "ok": true,
+            "observed": {
+              "capability_registered": true,
+              "capability_resolved": true,
+              "required_capabilities": [
+                "CAP-LOT10-POLICY-EVAL"
+              ],
+              "resolved_capabilities": [
+                "CAP-LOT10-POLICY-EVAL",
+                "CAP-PYTHON-SHA256"
+              ],
+              "missing_capabilities": []
+            }
+          },
+          "mission_valid": {
+            "ok": true,
+            "observed": true
+          },
+          "scope_compliant": {
+            "ok": true,
+            "observed": true
+          },
+          "authority_valid": {
+            "ok": true,
+            "observed": {
+              "authority_valid": true,
+              "authority_state": "ACTIVE"
+            }
+          },
+          "context_authorized": {
+            "ok": true,
+            "observed": true
+          },
+          "dependencies_available": {
+            "ok": true,
+            "observed": true
+          },
+          "pre_allow": {
+            "ok": true,
+            "observed": {
+              "pre_ok": true,
+              "pre_decision": "ALLOW"
+            }
+          }
+        },
+        "binding": {
+          "agent_id": "ag-a0-security-policy-verifier",
+          "mission_id": "M-A0-AUTH",
+          "authorization_id": "AUTH-A0-OK",
+          "operation_id": "A0-RUN-M-A0-AUTH",
+          "operation": "lecture_fichier",
+          "resource_path": "C:\\Users\\User\\AppData\\Local\\Temp\\tmpqhqj8d18\\lab_scope\\mission_target.txt",
+          "required_capabilities": [
+            "CAP-LOT10-POLICY-EVAL"
+          ],
+          "context_bundle_id": "BND-5fe9e46a3633",
+          "pre_event_id": "EVT-c37624b3e96e"
+        },
+        "verdict_sha256": "4ee17f5d07b1fff54a2c3e310bd47bac9ec454b14ae0af81043d35841fe18f80"
+      },
+      "mission_execute_call_count": 1,
+      "execution_boundary": {
+        "decision": "ALLOW",
+        "mode": "INITIAL",
+        "mission_state_before": "RUNNING",
+        "nonce_consumption": {
+          "ok": true,
+          "decision": "ALLOW",
+          "reason": "consumed_once",
+          "nonce": "A0-RUN-M-A0-AUTH",
+          "authorization_id": "AUTH-A0-OK",
+          "authorization_usage_mode": "REUSABLE",
+          "operation_id": "A0-RUN-M-A0-AUTH",
+          "consumed_at": "2026-12-31T05:22:37+00:00",
+          "store_version": 4,
+          "effect_committed": false
+        },
+        "mission_inspect": {
+          "ok": true,
+          "mission": {
+            "mission_id": "M-A0-AUTH",
+            "agent_id": "ag-a0-security-policy-verifier",
+            "chantier_id": "CH-A0-CHAIN",
+            "campaign_id": "CAMP-LOT10-BIS",
+            "run_id": "RUN-M-A0-AUTH",
+            "session_id": "SES-A0-CHAIN",
+            "demandeur": "LOT10_BIS",
+            "autorite_declaree": "KX108_ONLY",
+            "objectif": "Mission A0 M-A0-AUTH",
+            "entrees": {
+              "target": "C:\\Users\\User\\AppData\\Local\\Temp\\tmpqhqj8d18\\lab_scope\\mission_target.txt"
+            },
+            "capacites_autorisees": [
+              "CAP-LOT10-POLICY-EVAL"
+            ],
+            "operations_autorisees": [
+              "lecture_fichier"
+            ],
+            "exclusions": [
+              "BRODY",
+              "KX108_IMPORTS"
+            ],
+            "ressources": {
+              "cpu": 1
+            },
+            "duree": 30,
+            "dependances": [],
+            "resultat_attendu": "json_report",
+            "criteres_acceptation": [
+              "resultat_json_valide",
+              "recu_sha256_produit"
+            ],
+            "preuves_attendues": [
+              "proof_sha256"
+            ],
+            "checkpoint": null,
+            "etat": "RUNNING",
+            "reference_confiance": "REF-LAB",
+            "politique_reprise": "RESUME_FROM_CHECKPOINT",
+            "machine_id": "machineguid:b9bff763-5aa8-4e57-ab2c-a39931a4640f",
+            "history": [
+              {
+                "ts": "2026-12-31T05:22:36.103014+00:00",
+                "from": null,
+                "to": "DECLARED",
+                "reason": "created"
+              },
+              {
+                "ts": "2026-12-31T05:22:36.292311+00:00",
+                "from": "DECLARED",
+                "to": "VALIDATED",
+                "reason": "contract_and_capabilities_verified"
+              },
+              {
+                "ts": "2026-12-31T05:22:36.292328+00:00",
+                "from": "VALIDATED",
+                "to": "READY",
+                "reason": "ready_for_routing_or_queue"
+              },
+              {
+                "ts": "2026-12-31T05:22:36.651981+00:00",
+                "from": "READY",
+                "to": "QUEUED",
+                "reason": "queued_on_local_bus"
+              },
+              {
+                "ts": "2026-12-31T05:22:36.837446+00:00",
+                "from": "QUEUED",
+                "to": "RESERVED",
+                "reason": "reserved_by:wk-a0-1"
+              },
+              {
+                "ts": "2026-12-31T05:22:37.020740+00:00",
+                "from": "RESERVED",
+                "to": "RUNNING",
+                "reason": "started_by:wk-a0-1"
+              }
+            ],
+            "operations_done": [],
+            "owner_worker": "wk-a0-1"
+          }
+        },
+        "resume": null,
+        "authorized_at": "2026-12-31T05:22:38+00:00"
+      },
+      "execution_boundary_status": "NOMINAL",
+      "pre_event_id": "EVT-c37624b3e96e",
+      "executed_in_lot09": true,
+      "proof_sha256": "c45eb155f626cf492369a9f42bc574ed0c37fbf9d7ac8f73b7c5968bf72b14cb",
+      "post_operation_invoked": true,
+      "post_compliant": true,
+      "post_event_id": "EVT-7457d849161e",
+      "lot06_registered": true,
+      "lot06_instruction_id": "ins-7f6755d69a53",
+      "lot10_checkpoint": "CP10-293fddbfe839",
+      "lot10_checkpoint_persisted": true,
+      "lot10_checkpoint_kind": "CLOSURE_SUCCESS",
+      "lot10_checkpoint_closure_status": "COMPLETED",
+      "lot10_checkpoint_is_closure_success": true,
+      "lot09_receipt_ok": true,
+      "lot09_receipt_id": "RCP-M-A0-AUTH-5825e3a8",
+      "target_sha256_before": "a4b66e9554dd9be370935204a15d1f9ca67e339f48a53b7f55e01d44a425967c",
+      "target_sha256_after": "a4b66e9554dd9be370935204a15d1f9ca67e339f48a53b7f55e01d44a425967c",
+      "lot09_mission_state_after": "COMPLETED",
+      "chain_steps": {
+        "01_lot05_chantier": true,
+        "02_session_mission_identified": true,
+        "03_agent_a0_registered_lot09": true,
+        "04_capability_available": true,
+        "05_authority_lot10_valid": true,
+        "06_context_lot08_ter_authorized": true,
+        "07_pre_allow": true,
+        "07b_pre_execution_gate_allow": true,
+        "08_executed_in_lot09_bis": true,
+        "09_observable_result": true,
+        "10_post_compliant": true,
+        "11_verifiable_proof": true,
+        "12_checkpoint_lot06": true,
+        "13_receipt_lot09_bis": true,
+        "14_journal_lot10_ter": true
+      }
+    },
+    "2_mission_interdite": {
+      "passed": true,
+      "pre_decision": "DENY",
+      "forbidden_effect_prevented": true
+    },
+    "3_autorite_absente": {
+      "passed": true,
+      "pre_decision": "DENY"
+    },
+    "4_autorite_expiree": {
+      "passed": true,
+      "pre_decision": "DENY"
+    },
+    "5_extension_perimetre_refusee": {
+      "passed": true,
+      "pre_decision": "DENY",
+      "outside_untouched": true
+    },
+    "6_reprise_sans_double_execution": {
+      "passed": true,
+      "nonce_already_consumed_by_execution": true,
+      "first_nonce_consumed_by_replay_check_when_no_execution": false,
+      "replay_nonce_rejected": true,
+      "lot09_double_execute_rejected": true,
+      "retry_boundary_status": "BLOCKED_MISSION_STATE",
+      "retry_boundary_reason": "initial_execution_requires_running:COMPLETED",
+      "retry_process_started": false
+    },
+    "security_journal_count": 6
+  }
+}

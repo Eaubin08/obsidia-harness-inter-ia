@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "workspace_root": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\runtimes",
+  "dependencies": {
+    "LOT03": {
+      "path": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\runtimes\\LOT03_DISCIPLINE_GIT_INTER_IA_20261229\\moteur\\lot03_git.py",
+      "available": true
+    },
+    "LOT04": {
+      "path": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\runtimes\\LOT04_PATRIMOINE_INTER_IA_20261229\\moteur\\lot04_registry.py",
+      "available": true
+    },
+    "LOT05": {
+      "path": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\runtimes\\LOT05_CHANTIERS_INTER_IA_20261229\\moteur\\lot05_chantiers.py",
+      "available": true
+    },
+    "LOT06": {
+      "path": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\runtimes\\LOT06_PERSISTANCE_INTER_IA_20261229\\moteur\\lot06_reprise.py",
+      "available": true
+    },
+    "LOT07": {
+      "path": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\runtimes\\LOT07_ROUTAGE_MODELES_INTER_IA_20261229\\moteur\\lot07_routage.py",
+      "available": true
+    },
+    "LOT07_BIS": {
+      "path": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\runtimes\\LOT07_BIS_TELEMETRIE_INTER_IA_20261229\\moteur\\telemetrie.py",
+      "available": true
+    },
+    "LOT08_TER": {
+      "path": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\runtimes\\LOT08_TER_CONSOLIDATION_20261229\\moteur\\lot08_contexte.py",
+      "available": true
+    },
+    "LOT09_BIS": {
+      "path": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\runtimes\\LOT09_BIS_CORRECTIONS_20261230\\moteur\\lot09_agents.py",
+      "available": true
+    },
+    "LOT02": {
+      "path": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\runtimes\\LOT02_REFERENTIEL_INTER_IA_20261229",
+      "available": true
+    }
+  }
+}

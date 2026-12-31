@@ -1,0 +1,45 @@
+{
+  "schema": "lot13/cumulative-test-register/1",
+  "generated_at": "2026-12-30T17:56:55+00:00",
+  "campaign_id": "CAMP-LOT13-20261230T175409Z-a4b427",
+  "summary": {
+    "schema": "lot13/cumulative-summary/1",
+    "campaign_id": "CAMP-LOT13-20261230T175409Z-a4b427",
+    "executed_at": "2026-12-30T17:55:32+00:00",
+    "duration_sec": 82.669,
+    "limits": {
+      "max_seconds": 1800.0
+    },
+    "checks": 130,
+    "passed": 130,
+    "failed": 0,
+    "skipped": 0,
+    "breakdown": {
+      "historical_scenarios": 120,
+      "canonical_and_lot_suites": 10
+    },
+    "final_state": "PASS",
+    "diagnostics": [],
+    "offline_no_ai_api": true
+  },
+  "campaign_manifest_verified": true,
+  "breakdown": {
+    "historical_scenarios_s001_s120": 120,
+    "canonical_and_lot_suites_checks": 10,
+    "lot11_internal_controls": 8,
+    "lot12_internal_cases": 21,
+    "lot13_e2e_steps": 18,
+    "lot13_negative_cases": 12,
+    "mutations_independent": 12
+  },
+  "portability_test": {
+    "schema": "lot13/portability-isolation/1",
+    "portable_path": "C:\\Users\\User\\AppData\\Local\\Temp\\tmp9c526izq\\portabilité été\\HARNESS_CANONIQUE",
+    "has_spaces_and_accents": true,
+    "reproducible_venv_install": true,
+    "rc": 0,
+    "all_ok": true,
+    "e2e_all_passed": true,
+    "negative_all_passed": true
+  }
+}

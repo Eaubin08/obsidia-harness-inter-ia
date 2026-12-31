@@ -1,0 +1,60 @@
+{
+  "global_unique_shas": 48452,
+  "shared_across_scopes": 10104,
+  "per_scope": {
+    "Harness_Inter_IA": {
+      "total_files": 69,
+      "unique_within_scope": 69,
+      "binary_duplicates_within_scope": 0,
+      "total_mb": 0.47,
+      "code_files": 68,
+      "test_files": 21,
+      "scenarios_discovered": 142
+    },
+    "P1": {
+      "total_files": 6507,
+      "unique_within_scope": 5004,
+      "binary_duplicates_within_scope": 1503,
+      "total_mb": 2087.57,
+      "code_files": 3000,
+      "test_files": 935,
+      "scenarios_discovered": 10810
+    },
+    "Obsidure": {
+      "total_files": 9624,
+      "unique_within_scope": 7455,
+      "binary_duplicates_within_scope": 2169,
+      "total_mb": 375.95,
+      "code_files": 2700,
+      "test_files": 994,
+      "scenarios_discovered": 13228
+    },
+    "Brody": {
+      "total_files": 17742,
+      "unique_within_scope": 15634,
+      "binary_duplicates_within_scope": 2108,
+      "total_mb": 1565.13,
+      "code_files": 4876,
+      "test_files": 1645,
+      "scenarios_discovered": 18184
+    },
+    "Education": {
+      "total_files": 86357,
+      "unique_within_scope": 32947,
+      "binary_duplicates_within_scope": 53410,
+      "total_mb": 3323.79,
+      "code_files": 16214,
+      "test_files": 5928,
+      "scenarios_discovered": 55099
+    },
+    "Universal_World_Graph": {
+      "total_files": 3099,
+      "unique_within_scope": 2900,
+      "binary_duplicates_within_scope": 199,
+      "total_mb": 6632.75,
+      "code_files": 753,
+      "test_files": 148,
+      "scenarios_discovered": 673
+    }
+  }
+}

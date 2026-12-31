@@ -1,0 +1,136 @@
+{
+  "run": {
+    "schema": "obsidia/qual-queue-run/1",
+    "executed": 3,
+    "reused": 0,
+    "failed": 0,
+    "blocked_or_missing": [
+      {
+        "qual_id": "Q-BRODY-ACTIVE-DEFERRED",
+        "scope": "Brody",
+        "state": "EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
+      },
+      {
+        "qual_id": "Q-KX108-FROZEN-AUTH",
+        "scope": "P1",
+        "state": "EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
+      }
+    ],
+    "auto_repair_allowed": false,
+    "llm_calls": 0,
+    "capitalisation_sha256": "b8a35a99087e975e54f4d0987004fb3e4704bd8c1c19c07d50895e3d50c04165",
+    "publication": {
+      "published": true,
+      "decision": "ALLOW",
+      "scope": "PUBLIC",
+      "files_written": [
+        "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\vendor\\obsidia-preuves-integration\\capitalisation\\P1\\checkpoints_cumulatifs.json",
+        "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\vendor\\obsidia-preuves-integration\\capitalisation\\P1\\CP_0001.md"
+      ]
+    }
+  },
+  "maturity_summary": {
+    "schema": "obsidia/maturity-summary/1",
+    "total_objects": 3,
+    "by_scope": {
+      "Harness_Inter_IA": 1,
+      "Obsidia_Tooling": 1,
+      "Brody": 1
+    },
+    "by_engine": {
+      "harness": 1,
+      "tooling": 1,
+      "brody": 1
+    },
+    "by_organ": {
+      "orchestrator": 1,
+      "capitalisation": 1,
+      "memory": 1
+    },
+    "by_family": {
+      "governance": 1,
+      "provenance": 1,
+      "cognitive": 1
+    },
+    "by_dimension": {
+      "patrimoniale": {
+        "QUALIFIE": 2,
+        "PRESENT": 1
+      },
+      "fonctionnelle": {
+        "EXPLOITE_REELLEMENT": 1
+      },
+      "operationnelle": {
+        "EXPLOITE_REELLEMENT": 1
+      },
+      "probatoire": {
+        "QUALIFIE": 2,
+        "DECLARE": 1
+      },
+      "scientifique": {
+        "QUALIFIE": 1
+      },
+      "cooperative": {
+        "CONSOMME_FONCTIONNELLEMENT": 1
+      }
+    }
+  },
+  "profiles": [
+    {
+      "object_id": "harness_operational",
+      "scope": "Harness_Inter_IA",
+      "engine": "harness",
+      "organ": "orchestrator",
+      "family": "governance",
+      "dimension_levels": {
+        "patrimoniale": "QUALIFIE",
+        "fonctionnelle": "EXPLOITE_REELLEMENT",
+        "operationnelle": "EXPLOITE_REELLEMENT",
+        "probatoire": "QUALIFIE"
+      },
+      "evidence_v1_mapping": {
+        "patrimoniale": "QUALIFICATION",
+        "fonctionnelle": "REAL_EXPLOITATION",
+        "operationnelle": "REAL_EXPLOITATION",
+        "probatoire": "QUALIFICATION"
+      },
+      "global_score": "UNKNOWN_DENOMINATOR"
+    },
+    {
+      "object_id": "obsidia_tooling.capitalisation",
+      "scope": "Obsidia_Tooling",
+      "engine": "tooling",
+      "organ": "capitalisation",
+      "family": "provenance",
+      "dimension_levels": {
+        "patrimoniale": "QUALIFIE",
+        "scientifique": "QUALIFIE",
+        "cooperative": "CONSOMME_FONCTIONNELLEMENT",
+        "probatoire": "QUALIFIE"
+      },
+      "evidence_v1_mapping": {
+        "patrimoniale": "QUALIFICATION",
+        "scientifique": "QUALIFICATION",
+        "cooperative": "FUNCTIONAL_CONSUMPTION",
+        "probatoire": "QUALIFICATION"
+      },
+      "global_score": "UNKNOWN_DENOMINATOR"
+    },
+    {
+      "object_id": "brody_readonly_audit",
+      "scope": "Brody",
+      "engine": "brody",
+      "organ": "memory",
+      "family": "cognitive",
+      "dimension_levels": {
+        "patrimoniale": "PRESENT",
+        "probatoire": "DECLARE"
+      },
+      "evidence_v1_mapping": {
+        "patrimoniale": "PRESENCE",
+        "probatoire": "DECLARATION"
+      },
+      "global_score": "UNKNOWN_DENOMINATOR"
+    }
+  ]
+}

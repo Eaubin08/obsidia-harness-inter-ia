@@ -1,0 +1,34 @@
+{
+  "schema": "operational-05/full-distribution-contract/1",
+  "designated_cumulative_manifest": "107_MANIFEST_CUMULATIF_OP05_SHA256.json",
+  "preserved_base_manifest": "102_MANIFEST_CUMULATIF_OP04_SHA256.json",
+  "obsidia_tooling": {
+    "repo": "https://github.com/Eaubin08/obsidia-tooling",
+    "branch": "integration/harness-lots01-14",
+    "verified_commit": "1f741a1c43b09fecb08cbfa2894348429c6cd19c",
+    "isolated_tests": "65/65 unittest + 4/4 pytest"
+  },
+  "two_tier_distribution": {
+    "minimal_operational_transport": {
+      "generator": "scripts/sync_portable_to_bundle.ps1",
+      "restore_script": "scripts/restore_and_verify_fixed.ps1",
+      "pinned_dependencies": "requirements-pinned.txt",
+      "entries_count": 73,
+      "excludes": [".venv", ".git", "__pycache__", "secrets", "tokens", ".env*", "global_provider_configs", "symlinks_and_junctions"]
+    },
+    "full_patrimonial_conservation": {
+      "manifest": "107_MANIFEST_CUMULATIF_OP05_SHA256.json",
+      "audit": "104_AUDIT_COMPLETUDE_OP05.json"
+    }
+  },
+  "governance": {
+    "KX108_MUTATION": false,
+    "BRODY_MUTATION": false,
+    "OTHER_RUNS_INTERRUPTED": false,
+    "GLOBAL_CONFIG_MUTATION": false,
+    "FORCE_PUSH": false,
+    "DEPLOYMENT": "NONE",
+    "RELEASE": "HOLD",
+    "FREEZE": "PENDING_FOUNDER_AUTHORITY"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema": "lot10_ter/def04-def07-results/1",
+  "executed_at": "2026-12-31T05:22:44+00:00",
+  "all_ok": true,
+  "def04": {
+    "passed": true,
+    "checks": {
+      "nominal_ok_and_duration": true,
+      "partial_or_error_has_duration": true,
+      "unavailable_has_duration_zero_and_status": true,
+      "invalid_output_detected": true
+    },
+    "samples": {
+      "nominal": "NOMINAL",
+      "unavailable": "UNAVAILABLE",
+      "invalid": "INVALID_OUTPUT"
+    }
+  },
+  "def05": {
+    "passed": true,
+    "checks": {
+      "contract_present": true,
+      "explicit_manifest_designated": true,
+      "declared_dependencies_available": true,
+      "unavailable_dependencies_detected": true
+    }
+  },
+  "def07": {
+    "passed": true,
+    "cases": {
+      "reusable_vs_single_use": {
+        "passed": true,
+        "reusable_1": true,
+        "reusable_2": true,
+        "single_use_1": true,
+        "single_use_2_refused": true
+      },
+      "A_B_C_D_persistent_replay": {
+        "passed": true,
+        "A_first_ok": true,
+        "B_second_refused": true,
+        "C_D_after_exit_restart_refused": true,
+        "durable_effect_count": 1
+      },
+      "E_concurrent_processes": {
+        "passed": true,
+        "returncodes_sorted": [
+          0,
+          2
+        ],
+        "durable_effect_count": 1
+      },
+      "F_interrupt_before_commit": {
+        "passed": true,
+        "interrupted": true,
+        "effect_absent_before_recovery": true,
+        "recovery_succeeded": true,
+        "durable_effect_count": 1
+      },
+      "G_interrupt_after_commit": {
+        "passed": true,
+        "interrupted": true,
+        "retry_refused": true,
+        "retry_reason": "replay_detected",
+        "durable_effect_count": 1
+      },
+      "H_missing_registry": {
+        "passed": true,
+        "reason": "registry_missing"
+      },
+      "I_corrupted_registry": {
+        "passed": true,
+        "reason": "registry_corrupted"
+      },
+      "J_modified_trust_reference": {
+        "passed": true,
+        "reason": "pinned_reference_mismatch_or_substitution"
+      },
+      "K_revoked_after_issuance": {
+        "passed": true,
+        "reason": "authorization_revoked"
+      },
+      "L_resume_already_executed": {
+        "passed": true,
+        "first_ok": true,
+        "resume_refused": true,
+        "resume_reason": "operation_already_executed",
+        "durable_effect_count": 1
+      }
+    }
+  }
+}

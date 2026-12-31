@@ -1,0 +1,44 @@
+{
+  "schema": "lot26/distribution-contract/1",
+  "version_id": "LOT26_CUMULATIVE_20261230",
+  "designated_manifest": "74_MANIFEST_CUMULATIF_LOT26_SHA256.json",
+  "manifest_selection_rule": "explicit_designated_manifest_only_never_first_or_last",
+  "resolution_root": ".",
+  "external_dependencies_root": "C:\\Users\\User\\Desktop",
+  "declared_dependencies": {
+    "LOT02": "LOT02_REFERENTIEL_INTER_IA_20261229/19_MATRICE_PERMISSIONS.csv",
+    "LOT03": "LOT03_DISCIPLINE_GIT_INTER_IA_20261229/moteur/lot03_git.py",
+    "LOT04": "LOT04_PATRIMOINE_INTER_IA_20261229/moteur/lot04_registry.py",
+    "LOT05": "LOT05_CHANTIERS_INTER_IA_20261229/moteur/lot05_chantiers.py",
+    "LOT06": "LOT06_PERSISTANCE_INTER_IA_20261229/moteur/lot06_reprise.py",
+    "LOT07": "LOT07_ROUTAGE_MODELES_INTER_IA_20261229/moteur/lot07_routage.py",
+    "LOT07_BIS": "LOT07_BIS_TELEMETRIE_INTER_IA_20261229/moteur/telemetrie.py",
+    "LOT08_TER": "LOT08_TER_CONSOLIDATION_20261229/moteur/context_core.py",
+    "LOT09_BIS": "LOT09_BIS_CORRECTIONS_20261230/moteur/lot09_agents.py"
+  },
+  "exclusions": [
+    "campaigns/*",
+    "preuves/lot10_store.json",
+    "**/__pycache__/*",
+    "*.tmp",
+    "*.lock"
+  ],
+  "hash_method": "raw_binary_sha256",
+  "verification_procedure": [
+    "Load the explicitly designated cumulative manifest.",
+    "Verify raw binary SHA-256 for every declared relative path.",
+    "Reject missing files and hash mismatches.",
+    "Preserve historical manifests without rewriting them.",
+    "Resolve external dependencies explicitly where still required."
+  ],
+  "lab_copy_procedure": [
+    "Create an isolated qualification copy.",
+    "Do not reuse author execution state.",
+    "Verify the cumulative manifest before and after qualification.",
+    "Execute run_prequalification.py from the isolated copy."
+  ],
+  "historical_manifests": [
+    "52_MANIFEST_LOT15_SHA256.json",
+    "73_MANIFEST_FINAL_LOT01_LOT26_SHA256.json"
+  ]
+}

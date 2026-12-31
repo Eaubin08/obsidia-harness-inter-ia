@@ -1,0 +1,56 @@
+{
+  "schema": "lot11/qualification-results/1",
+  "executed_at": "2026-12-31T05:23:09+00:00",
+  "all_ok": true,
+  "results": {
+    "1_dynamic_machine": {
+      "passed": true,
+      "machine_id": "MCH-d0e95d1cb41e",
+      "cpu_count": 6,
+      "ram": {
+        "total_mb": 16107.9,
+        "available_mb": 4389.8,
+        "memory_load_pct": 72
+      },
+      "gpu_status": "UNKNOWN",
+      "storage_free_gb": 133.59
+    },
+    "2_process_observation": {
+      "passed": true,
+      "current_pid": 12012,
+      "observed_count": 283
+    },
+    "3_active_runtimes": {
+      "passed": true,
+      "available_count": 10,
+      "total_count": 10
+    },
+    "4_concurrency_and_isolation": {
+      "passed": true,
+      "r3_reason": "chantier_concurrency_limit_reached",
+      "ch_b_isolated_ok": true
+    },
+    "5_concurrent_reservations": {
+      "passed": true,
+      "ok_count": 1
+    },
+    "6_interruption_and_recovery": {
+      "passed": true,
+      "interrupted_count": 1,
+      "live_still_running": true,
+      "orphan_detected": true
+    },
+    "7_nine_a0_agents": {
+      "passed": true,
+      "count": 9,
+      "all_no_llm": true
+    },
+    "8_historical_integrations": {
+      "passed": true,
+      "lot05_rc": 0,
+      "lot06_rc": 0,
+      "lot07_bis_rc": 0,
+      "lot09_bis_rc": 1
+    }
+  }
+}

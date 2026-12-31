@@ -1,0 +1,24 @@
+{
+  "schema": "lot10_quater/campaign-manifest/1",
+  "campaign_id": "CAMP-OP02-20261231T041845Z-a758c4",
+  "sealed_at": "2026-12-31T04:49:21+00:00",
+  "final_state": "PASS",
+  "hash_method": "raw_binary_sha256",
+  "files": {
+    "campaign_state.json": "f0497199e287fd3065f11a7ee87d6602bb3af536bd6596ebc76ef81dffc8ab6f",
+    "campaign_summary.json": "73df9c47ea3254b9e370499495045a9686611af91ed48843ef1f74e1b91f5a22",
+    "checkpoint.json": "1de032ff059b81e790cf2092b7102f1d168f407eaf96b6724525e91c0467763b",
+    "consumption_report.json": "22f4c2d5fdd4bc9d1613595d018d38501702e6915f43979c50dd06d308f6ec52",
+    "coordination.json": "29d012cf1ea7f8cf63a1896b9fa4dc5fe3873eb5673a2f48aefff7074d31aad2",
+    "ext_tools_matrix.json": "bd8fd04dd8b5d14f5e0dcb5c20110083280cb0b762de7bdb4cee4937beac22f3",
+    "freeze_dossier_op02.json": "f85762a01f44096c2cfca1c73ef513494427424b43d4a770ea2c17998440fe69",
+    "ledger_digest.json": "2df4628ac73cf6c7c227749d72fc327ea77c921bff31515359801d4dbd38a9a4",
+    "measures.json": "45d7321b5e123d877425841f4e280c2cebcd6123ba092ab5f87091cccff77c2b",
+    "phase0_ext_tools.json": "108f8c6d314e72a74ebbc5edf9347d2729ee081826fd73613edbabd578217ce5",
+    "phase0_lab_git_guard.json": "f71ec1c41e9af2c67c99852ac2c1d347c69a985dafe0f463bb6bebbbf265c7e1",
+    "phase0_telemetry.json": "e6278d6e4407c59f1459ae28bf15981d5cee818b88c5e7cc66ea6b3a0fdd9064",
+    "receipt.json": "1af5a876ae252051ed076da9a582a6b9a7ea67c3afe9498e1bbe07eb18f3abd7",
+    "residual_obligations.json": "88fa73cc705b850fd7f79c27c5d8dd12cf20f09a68dadcb9e86e700489180e33",
+    "resources.json": "b014e3a37dd8cd45acafbe154635bd84320cdfdd0c0a987b1760c6bd9faf1b39"
+  }
+}

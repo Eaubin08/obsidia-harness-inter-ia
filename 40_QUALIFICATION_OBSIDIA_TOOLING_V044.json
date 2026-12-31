@@ -1,0 +1,27 @@
+{
+  "schema": "lot14/obsidia-tooling-v044/1",
+  "generated_at": "2026-12-30T20:47:50+00:00",
+  "promoted_locally": true,
+  "version": "0.4.4",
+  "commit": "e6058bf6157a17a0e768415726d0d45acce1ca8a",
+  "exports": [
+    "AST_CACHE_VERSION",
+    "__version__",
+    "ast_structural_summary",
+    "build_runtime_snapshot",
+    "classify_dependencies",
+    "classify_heritage_role",
+    "compute_heritage_coverage_report",
+    "compute_inter_pack_candidates",
+    "compute_provenance_map",
+    "copy_faithful_batch",
+    "refresh_coverage_against_snapshot",
+    "scan_heritage_source"
+  ],
+  "new_capabilities_verified": [
+    "classify_heritage_role",
+    "compute_heritage_coverage_report",
+    "refresh_coverage_against_snapshot"
+  ],
+  "no_regression_v041": true
+}

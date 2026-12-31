@@ -1,0 +1,34 @@
+{
+  "schema": "lot13/conservation-inventory/1",
+  "generated_at": "2026-12-30T17:56:55+00:00",
+  "historical_lots_preserved_untouched": [
+    "LOT02",
+    "LOT03",
+    "LOT04",
+    "LOT05",
+    "LOT06",
+    "LOT07",
+    "LOT07_BIS",
+    "LOT08_TER",
+    "LOT09_BIS",
+    "LOT10_CONVERGENCE",
+    "LOT11",
+    "LOT12"
+  ],
+  "all_manifests_verified": true,
+  "bundled_runtimes": [
+    "LOT02_REFERENTIEL_INTER_IA_20261229",
+    "LOT03_DISCIPLINE_GIT_INTER_IA_20261229",
+    "LOT04_PATRIMOINE_INTER_IA_20261229",
+    "LOT05_CHANTIERS_INTER_IA_20261229",
+    "LOT06_PERSISTANCE_INTER_IA_20261229",
+    "LOT07_BIS_TELEMETRIE_INTER_IA_20261229",
+    "LOT07_ROUTAGE_MODELES_INTER_IA_20261229",
+    "LOT08_TER_CONSOLIDATION_20261229",
+    "LOT09_BIS_CORRECTIONS_20261230"
+  ],
+  "obsidia_tooling": {
+    "version": "0.4.1",
+    "commit": "9dd043e918f66deb317c77e927a20f7675db0118"
+  }
+}

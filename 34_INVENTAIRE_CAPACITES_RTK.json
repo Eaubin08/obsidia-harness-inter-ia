@@ -1,0 +1,28 @@
+{
+  "schema": "lot14/rtk-capabilities-inventory/1",
+  "generated_at": "2026-12-30T20:43:00+00:00",
+  "rtk": {
+    "name": "rtk-oss (Rust Token Killer)",
+    "repo": "https://github.com/rtk-ai/rtk",
+    "version": "1.4.0",
+    "commit": "53db0fe8254ac6589b4c7f8ff8e4d00b880a3a56",
+    "license": "Apache-2.0",
+    "architecture": "Single static Rust binary (x86_64-pc-windows-msvc), zero runtime dependencies",
+    "local_isolated_path": "vendor/rtk/rtk.exe",
+    "global_path_or_hooks_modified": false,
+    "offline_capable": true,
+    "windows_compatible": true,
+    "commands_categories": {
+      "vcs": ["git", "gh", "glab", "gt", "diff"],
+      "testing_and_errors": ["pytest", "test", "err", "jest", "vitest", "ctest", "cargo"],
+      "search_and_fs": ["ls", "tree", "find", "grep", "rg", "ast-grep", "read"],
+      "structured_data_and_logs": ["json", "log", "summary", "smart", "pipe", "recall"],
+      "telemetry_and_hooks": ["gain", "cc-economics", "hook-audit", "rewrite", "hook", "verify"]
+    },
+    "limitations": [
+      "Compression heuristique : peut masquer des détails non classés comme erreurs si non encadrée par un contrat de conservation.",
+      "rtk init --global modifierait les configs globales Claude/Codex/Cursor : STRICTEMENT INTERDIT ici (DEPLOYMENT=NONE).",
+      "Ne remplace ni la vérification d'autorité LOT10, ni les obligations patrimoniales LOT12, ni le contexte vérifié LOT08_TER."
+    ]
+  }
+}

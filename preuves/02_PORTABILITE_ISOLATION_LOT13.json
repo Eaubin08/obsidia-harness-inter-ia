@@ -1,0 +1,10 @@
+{
+  "schema": "lot13/portability-isolation/1",
+  "portable_path": "C:\\Users\\User\\AppData\\Local\\Temp\\tmp9c526izq\\portabilité été\\HARNESS_CANONIQUE",
+  "has_spaces_and_accents": true,
+  "reproducible_venv_install": true,
+  "rc": 0,
+  "all_ok": true,
+  "e2e_all_passed": true,
+  "negative_all_passed": true
+}

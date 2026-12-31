@@ -1,0 +1,145 @@
+{
+  "schema": "lot10/static-execution-site-inventory/1",
+  "root": "C:\\Users\\User\\Desktop\\LOT10_CONVERGENCE_FINALE_20261230",
+  "sites": [
+    {
+      "path": "adaptateurs/a0_continuous_chain.py",
+      "line": 256,
+      "callee": "invoke_mission_execute_guarded",
+      "classification": "common_boundary",
+      "literal_mission_execute": false
+    },
+    {
+      "path": "adaptateurs/a0_continuous_chain.py",
+      "line": 461,
+      "callee": "invoke_mission_execute_guarded",
+      "classification": "common_boundary",
+      "literal_mission_execute": false
+    },
+    {
+      "path": "adaptateurs/lot_bridges.py",
+      "line": 90,
+      "callee": "literal_action_token",
+      "classification": "common_boundary",
+      "literal_mission_execute": true
+    },
+    {
+      "path": "moteur/execution_boundary.py",
+      "line": 360,
+      "callee": "literal_action_token",
+      "classification": "common_boundary",
+      "literal_mission_execute": true
+    },
+    {
+      "path": "moteur/pre_execution_gate.py",
+      "line": 192,
+      "callee": "invoke_mission_execute",
+      "classification": "common_boundary",
+      "literal_mission_execute": false
+    },
+    {
+      "path": "moteur/pre_execution_gate.py",
+      "line": 29,
+      "callee": "literal_action_token",
+      "classification": "witness_or_documentation",
+      "literal_mission_execute": true
+    },
+    {
+      "path": "moteur/pre_execution_gate.py",
+      "line": 53,
+      "callee": "literal_action_token",
+      "classification": "witness_or_documentation",
+      "literal_mission_execute": true
+    },
+    {
+      "path": "tests/test_lot10_quater_def06r.py",
+      "line": 596,
+      "callee": "run_cli_bridge",
+      "classification": "adversarial_test",
+      "literal_mission_execute": true
+    },
+    {
+      "path": "tests/test_lot10_quater_def06r.py",
+      "line": 616,
+      "callee": "run.run",
+      "classification": "direct_process_candidate",
+      "literal_mission_execute": true
+    },
+    {
+      "path": "tests/test_lot10_quater_def06r.py",
+      "line": 129,
+      "callee": "literal_action_token",
+      "classification": "adversarial_test",
+      "literal_mission_execute": true
+    },
+    {
+      "path": "tests/test_lot10_quater_def06r.py",
+      "line": 358,
+      "callee": "invoke_mission_execute_guarded",
+      "classification": "adversarial_test",
+      "literal_mission_execute": false
+    },
+    {
+      "path": "tests/test_lot10_quater_def06r.py",
+      "line": 598,
+      "callee": "literal_action_token",
+      "classification": "adversarial_test",
+      "literal_mission_execute": true
+    },
+    {
+      "path": "tests/test_lot10_quater_def06r.py",
+      "line": 617,
+      "callee": "literal_action_token",
+      "classification": "adversarial_test",
+      "literal_mission_execute": true
+    }
+  ],
+  "unresolved_dynamic_process_sites": [],
+  "nonconforming_operational_sites": [],
+  "adversarial_test_sites": [
+    {
+      "path": "tests/test_lot10_quater_def06r.py",
+      "line": 596,
+      "callee": "run_cli_bridge",
+      "classification": "adversarial_test",
+      "literal_mission_execute": true
+    },
+    {
+      "path": "tests/test_lot10_quater_def06r.py",
+      "line": 616,
+      "callee": "run.run",
+      "classification": "direct_process_candidate",
+      "literal_mission_execute": true
+    },
+    {
+      "path": "tests/test_lot10_quater_def06r.py",
+      "line": 129,
+      "callee": "literal_action_token",
+      "classification": "adversarial_test",
+      "literal_mission_execute": true
+    },
+    {
+      "path": "tests/test_lot10_quater_def06r.py",
+      "line": 358,
+      "callee": "invoke_mission_execute_guarded",
+      "classification": "adversarial_test",
+      "literal_mission_execute": false
+    },
+    {
+      "path": "tests/test_lot10_quater_def06r.py",
+      "line": 598,
+      "callee": "literal_action_token",
+      "classification": "adversarial_test",
+      "literal_mission_execute": true
+    },
+    {
+      "path": "tests/test_lot10_quater_def06r.py",
+      "line": 617,
+      "callee": "literal_action_token",
+      "classification": "adversarial_test",
+      "literal_mission_execute": true
+    }
+  ],
+  "boundary_enforces_permit_before_subprocess_run": true,
+  "static_analysis_is_not_universal_proof": true
+}

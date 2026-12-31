@@ -1,0 +1,49 @@
+{
+  "schema": "lot26/freeze-decision-dossier/1",
+  "generated_at": "2026-12-31T04:49:21+00:00",
+  "runtime_root": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13",
+  "stabilization_levels_evaluated": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+  ],
+  "lot01_to_15_summary": {
+    "campaign": "CAMP-OP02-20261231T041845Z-a758c4",
+    "checks": 220,
+    "passed": 220,
+    "fail": 0
+  },
+  "lot16_to_25_summary": {
+    "checks": 220,
+    "passed": 220,
+    "fail": 0
+  },
+  "obsidia_tooling_branch": "integration/harness-lots01-14",
+  "obsidia_tooling_remote_sha": "65d1c9cf3cf33728e82a33d28aee23485ac92878",
+  "residual_limitations": [
+    "OBL-LOT01-12-ORIGINAUX",
+    "OBL-LOT03-9SUR11-CAS-ORIGINAUX",
+    "OBL-LOT03-NOVERIFY-BYPASS",
+    "OBL-LOT03-HOOKS-GLOBAUX",
+    "OBL-LOT07BIS-TELEMETRIE-FOURNISSEUR",
+    "OBL-LOT26-FREEZE",
+    "OBL-EXT-OUTILS-4-NIVEAUX"
+  ],
+  "governance": {
+    "KX108_MUTATION": false,
+    "BRODY_MUTATION": false,
+    "OTHER_RUNS_INTERRUPTED": false,
+    "GLOBAL_CONFIG_MUTATION": false,
+    "FORCE_PUSH": false,
+    "DEPLOYMENT": "NONE",
+    "RELEASE": "HOLD"
+  },
+  "author_qualification_verdict": "LOT26_READY_FOR_FOUNDER_FREEZE_DECISION",
+  "effective_freeze_status": "PENDING_FOUNDER_AUTHORITY",
+  "dossier_sha256": "a7de596956e39643cde7cf4a4b0db97cf5a79386499368ff752b8c9ed862d537"
+}

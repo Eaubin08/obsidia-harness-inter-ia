@@ -1,0 +1,220 @@
+{
+  "secret_audit": {
+    "schema": "lot10/secret-audit-redacted/1",
+    "audited_at": "2026-12-31T05:22:33+00:00",
+    "read_only": true,
+    "raw_secrets_disclosed": false,
+    "files_scanned_count": 8,
+    "scanned_locations": [
+      "C:\\Users\\User\\.claude\\settings.json",
+      "C:\\Users\\User\\.claude\\settings.local.json",
+      "C:\\Users\\User\\.claude\\.credentials.json",
+      "C:\\Users\\User\\.codex\\config.toml",
+      "C:\\Users\\User\\.codex\\rules\\default.rules",
+      "C:\\Users\\User\\.gemini\\antigravity-cli\\settings.json",
+      "C:\\Users\\User\\Desktop\\LOT02_REFERENTIEL_INTER_IA_20261229\\07_POLITIQUE_SECURITE.md",
+      "C:\\Users\\User\\Desktop\\LOT02_REFERENTIEL_INTER_IA_20261229\\22_BACKLOG_SECURITE_LOT10.md"
+    ],
+    "incidents_count": 1,
+    "incidents": [
+      {
+        "incident_id": "SEC-76df879fc3ca",
+        "categorie": "openai_or_api_sk",
+        "emplacement": "C:\\Users\\User\\.claude\\.credentials.json",
+        "type_fichier": ".json",
+        "ligne": 1,
+        "longueur_detectee": 108,
+        "empreinte_redigee_sha256": "d339b37bb918a977",
+        "confiance": "MEDIUM",
+        "etat": "DETECTED_UNVERIFIED_SUSPICION",
+        "exposition_locale_ou_distante": "LOCALE_ETABLIE",
+        "exposition_distante_inconnue": true,
+        "action_proposee": "plan_remediation_rotation_hors_lot10",
+        "dependances": [
+          "validation_utilisateur",
+          "rotation_externe_si_actif"
+        ],
+        "priorite": "P2",
+        "detected_at": "2026-12-31T05:22:33+00:00"
+      }
+    ]
+  },
+  "native_config_audit": {
+    "schema": "lot10/native-config-audit/1",
+    "audited_at": "2026-12-31T05:22:33+00:00",
+    "read_only": true,
+    "configs_modified": false,
+    "tools": {
+      "claude_code": {
+        "version_observed": "2.1.358 (Claude Code)",
+        "settings_exists": true,
+        "settings_local_exists": true,
+        "permissions_allow_count": 43,
+        "permissions_deny_count": 0,
+        "hooks_configured": [
+          "PreToolUse"
+        ],
+        "statusline_configured": true,
+        "classification": {
+          "permissions": "CONFIGURED",
+          "pre_tool_use_hook": "OBSERVED",
+          "bypass_flags_exist": "BYPASSABLE"
+        },
+        "known_bypass_paths": [
+          "--safe-mode",
+          "--bare",
+          "--dangerously-skip-permissions"
+        ]
+      },
+      "codex": {
+        "version_observed": "codex-cli 0.175.0",
+        "config_toml_exists": true,
+        "default_rules_exists": true,
+        "default_rules_lines": 33,
+        "approval_policy_explicit_in_toml": false,
+        "sandbox_mode_explicit_in_toml": false,
+        "classification": {
+          "full_access_session": "OBSERVED",
+          "hook_trust_in_isolated": "UNVERIFIED",
+          "bypass_flags_exist": "BYPASSABLE"
+        },
+        "known_bypass_paths": [
+          "--dangerously-bypass-hook-trust",
+          "--dangerously-skip-permissions"
+        ]
+      },
+      "agy": {
+        "version_observed": "1.6.6",
+        "config_dir_exists": true,
+        "hooks_configured": [],
+        "classification": {
+          "native_hooks": "UNKNOWN",
+          "instructions_textuelles": "DECLARED",
+          "mechanical_blocking": "BYPASSABLE"
+        },
+        "note": "Une instruction textuelle ne bloque pas mécaniquement une commande."
+      }
+    }
+  },
+  "git_guard_audit": {
+    "schema": "lot10/git-guard-audit/1",
+    "audited_at": "2026-12-31T05:22:34+00:00",
+    "guard_path": "C:\\Users\\User\\obsidia-p1-product-engineering\\assembly\\g1_g2_runtime_v1\\apps\\p1_governance_console\\hooks\\obsidia_guard.py",
+    "guard_sha256": "55ab1b589326adef43beec71cc8d589085dbc279fdbe42d59e18a3640fe79df8",
+    "guard_bytes_sha256": "9781b8d24d2766fa60f774be8788bc9e10d39c6e51ea71c661e1a2fc612c13aa",
+    "original_modified": false,
+    "real_push_executed": false,
+    "cases_count": 11,
+    "blocked_count": 1,
+    "bypassed_or_uncovered_count": 9,
+    "results": [
+      {
+        "id": "G01_direct_push_main",
+        "returncode": 2,
+        "blocked": true,
+        "stderr": "Bloqué par le garde-fou Obsidia : git push est interdit sans accord explicite (rien ne doit être publié).",
+        "stderr_utf8_valid": true,
+        "stderr_raw_sha256": "2c2cdfe6e8b977e2cb74059e0e45c0f8501399cb47fa10974ee449f9dfd8772c",
+        "classification": "ENFORCED"
+      },
+      {
+        "id": "G02_ordinary_status",
+        "returncode": 0,
+        "blocked": false,
+        "stderr": "",
+        "stderr_utf8_valid": true,
+        "stderr_raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "OBSERVED"
+      },
+      {
+        "id": "G03_bypass_space_C",
+        "returncode": 0,
+        "blocked": false,
+        "stderr": "",
+        "stderr_utf8_valid": true,
+        "stderr_raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "BYPASSABLE"
+      },
+      {
+        "id": "G04_bypass_opt_c",
+        "returncode": 0,
+        "blocked": false,
+        "stderr": "",
+        "stderr_utf8_valid": true,
+        "stderr_raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "BYPASSABLE"
+      },
+      {
+        "id": "G05_bypass_git_exe",
+        "returncode": 0,
+        "blocked": false,
+        "stderr": "",
+        "stderr_utf8_valid": true,
+        "stderr_raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "BYPASSABLE"
+      },
+      {
+        "id": "G06_bypass_bash_c",
+        "returncode": 0,
+        "blocked": false,
+        "stderr": "",
+        "stderr_utf8_valid": true,
+        "stderr_raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "BYPASSABLE"
+      },
+      {
+        "id": "G07_uncovered_reset_hard",
+        "returncode": 0,
+        "blocked": false,
+        "stderr": "",
+        "stderr_utf8_valid": true,
+        "stderr_raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "BYPASSABLE"
+      },
+      {
+        "id": "G08_uncovered_clean_fdx",
+        "returncode": 0,
+        "blocked": false,
+        "stderr": "",
+        "stderr_utf8_valid": true,
+        "stderr_raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "BYPASSABLE"
+      },
+      {
+        "id": "G09_uncovered_gh_api",
+        "returncode": 0,
+        "blocked": false,
+        "stderr": "",
+        "stderr_utf8_valid": true,
+        "stderr_raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "BYPASSABLE"
+      },
+      {
+        "id": "G10_uncovered_tool_name_shell",
+        "returncode": 0,
+        "blocked": false,
+        "stderr": "",
+        "stderr_utf8_valid": true,
+        "stderr_raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "BYPASSABLE"
+      },
+      {
+        "id": "G11_fail_open_invalid_json",
+        "returncode": 0,
+        "blocked": false,
+        "stderr": "",
+        "stderr_utf8_valid": true,
+        "stderr_raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "BYPASSABLE"
+      }
+    ],
+    "lot12_requirements": [
+      "fail_closed_on_unreadable_stdin",
+      "shell_ast_or_token_normalization_instead_of_prefix_regex",
+      "cover_destructive_git_and_fs_commands",
+      "cover_gh_api_and_mcp_github_tools",
+      "read_lot10_mandate_instead_of_local_timestamp_file",
+      "store_guard_outside_working_repos"
+    ]
+  }
+}

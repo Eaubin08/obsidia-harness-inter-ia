@@ -1,0 +1,12 @@
+{
+  "schema": "lot10_quater/campaign-receipt/1",
+  "campaign_id": "CAMP-LOT13-20261231T052219Z-0fee59",
+  "final_state": "PASS",
+  "sealed_at": "2026-12-31T05:23:56+00:00",
+  "checks": 142,
+  "passed": 142,
+  "failed": 0,
+  "skipped": 0,
+  "checkpoint_sha256": "b0d7a669e9656c8601df86bb6edce4d72388b0c1fe6d0ede6975725d39c4775d",
+  "summary_sha256": "d09ec4557af04fbb3d576d35348f55dd3a2cd015e13d90a7125963b1b847a00f"
+}

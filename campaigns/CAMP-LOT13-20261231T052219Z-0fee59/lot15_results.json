@@ -1,0 +1,22 @@
+{
+  "schema": "lot15/graphify-qualification/1",
+  "executed_at": "2026-12-31T05:23:32+00:00",
+  "all_ok": true,
+  "cases": {
+    "01_graph_built_zero_llm": {
+      "passed": true
+    },
+    "02_candidate_vs_attested_separated": {
+      "passed": true
+    },
+    "03_signature_not_confused_with_real_graph": {
+      "passed": true
+    },
+    "04_directed_cycle_detected": {
+      "passed": true
+    },
+    "05_unified_agent_lot15_zero_llm": {
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "lot10_quater/campaign-receipt/1",
+  "campaign_id": "CAMP-OP02-20261231T041845Z-a758c4",
+  "final_state": "PASS",
+  "sealed_at": "2026-12-31T04:49:21+00:00",
+  "checks": 220,
+  "passed": 220,
+  "failed": 0,
+  "skipped": 0,
+  "checkpoint_sha256": "1de032ff059b81e790cf2092b7102f1d168f407eaf96b6724525e91c0467763b",
+  "summary_sha256": "73df9c47ea3254b9e370499495045a9686611af91ed48843ef1f74e1b91f5a22"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "lot14/rtk-vs-native-comparative-matrix/1",
+  "generated_at": "2026-12-30T20:43:00+00:00",
+  "comparisons": [
+    {"capability": "Discipline Git (commit/tag/sync/guard)", "native_owner": "LOT03 (moteur/lot03_git.py)", "rtk_feature": "rtk git / diff", "classification": "COMPLEMENTARY", "note": "LOT03 gère la discipline et les contrats; RTK filtre les sorties verbeuses git status/diff/log."},
+    {"capability": "Inventaire patrimonial, SHA-256, AST, provenances", "native_owner": "LOT04 + obsidia-tooling", "rtk_feature": "rtk find / ls / ast-grep", "classification": "NATIVE_ALREADY_AVAILABLE", "note": "obsidia-tooling + LOT04 sont souverains et plus complets (AST, norm_sha256, provenances)."},
+    {"capability": "Persistance, checkpoints, reprise", "native_owner": "LOT06 + LOT10", "rtk_feature": "rtk recall (elided hash)", "classification": "NATIVE_ALREADY_AVAILABLE", "note": "LOT06/LOT10 gèrent la persistance durable et les checkpoints."},
+    {"capability": "Routage modèles & efforts N0-N4", "native_owner": "LOT07 (lot07_routage.py)", "rtk_feature": "none", "classification": "NATIVE_ALREADY_AVAILABLE", "note": "LOT07 reste propriétaire du routage."},
+    {"capability": "Télémétrie locale & quotas", "native_owner": "LOT07_BIS (telemetrie.py)", "rtk_feature": "rtk gain", "classification": "COMPLEMENTARY", "note": "rtk gain mesure les réductions CLI; LOT07_BIS reste propriétaire télémétrie."},
+    {"capability": "Contexte vérifié & isolation par agent/mission", "native_owner": "LOT08_TER (context_core.py)", "rtk_feature": "rtk smart / summary / pipe", "classification": "COMPLEMENTARY", "note": "LOT08_TER garantit l'intégrité/isolation; RTK compresse les sorties CLI verbeuses avant passage LLM."},
+    {"capability": "Agents déclaratifs & capacités", "native_owner": "LOT09_BIS + unified_agents", "rtk_feature": "rtk init / hook", "classification": "INCOMPATIBLE", "note": "Les hooks globaux RTK contourneraient l'orchestration canonique; seuls les appels encapsulés via LOT14 sont autorisés."},
+    {"capability": "Autorité, permis SINGLE_USE, frontière", "native_owner": "LOT10 (execution_boundary.py)", "rtk_feature": "none", "classification": "NATIVE_ALREADY_AVAILABLE", "note": "LOT10 reste souverain."},
+    {"capability": "Ressources CPU/RAM/GPU/concurrence", "native_owner": "LOT11 (lot11_resources.py)", "rtk_feature": "none", "classification": "NATIVE_ALREADY_AVAILABLE", "note": "LOT11 reste souverain."},
+    {"capability": "Ordonnancement fractal P01-P10 & obligations", "native_owner": "LOT12 (lot12_scheduler/guard)", "rtk_feature": "none", "classification": "NATIVE_ALREADY_AVAILABLE", "note": "LOT12 reste souverain."},
+    {"capability": "Filtrage sorties tests/logs/JSON/diff volumineux", "native_owner": "LOT13 (tail borné basique)", "rtk_feature": "rtk err / test / pytest / json / log / diff", "classification": "COMPLEMENTARY", "note": "Apport principal de RTK mutualisé dans LOT14 sous contrat de conservation."}
+  ]
+}

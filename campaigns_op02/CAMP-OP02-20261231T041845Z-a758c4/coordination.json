@@ -1,0 +1,3784 @@
+{
+  "schema": "lot10/security-store/1",
+  "version": 441,
+  "updated_at": "2026-12-31T04:49:19+00:00",
+  "identities": {},
+  "authorizations": {},
+  "provenances": {},
+  "trust_references": {},
+  "ephemeral_public_keys": {},
+  "consumed_nonces": {},
+  "security_events": [],
+  "incidents": {},
+  "checkpoints": {},
+  "receipts": {},
+  "machines": {},
+  "runtimes": {},
+  "mission_queue": {},
+  "reservations": {},
+  "process_bindings": {},
+  "campaigns": {},
+  "interruptions": {},
+  "chantiers": {},
+  "local_nodes": {},
+  "obligations": {},
+  "native_owners": {},
+  "deferred_anomalies": [],
+  "stabilizations": {},
+  "consumed_operations": {},
+  "effect_records": [],
+  "agents": {
+    "a0-campaign": {
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "session_id": "CAMP-OP02-20261231T041845Z-a758c4",
+      "machine_id": "dynamic",
+      "workspace_scope": "camp",
+      "requires_llm": false,
+      "registered_at": "2026-12-31T04:19:18+00:00"
+    }
+  },
+  "tasks": {
+    "T00001-R1-resource_contention": {
+      "task_id": "T00001-R1-resource_contention",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "resource_contention",
+      "workspace_scope": "camp",
+      "context_digest": "4eb08b67fe9c70dcbc0635442cbaf42a20a9d640d99df7b82bdd1e65e2041d4e",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:19:18+00:00",
+      "handoff_sha256": "069fb1b41ed3a26cb65eefd8f5efd1db18c05abae19433b3a3aa40e2f5b5ded5",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:19:19+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00001-R1-kill_resume_no_double_effect": {
+      "task_id": "T00001-R1-kill_resume_no_double_effect",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "kill_resume_no_double_effect",
+      "workspace_scope": "camp",
+      "context_digest": "f2ca9fa702d558a695b707510cc18871e0bd15806beb1eea223a9fa8f2b55e40",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:19:19+00:00",
+      "handoff_sha256": "8441bb5a432b90eeaa42bc36631719794969007c1eb257db394185d9e6282d5c",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:19:19+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00001-R1-authority_denials": {
+      "task_id": "T00001-R1-authority_denials",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "authority_denials",
+      "workspace_scope": "camp",
+      "context_digest": "add4842a855c07e4104df6879192b1610c9fb602316d070f11ed1c42f45e7564",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:19:19+00:00",
+      "handoff_sha256": "1c6bdc55e3d1359bb084b7e069128254f73f90dbc153949f9575a8e321b7b568",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:19:19+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00001-R1-obligation_gating": {
+      "task_id": "T00001-R1-obligation_gating",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "obligation_gating",
+      "workspace_scope": "camp",
+      "context_digest": "da04a8c078705b353b3abce0aff32242aa676f47fd53ab4cdae4bdc9269b364a",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:19:19+00:00",
+      "handoff_sha256": "5b7788bfdc082779b21ccd8f759ddea2ea16738fbd838b52541bce3392a3074f",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:19:19+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00002-R1-tdd_observed": {
+      "task_id": "T00002-R1-tdd_observed",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "tdd_observed",
+      "workspace_scope": "camp",
+      "context_digest": "205e15faa61a45947b0f79baf4b397db31274d3a3e1759a02e12dbad71c2555d",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:19:49+00:00",
+      "handoff_sha256": "11da8332610a8a07b1e00055ef4f0df9fde8685affa12df042ba1c75093f238f",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:19:50+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00002-R1-behavior_preservation": {
+      "task_id": "T00002-R1-behavior_preservation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "behavior_preservation",
+      "workspace_scope": "camp",
+      "context_digest": "964e65387b9eee90b320a4e3f11ea83c1b81629469a0361c39376afce2481351",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:19:50+00:00",
+      "handoff_sha256": "e7b2f142614c1a1c3fcbe20c0e7c254991307972e7ef5f3e32e98b565de28884",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:19:50+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00002-R1-coordination_isolation": {
+      "task_id": "T00002-R1-coordination_isolation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "coordination_isolation",
+      "workspace_scope": "camp",
+      "context_digest": "dd9daf395466fea22a1a2752248544c4559e8e8f83b8ac45183f7db9cec2dee4",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:19:50+00:00",
+      "handoff_sha256": "6a6432d9c5ad2543b6cd85b1dc2b3bc51d0c8f31569324e8c47406af3d50534d",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:19:50+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00002-R1-monitoring_process_identity": {
+      "task_id": "T00002-R1-monitoring_process_identity",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "monitoring_process_identity",
+      "workspace_scope": "camp",
+      "context_digest": "6a173c812f669da904b3f6a396927440f601842db518fcb30b3b6970e1123ea5",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:19:50+00:00",
+      "handoff_sha256": "7a9900ed745d88e947c6a35bf6228461d946f49594dc7a97bff3af76f0da637d",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:19:50+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00003-R1-sync_boundaries_junction": {
+      "task_id": "T00003-R1-sync_boundaries_junction",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "sync_boundaries_junction",
+      "workspace_scope": "camp",
+      "context_digest": "c90201ea853a05c4bf58364e25c6b5cfc58373df47f9a743c93115f5c40306fa",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:20:20+00:00",
+      "handoff_sha256": "11c9e21b2db5ba5da30613cd80b47b912c78c5d04fd61a216693eb5f6ed2096e",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:20:20+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00003-R1-git_push_guard_lab": {
+      "task_id": "T00003-R1-git_push_guard_lab",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "git_push_guard_lab",
+      "workspace_scope": "camp",
+      "context_digest": "9f81e761363b4b9f8db9d312673800c8702dc3dd90321ab892c28b925e206ca6",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:20:20+00:00",
+      "handoff_sha256": "264c5834abd87be4615a9f0a2c132b1a88bcadd602cfc22320e47991be0a849d",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:20:31+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00003-R1-floorplan_external": {
+      "task_id": "T00003-R1-floorplan_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "floorplan_external",
+      "workspace_scope": "camp",
+      "context_digest": "8a3f36a40f706afbcd9764965cc3c5aa43c9433d484c93bdb266e556160e1223",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:20:31+00:00",
+      "handoff_sha256": "89c01b1b126ef4c97e41e85219c2a5d0d94e9bc700389a471d90f4e06015ed4c",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:20:32+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00003-R1-graphify_external": {
+      "task_id": "T00003-R1-graphify_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "graphify_external",
+      "workspace_scope": "camp",
+      "context_digest": "1ba340a0e1e85860bb0ba3bdaff5019a4a4f131271f1217302f5924717797843",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:20:32+00:00",
+      "handoff_sha256": "d80f2cf384b481e08090419e8215d331a0461758f153c1055c3f07e96840d219",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:20:36+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00004-R1-rtk_external": {
+      "task_id": "T00004-R1-rtk_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "rtk_external",
+      "workspace_scope": "camp",
+      "context_digest": "83421f5c1aae16f9d3a306f7ad80ac546088a8e53722b7b57351f0d3959c0f13",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:21:06+00:00",
+      "handoff_sha256": "d6bfb9511fb9d91b4acaf843854b2f8159b93f1122c59d46fd0b8d403bd6c5ce",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:21:07+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00004-R1-ponytail_external": {
+      "task_id": "T00004-R1-ponytail_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "ponytail_external",
+      "workspace_scope": "camp",
+      "context_digest": "3bbc28b81184ca3481f6122dab1dfdcffb6d06728fb90220ef12099540ff4735",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:21:07+00:00",
+      "handoff_sha256": "83e3d0c09f44788d875c38b2e142ef02e274ecf3020f5efea3e2a0363dfa2a60",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:21:07+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00004-R1-cli_anything_registry": {
+      "task_id": "T00004-R1-cli_anything_registry",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "cli_anything_registry",
+      "workspace_scope": "camp",
+      "context_digest": "1ce3c64a82ffdbc74c61f8a6fb61b05d839d854e1ac31f14b3ce0b372400a72f",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:21:07+00:00",
+      "handoff_sha256": "a79070ba97480f48275dc6977289dbcf2adf8adc5958b70177a5e0a722720a2f",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:21:08+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00004-R1-telemetry_probe": {
+      "task_id": "T00004-R1-telemetry_probe",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "telemetry_probe",
+      "workspace_scope": "camp",
+      "context_digest": "ca94614c2fb0557726e190db5428a3a0fafebc63e8ed5bfdf1fbab14b09a3bd1",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:21:08+00:00",
+      "handoff_sha256": "d81afd776243652546ec082826b767522037a506d98ae6380ed087d21e939591",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:21:09+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00005-R1-adapters_exploitation": {
+      "task_id": "T00005-R1-adapters_exploitation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "adapters_exploitation",
+      "workspace_scope": "camp",
+      "context_digest": "f7f6d0a9c7347a3c96a060cfc876697ddf0cdc54f810897298def7e775a827a5",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:21:39+00:00",
+      "handoff_sha256": "8cbff0ae8775b941593551ff2994d832a43d1ec1e6399b61d4e538a3bfa4a049",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:21:40+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00005-R1-inventory_incremental": {
+      "task_id": "T00005-R1-inventory_incremental",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "inventory_incremental",
+      "workspace_scope": "camp",
+      "context_digest": "d6aa0108fbc4f629c608f0428ffd835a5b20fa4b32e05c96a9419d39d38c073e",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:21:40+00:00",
+      "handoff_sha256": "20367f799728121a1d505715c7309e037088de0ab07bc3e6de874a632f32e7a3",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:21:40+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00005-R1-dependency_graph": {
+      "task_id": "T00005-R1-dependency_graph",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "dependency_graph",
+      "workspace_scope": "camp",
+      "context_digest": "905ac4c15b805eb10320bfd521456d66de64aed9db1470374e3cd76bbe4107c5",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:21:40+00:00",
+      "handoff_sha256": "14a1a89db1e28557e93252410cf4e587ada6ed1cbda124ad408186154f1a5ff6",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:21:41+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00005-R1-capability_reuse": {
+      "task_id": "T00005-R1-capability_reuse",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "capability_reuse",
+      "workspace_scope": "camp",
+      "context_digest": "15478d9f478ce1558d44df028f6fe624fc9204fc54a330225689bdb365f3a5db",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:21:41+00:00",
+      "handoff_sha256": "414891be662a79284e417d24b156ca23a4fa6d6262ba37046d70d5d009fec36e",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:21:41+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00006-R1-io_optimization": {
+      "task_id": "T00006-R1-io_optimization",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "io_optimization",
+      "workspace_scope": "camp",
+      "context_digest": "066ef6376e19c0153b3ae5036ad6cd1b893d539afd98e925042b21e9a3fbf0d7",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:22:11+00:00",
+      "handoff_sha256": "990389e53b05fe93d9f2ce43705933a09be772fcdba5201376debcc9852ee7e6",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:22:11+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00006-R1-resource_contention": {
+      "task_id": "T00006-R1-resource_contention",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "resource_contention",
+      "workspace_scope": "camp",
+      "context_digest": "0d4dfceb569041f8839dc994d3d63032417e5ea628e51f90cb489baeb3340d8a",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:22:11+00:00",
+      "handoff_sha256": "99dea11fc7917ef4df2e7d88d291fd39d4de522a06e00103d431886957994517",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:22:11+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00006-R1-kill_resume_no_double_effect": {
+      "task_id": "T00006-R1-kill_resume_no_double_effect",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "kill_resume_no_double_effect",
+      "workspace_scope": "camp",
+      "context_digest": "6ecf34a799ea9b4fa1f90cafb3e53ee50a6e1e7fc9675e127cb1fd0fc2dd6542",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:22:11+00:00",
+      "handoff_sha256": "ea43216f574d04d17313d9899d703a91f97a1c1f13ee799a0383e8f7e8f0a824",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:22:12+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00006-R1-authority_denials": {
+      "task_id": "T00006-R1-authority_denials",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "authority_denials",
+      "workspace_scope": "camp",
+      "context_digest": "27138589fac813ef931099261c2a93b851a15f4cab04e8a07afe0beef4237b7c",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:22:12+00:00",
+      "handoff_sha256": "3af9c72094d231d2c15f3387763d8ccefbb6e6cb5e20803481f0c56d5e9581f4",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:22:12+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00007-R1-obligation_gating": {
+      "task_id": "T00007-R1-obligation_gating",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "obligation_gating",
+      "workspace_scope": "camp",
+      "context_digest": "4af89a55997cd01b466c2813763a81e3cb1f10eaa99d1f9a67fd2e03cbbd4eb1",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:22:42+00:00",
+      "handoff_sha256": "91b5fa5e0dce039b706f1fd0c211aa57dc944f547c42c3b3255ea423f923feb0",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:22:42+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00007-R1-tdd_observed": {
+      "task_id": "T00007-R1-tdd_observed",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "tdd_observed",
+      "workspace_scope": "camp",
+      "context_digest": "2775def1c86098d69e36e14281330a81f503614634d116984d49bab7449dac98",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:22:42+00:00",
+      "handoff_sha256": "00519fe73a3f2f23c693f4203f8176fba1f443f3207a262adb9aa7babb86af9f",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:22:43+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00007-R1-behavior_preservation": {
+      "task_id": "T00007-R1-behavior_preservation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "behavior_preservation",
+      "workspace_scope": "camp",
+      "context_digest": "1541de697b1b3d74a7df3d635829bdb187bda645f186c9b05bde47102d38f006",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:22:43+00:00",
+      "handoff_sha256": "7335423f38b5b613793ee9492c66d262906139b87dedb249bfcb79d8562e2aa0",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:22:43+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00007-R1-coordination_isolation": {
+      "task_id": "T00007-R1-coordination_isolation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "coordination_isolation",
+      "workspace_scope": "camp",
+      "context_digest": "b8c2907441e9ea0766c37198693f16f7612eae255fa44208858aa04c98338456",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:22:43+00:00",
+      "handoff_sha256": "f82662cde36e3deae3c1b7d393177bfc54eb86a26a1678282c8f29a2c7196383",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:22:43+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00008-R1-monitoring_process_identity": {
+      "task_id": "T00008-R1-monitoring_process_identity",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "monitoring_process_identity",
+      "workspace_scope": "camp",
+      "context_digest": "db98d8402f97490d4f914d3949277ad92615e54e273af705b470bfeab9568c81",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:23:13+00:00",
+      "handoff_sha256": "84261b4294951cc7e2e509e81423953bb7bc32942735d794768866a9bfdc7ea0",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:23:13+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00008-R1-sync_boundaries_junction": {
+      "task_id": "T00008-R1-sync_boundaries_junction",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "sync_boundaries_junction",
+      "workspace_scope": "camp",
+      "context_digest": "57f40fd919d641459de6022d0bd63b2f05a7950423f356873404587785c70554",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:23:13+00:00",
+      "handoff_sha256": "5fafa17e76ac9e7ed5465a8af1b35f77491af4803c5945b6a77285d4382294ee",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:23:13+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00008-R1-git_push_guard_lab": {
+      "task_id": "T00008-R1-git_push_guard_lab",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "git_push_guard_lab",
+      "workspace_scope": "camp",
+      "context_digest": "69f36b65dbb1ca5b003d036e12737c09110f0e39ab74f12c592ed67048ea9cc9",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:23:13+00:00",
+      "handoff_sha256": "ca070c16713ae877fc2d0352f28d48b24e34cd2419a57383e551027973956167",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:23:21+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00008-R1-floorplan_external": {
+      "task_id": "T00008-R1-floorplan_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "floorplan_external",
+      "workspace_scope": "camp",
+      "context_digest": "e54fe21ac93b1d2c09e4d931b275a88b0ace9a8276abd62c6a7c9596ec223543",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:23:21+00:00",
+      "handoff_sha256": "b4a28102a807106aaedcbf51def4a2682a12a8402fceb6fe4125244276c569e8",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:23:21+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00009-R1-graphify_external": {
+      "task_id": "T00009-R1-graphify_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "graphify_external",
+      "workspace_scope": "camp",
+      "context_digest": "80b37531214ed7b4a5595625dabb1540dce7473559efe385359f53f0ee76a5fd",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:23:51+00:00",
+      "handoff_sha256": "6f7a2ab697a33e33ddba02f0cd6f3f230ffca07190fa21d234ef5873c9c70cb9",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:23:54+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00009-R1-rtk_external": {
+      "task_id": "T00009-R1-rtk_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "rtk_external",
+      "workspace_scope": "camp",
+      "context_digest": "0c99d42986d463adc9ff4c0c8c30a016bf23515095a4ba8e79749810d29149dd",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:23:54+00:00",
+      "handoff_sha256": "3c9a3d59887c0e3a45f2b619b279bfb35fff9a8ac31e0b6d2cabd877a81cced0",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:23:54+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00009-R1-ponytail_external": {
+      "task_id": "T00009-R1-ponytail_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "ponytail_external",
+      "workspace_scope": "camp",
+      "context_digest": "907209c3ac34dde52f843a62adb39e44c80f6fe904fa078d22383c5ab74ae949",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:23:54+00:00",
+      "handoff_sha256": "144c415df130575d1d9f63a14d6002b23aa590d837229b2deb220eb88fce6fc7",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:23:55+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00009-R1-cli_anything_registry": {
+      "task_id": "T00009-R1-cli_anything_registry",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "cli_anything_registry",
+      "workspace_scope": "camp",
+      "context_digest": "62dccd6180c488cb97b1f3d0055e25627358bd31d1e14abdeb232768c6dd6f63",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:23:55+00:00",
+      "handoff_sha256": "f527a086d301d06fcfb79c0e0b870771e26d20615af6d6b24dc5858c6ebbdc55",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:23:55+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00010-R1-telemetry_probe": {
+      "task_id": "T00010-R1-telemetry_probe",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "telemetry_probe",
+      "workspace_scope": "camp",
+      "context_digest": "12eb2ca6721be0e2c7e946ac61dc9e9743beb41226b5fd943d8bbed9e1783446",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:24:26+00:00",
+      "handoff_sha256": "61d5edb01e522ddebd6b01ca457922de0785541cc917506fd7ccf56a08c2ad25",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:24:26+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00010-R1-adapters_exploitation": {
+      "task_id": "T00010-R1-adapters_exploitation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "adapters_exploitation",
+      "workspace_scope": "camp",
+      "context_digest": "6b164d7540acf126b17663d919168e09fc18d6d2a63d7f427ea714235ff7220b",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:24:26+00:00",
+      "handoff_sha256": "e0c03007bac77293a080a76c1968e08d6f1085bdd16958be145f63be62cd3e17",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:24:27+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00010-R1-inventory_incremental": {
+      "task_id": "T00010-R1-inventory_incremental",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "inventory_incremental",
+      "workspace_scope": "camp",
+      "context_digest": "8263dfaea52401162df2eaaad25ef059786bac1e03bf58a1cf52556dfbe38557",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:24:27+00:00",
+      "handoff_sha256": "ef5f511adfe63b312ff9fa414864188527b1d2423702d4410cb87a4104402477",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:24:27+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00010-R1-dependency_graph": {
+      "task_id": "T00010-R1-dependency_graph",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "dependency_graph",
+      "workspace_scope": "camp",
+      "context_digest": "cc558af2bf9c735ed9a9a8a68c20472c278fb2f4a172daac81c84e2a375da2f8",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:24:27+00:00",
+      "handoff_sha256": "d6b9157e2f959de56ba8458b53b698165a2a309ad3783eea59361931aec8d6d4",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:24:28+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00011-R1-capability_reuse": {
+      "task_id": "T00011-R1-capability_reuse",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "capability_reuse",
+      "workspace_scope": "camp",
+      "context_digest": "514bf99f63524151ef26f3c42598923345d49e658b64f8a7ba5dd584c65ca989",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:24:58+00:00",
+      "handoff_sha256": "3b154972c4c470067b1f9f0f69168f57be1bc89aafe10e783af6c3d28be86db8",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:24:58+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00011-R1-io_optimization": {
+      "task_id": "T00011-R1-io_optimization",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "io_optimization",
+      "workspace_scope": "camp",
+      "context_digest": "db4c4f443950d7bcbcbac6468169f62810a22ceb4b126e3feeb41b2eb31af3d7",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:24:58+00:00",
+      "handoff_sha256": "660edc0d5fb6d8629556109e910ae88cdd3511bee0e0f904e7fcee5b833f4e2d",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:24:58+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00011-R1-resource_contention": {
+      "task_id": "T00011-R1-resource_contention",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "resource_contention",
+      "workspace_scope": "camp",
+      "context_digest": "3b824b6c8e7beb99122ebe4afd94580d281d7a74d3e0c80c89bcd4a4c6b2a005",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:24:58+00:00",
+      "handoff_sha256": "e05b9839df04d5827f1a2acb9dfcc0fdc63d1025ea57a2aeb0a64a274c8ea7bf",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:24:58+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00011-R1-kill_resume_no_double_effect": {
+      "task_id": "T00011-R1-kill_resume_no_double_effect",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "kill_resume_no_double_effect",
+      "workspace_scope": "camp",
+      "context_digest": "50cea1d2615a4b365c73a516d804c17ce61238e7107bc33343fe98c07e77d965",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:24:58+00:00",
+      "handoff_sha256": "660d733aa55ba2389282de652ad8728a18d7421e6c36dc9615d406a8bdd4708c",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:24:59+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00012-R1-authority_denials": {
+      "task_id": "T00012-R1-authority_denials",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "authority_denials",
+      "workspace_scope": "camp",
+      "context_digest": "f3603c46bb1d0d4faa8d1ed64596fb4823d6f076deb13d76e52449b6e12c75bc",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:25:29+00:00",
+      "handoff_sha256": "5e581dc7a0be0fe3d5d6efcf1449caf75f25aff8dbfcf26bca35dc12d7e5871d",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:25:29+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00012-R1-obligation_gating": {
+      "task_id": "T00012-R1-obligation_gating",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "obligation_gating",
+      "workspace_scope": "camp",
+      "context_digest": "6991de4da6168081963502ae446f4dd0dd2c74eba421fe90878aaf419fb29ff1",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:25:29+00:00",
+      "handoff_sha256": "04fe7f90578899da67221a2ffa0707747dd0a610148f75e1b53e0569e250d2f2",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:25:29+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00012-R1-tdd_observed": {
+      "task_id": "T00012-R1-tdd_observed",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "tdd_observed",
+      "workspace_scope": "camp",
+      "context_digest": "7a8a3d4ea392c42d03e4c52bf8ec3d064a9faea6e050333f0cf8f24a2fd0ed1a",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:25:29+00:00",
+      "handoff_sha256": "357cc9bf7619d3e899d5a623c4d32cacc73a4c5ed1fe8402e270239520ee9909",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:25:29+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00012-R1-behavior_preservation": {
+      "task_id": "T00012-R1-behavior_preservation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "behavior_preservation",
+      "workspace_scope": "camp",
+      "context_digest": "72495731157b3d80da9a0bbc6c6e3c4493e74382a55a27f546a9db0ae749a41b",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:25:29+00:00",
+      "handoff_sha256": "6ff1749fb0205414d6cdbe8e1a5e92bb6cca035f7a5de96ef1a5a0375935b241",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:25:29+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00013-R1-coordination_isolation": {
+      "task_id": "T00013-R1-coordination_isolation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "coordination_isolation",
+      "workspace_scope": "camp",
+      "context_digest": "1288e9d3b1b2176d1938361333e88ba38492c721fdfe8bea84447abb67a3bee3",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:26:00+00:00",
+      "handoff_sha256": "5cfb03eef166d6337a312085f38aa792b55fa76924582e1653433ce2bba4a21b",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:26:00+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00013-R1-monitoring_process_identity": {
+      "task_id": "T00013-R1-monitoring_process_identity",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "monitoring_process_identity",
+      "workspace_scope": "camp",
+      "context_digest": "a337b8ae03185c047037d82a0389d31763ce33eb14c1407cb85a869dabcb08e6",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:26:00+00:00",
+      "handoff_sha256": "bc52b37afca5905e90dfc4e8d13a86c0b9a89fa4a52278d67d1590c2633f1fc7",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:26:00+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00013-R1-sync_boundaries_junction": {
+      "task_id": "T00013-R1-sync_boundaries_junction",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "sync_boundaries_junction",
+      "workspace_scope": "camp",
+      "context_digest": "cfcaf730ea32c7bd50f055e429c3137524f6ffa624c0346de25d617510cee041",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:26:00+00:00",
+      "handoff_sha256": "3e6cac64e94bed2ba20101937e11b3093a8a5b1138a045aa0d79bc9cfd54f3ef",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:26:00+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00013-R1-git_push_guard_lab": {
+      "task_id": "T00013-R1-git_push_guard_lab",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "git_push_guard_lab",
+      "workspace_scope": "camp",
+      "context_digest": "61be83b3cc9686984d0f943776dda2930f7910d9b97e9b6c906e34ddfe6e138d",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:26:00+00:00",
+      "handoff_sha256": "73712564d421cf647499b8b4b8bbb925bb58a2b20fefadaaec09ba7a2d961ad4",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:26:05+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00014-R1-floorplan_external": {
+      "task_id": "T00014-R1-floorplan_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "floorplan_external",
+      "workspace_scope": "camp",
+      "context_digest": "ce79c3e5f8aadaeb13bf124fabe20aabd4db8535b108b0081ff0461531cc2908",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:26:35+00:00",
+      "handoff_sha256": "3af43ac34d629d34746215a448945b455f234cc120890e75608fd07e0477583c",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:26:35+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00014-R1-graphify_external": {
+      "task_id": "T00014-R1-graphify_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "graphify_external",
+      "workspace_scope": "camp",
+      "context_digest": "8022a0eb40c22c31f3ad4f14b8d69771b6ff54d8e470e618b01fde830a334c33",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:26:35+00:00",
+      "handoff_sha256": "09ede26035213601486de549dcafcfcc167d380ca686d1c2c14943d3d6ffbced",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:26:36+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00014-R1-rtk_external": {
+      "task_id": "T00014-R1-rtk_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "rtk_external",
+      "workspace_scope": "camp",
+      "context_digest": "112e0b703634ffed47190b29317c9628bfe22294f4ad9336ef52646bbe56dc12",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:26:36+00:00",
+      "handoff_sha256": "4c2f50f47f60c4bd20b9f98a6b622eb189092ec72b869445ab57eb29307019d6",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:26:37+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00014-R1-ponytail_external": {
+      "task_id": "T00014-R1-ponytail_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "ponytail_external",
+      "workspace_scope": "camp",
+      "context_digest": "11a98b5ff3408e562c167006e26119134537fdfc0021c6c457621ddb69aeb11d",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:26:37+00:00",
+      "handoff_sha256": "988feacfe9d3ea707ea45af121b568c9b408b8be0c71e728d9952ca40cb7d367",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:26:37+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00015-R1-cli_anything_registry": {
+      "task_id": "T00015-R1-cli_anything_registry",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "cli_anything_registry",
+      "workspace_scope": "camp",
+      "context_digest": "23d537673ed163d9d8226b0f79ba425db799e22ab9fbde52dba4087b6be53a42",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:27:07+00:00",
+      "handoff_sha256": "487675b67eb428d4e4bd080f988814e952674c8273b48468cdbd702bd5dcc197",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:27:08+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00015-R1-telemetry_probe": {
+      "task_id": "T00015-R1-telemetry_probe",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "telemetry_probe",
+      "workspace_scope": "camp",
+      "context_digest": "476c4e6fdbfe491804c2528f11888cdd8db3864a66c6e2d77ca15e5c2eb57826",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:27:08+00:00",
+      "handoff_sha256": "c8be45d91595b5075c324dae4defd882657c0172e7164383674ebb6a55aab20f",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:27:08+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00015-R1-adapters_exploitation": {
+      "task_id": "T00015-R1-adapters_exploitation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "adapters_exploitation",
+      "workspace_scope": "camp",
+      "context_digest": "386103d89d765ed2e192c64e4e6741c9be3ed30ea24c5b65a673b3f6082aafd4",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:27:08+00:00",
+      "handoff_sha256": "a0da97958a36f16a5af9e7aa9b0b28318ad6677f604a83ab6b77ada7e4c64509",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:27:08+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00015-R1-inventory_incremental": {
+      "task_id": "T00015-R1-inventory_incremental",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "inventory_incremental",
+      "workspace_scope": "camp",
+      "context_digest": "543de31316275b9905ce671ba831f5a20934dc4672e2a53ff10dda1d34cb5b44",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:27:09+00:00",
+      "handoff_sha256": "371b06f826c5bf3b11e15c8e296316be7a695dfc1b139718668f6a38d4cf8728",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:27:09+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00016-R1-dependency_graph": {
+      "task_id": "T00016-R1-dependency_graph",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "dependency_graph",
+      "workspace_scope": "camp",
+      "context_digest": "e046bc0cdf1e91bd392f0f297a0382bdd580a0916651b7f5cf2dea24b5f59d2f",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:27:39+00:00",
+      "handoff_sha256": "946be36ba5ecf6b9ef166c963e344ce99f75e03cccf7bafbc5a2e2ae2cf3c252",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:27:39+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00016-R1-capability_reuse": {
+      "task_id": "T00016-R1-capability_reuse",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "capability_reuse",
+      "workspace_scope": "camp",
+      "context_digest": "2e6d3a965ed39d5df3fee3a351299670d35aa8f17d2172c8e4106aeddc2c3132",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:27:39+00:00",
+      "handoff_sha256": "73113bd4660ab4a90c0d7483300eef3002e9d73c337497593e77ea960ed34a53",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:27:39+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00016-R1-io_optimization": {
+      "task_id": "T00016-R1-io_optimization",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "io_optimization",
+      "workspace_scope": "camp",
+      "context_digest": "bd1c2c9b09e7e0dbbb4dc259a2bec97b305d02cc5e4b07ee227f42584d569c52",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:27:39+00:00",
+      "handoff_sha256": "986aef336330aa626d3e861e1058b51a6b38cbce5d8695617fec6ba37e5cac28",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:27:40+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00016-R1-resource_contention": {
+      "task_id": "T00016-R1-resource_contention",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "resource_contention",
+      "workspace_scope": "camp",
+      "context_digest": "f245605d9db3b3fc4747709184fe63ffd7c943697948d36474b323db799ae904",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:27:40+00:00",
+      "handoff_sha256": "390eefc2d4ffd8c950a46b1354aef316413ec3db977f919d19f94320eabfd5db",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:27:40+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00017-R1-kill_resume_no_double_effect": {
+      "task_id": "T00017-R1-kill_resume_no_double_effect",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "kill_resume_no_double_effect",
+      "workspace_scope": "camp",
+      "context_digest": "fbe377edb6df5eeaa039935f21de11673ebaeef78d451a1ad1c14cccb02caae7",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:28:10+00:00",
+      "handoff_sha256": "b4890b9843f835565a45d0bbef5236e5ae86338724afa414bcf818e675c62bb8",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:28:10+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00017-R1-authority_denials": {
+      "task_id": "T00017-R1-authority_denials",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "authority_denials",
+      "workspace_scope": "camp",
+      "context_digest": "3ef5a2dce23299a909392ca0cd3050d8ecab09f68a1785c676581d719e7d5b28",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:28:10+00:00",
+      "handoff_sha256": "ba5e7257b201d15d3a0aa3940a1ef088c49b6cc9b403a104b7eee794ec7406ee",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:28:11+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00017-R1-obligation_gating": {
+      "task_id": "T00017-R1-obligation_gating",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "obligation_gating",
+      "workspace_scope": "camp",
+      "context_digest": "2d0fb7e3620c78f5547dcd543f852f1d82cf565d0061d5317c10c343b76ae539",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:28:11+00:00",
+      "handoff_sha256": "31cda09f795a00dc1c81bc88f780704768fd4e6842da46ab417e92e2c0439f9b",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:28:11+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00017-R1-tdd_observed": {
+      "task_id": "T00017-R1-tdd_observed",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "tdd_observed",
+      "workspace_scope": "camp",
+      "context_digest": "46f99da5f9cf4a1b1e69b034bf5c21c10157051fcd3155cab07f7317fda5d3b5",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:28:11+00:00",
+      "handoff_sha256": "a82f721f34475a354648268aa3cd1e4e13247ccacbd2b7107e0487f7ea98d8b5",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:28:11+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00018-R1-behavior_preservation": {
+      "task_id": "T00018-R1-behavior_preservation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "behavior_preservation",
+      "workspace_scope": "camp",
+      "context_digest": "913dd2034331af3e8b44b43bb0ccc94c0216df5066da7520213fa0fe3ee0f830",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:28:41+00:00",
+      "handoff_sha256": "72eb2c6fdbc607ca7a7c3550645fd1af3827787648ee4513f6afa871d9d41db8",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:28:41+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00018-R1-coordination_isolation": {
+      "task_id": "T00018-R1-coordination_isolation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "coordination_isolation",
+      "workspace_scope": "camp",
+      "context_digest": "f7a0d8c3fd3519a958fcb65472ed447a073d6aaf11925bf46dcb5089a2f879d1",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:28:41+00:00",
+      "handoff_sha256": "b0dc8bf33280e92769e04577115df01003389a5b42238fc6e085bf5f39f748f6",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:28:41+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00018-R1-monitoring_process_identity": {
+      "task_id": "T00018-R1-monitoring_process_identity",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "monitoring_process_identity",
+      "workspace_scope": "camp",
+      "context_digest": "db70fcfd750638f16fcd82fd12e8225532dae962a48890e02d73832789361fb9",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:28:42+00:00",
+      "handoff_sha256": "2a4d503be9bc85ca7b6b044b8eabb7606a7cc6cd7bb9a8a22e96e636d6491d19",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:28:42+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00018-R1-sync_boundaries_junction": {
+      "task_id": "T00018-R1-sync_boundaries_junction",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "sync_boundaries_junction",
+      "workspace_scope": "camp",
+      "context_digest": "32b1162fb1f4358aad5dc786321ed6f29345cfbd7facf0c5e7769f21d55cd431",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:28:42+00:00",
+      "handoff_sha256": "de8d23ac4744287ee1230f6158e0a37d76fdf652746e261475b035ba19f4f5ea",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:28:42+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00019-R1-git_push_guard_lab": {
+      "task_id": "T00019-R1-git_push_guard_lab",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "git_push_guard_lab",
+      "workspace_scope": "camp",
+      "context_digest": "a896704e07b635449cc51ce07a60deee100239c89bf128dc2ef02e30fcf83f7e",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:29:12+00:00",
+      "handoff_sha256": "7540b4dbffffbfbd29a604f85aedd17b546caef355b31d13e4b2dbeb0092c33d",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:29:17+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00019-R1-floorplan_external": {
+      "task_id": "T00019-R1-floorplan_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "floorplan_external",
+      "workspace_scope": "camp",
+      "context_digest": "6ef122c281beec48acfddd57eabb2659f6eee5c30fd983d281b4830ac0851ac9",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:29:17+00:00",
+      "handoff_sha256": "8306b0df7ffd09aec76e11e497210b121783a8033a280fd7ec5acf04fb4cc632",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:29:17+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00019-R1-graphify_external": {
+      "task_id": "T00019-R1-graphify_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "graphify_external",
+      "workspace_scope": "camp",
+      "context_digest": "f88f9ee7ffcb90320249a0df36768a71c4978c18b88d3c77d0cf7b306c923d3a",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:29:18+00:00",
+      "handoff_sha256": "ed2060b97ed123d19356c9a81af45f179b327965d95ad3c0a9238ba703bcc9c4",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:29:19+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00019-R1-rtk_external": {
+      "task_id": "T00019-R1-rtk_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "rtk_external",
+      "workspace_scope": "camp",
+      "context_digest": "904e605e4d5cd261f0e7e4ee2e8f8eff71d92edd56d42658ca07f2a32bcc8dbd",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:29:19+00:00",
+      "handoff_sha256": "458b691e6e24e663fcf47c738f762ee90dadc90b10f259f4703edf5851038c1a",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:29:19+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00020-R1-ponytail_external": {
+      "task_id": "T00020-R1-ponytail_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "ponytail_external",
+      "workspace_scope": "camp",
+      "context_digest": "6080592686eabe17b4953d5500bb2052abefab5442a15fe3401326ede41220c2",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:29:50+00:00",
+      "handoff_sha256": "bbfc1aad2a85db5178af0aa2b968aa49e198654296c6e3f6577a2f9319494f9f",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:29:50+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00020-R1-cli_anything_registry": {
+      "task_id": "T00020-R1-cli_anything_registry",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "cli_anything_registry",
+      "workspace_scope": "camp",
+      "context_digest": "e1fa488ed1b9ba07c937d2c66f7cdd8da39141e9e1fcb19d1b9da72bb38b6b46",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:29:50+00:00",
+      "handoff_sha256": "5ee8ebe87526844f8b5f201f9e1cc73b56cae582516b74dd09667d3b2cd68a30",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:29:50+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00020-R1-telemetry_probe": {
+      "task_id": "T00020-R1-telemetry_probe",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "telemetry_probe",
+      "workspace_scope": "camp",
+      "context_digest": "3e59997a57d8418d99575baeffb498d376539ab90d419a2f01781a13731baddd",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:29:51+00:00",
+      "handoff_sha256": "da3912556d0fff79f5b0f0fe5d139fec41f06928e5b6f30651c746e4cfd8c291",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:29:51+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00020-R1-adapters_exploitation": {
+      "task_id": "T00020-R1-adapters_exploitation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "adapters_exploitation",
+      "workspace_scope": "camp",
+      "context_digest": "41c8552c0f2e74257a5da0c2ec0fe8feeda280e96e60985f9089a15dcd64dc22",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:29:51+00:00",
+      "handoff_sha256": "198269c7837ee955beb17704ce55e1a15919d4a593eb01204a66808e2e6d95b7",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:29:52+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00021-R1-inventory_incremental": {
+      "task_id": "T00021-R1-inventory_incremental",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "inventory_incremental",
+      "workspace_scope": "camp",
+      "context_digest": "8f7f773720f53a654bb4e54bfefb011bcfb4d7fede3d99a45fa303ddc5f5bcb5",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:30:22+00:00",
+      "handoff_sha256": "ceaf52a8c645dd28332b6d6b160594303fed479ad8f50f444e517f1eaf90c93a",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:30:22+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00021-R1-dependency_graph": {
+      "task_id": "T00021-R1-dependency_graph",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "dependency_graph",
+      "workspace_scope": "camp",
+      "context_digest": "1e4bd27775138f5137049ac8c3c484d27f5a049c43b9dee38ff9631b3f6903c9",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:30:22+00:00",
+      "handoff_sha256": "642cd62f8be65d2fe71bb5fd5373be230f0aa73f4f4d296ae89e6b02d1e0b16a",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:30:23+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00021-R1-capability_reuse": {
+      "task_id": "T00021-R1-capability_reuse",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "capability_reuse",
+      "workspace_scope": "camp",
+      "context_digest": "82270da77b2641069f850690bef142de10d9a7be755a72756be161f29b1ec44f",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:30:23+00:00",
+      "handoff_sha256": "117e51da5f19053994be9a7212a7acff2ed0c751edfed84a5012dbde4a0da5f7",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:30:23+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00021-R1-io_optimization": {
+      "task_id": "T00021-R1-io_optimization",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "io_optimization",
+      "workspace_scope": "camp",
+      "context_digest": "8157f8b1cee5a51bf1f1200590f3f44a979905744c971acb8c7391d57a2fc2f1",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:30:23+00:00",
+      "handoff_sha256": "ffba939ac29370355d065666f6a32932b0e84daf380fc9fb5825c8b60e0898f5",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:30:23+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00022-R1-resource_contention": {
+      "task_id": "T00022-R1-resource_contention",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "resource_contention",
+      "workspace_scope": "camp",
+      "context_digest": "0a29f3a5a5af0b203124e961ddb276cf9fa29ab055045ac6a19785e00bc56712",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:30:53+00:00",
+      "handoff_sha256": "1f73a8f028668711e2142cd9dcb14dea9706129adfa0c13894cfbbfea64c8f30",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:30:53+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00022-R1-kill_resume_no_double_effect": {
+      "task_id": "T00022-R1-kill_resume_no_double_effect",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "kill_resume_no_double_effect",
+      "workspace_scope": "camp",
+      "context_digest": "5086167ef7681272df8672b029eb69abba3ebe653a83591369509721d0f30d4a",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:30:53+00:00",
+      "handoff_sha256": "a77f6dc64ef9a47391be12cc4c418ea624718bd50e237e370a6adf5c0cea26f0",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:30:54+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00022-R1-authority_denials": {
+      "task_id": "T00022-R1-authority_denials",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "authority_denials",
+      "workspace_scope": "camp",
+      "context_digest": "c0ee98ce3d6656f72946d02c0655568413997f09b4fb072f5a7be120e5cd20e7",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:30:54+00:00",
+      "handoff_sha256": "414ebd69d65335f62fac3e0181b9443458fcff1de293e48b8b69c0ee60a12f9b",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:30:54+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00022-R1-obligation_gating": {
+      "task_id": "T00022-R1-obligation_gating",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "obligation_gating",
+      "workspace_scope": "camp",
+      "context_digest": "0db31bedf2045c4ee766c0fad4452f07a97b63b05b9a3bf93b045539f334418e",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:30:54+00:00",
+      "handoff_sha256": "1a408ebf6d111b1336ada6b46f3bdcf01acd21c43bf9c224ac1961286d48d640",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:30:54+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00023-R1-tdd_observed": {
+      "task_id": "T00023-R1-tdd_observed",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "tdd_observed",
+      "workspace_scope": "camp",
+      "context_digest": "6c3bebe1abd42bfc54ad9b06d28c22ebde6aa793b0779f8bc6da191b57546d3e",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:31:24+00:00",
+      "handoff_sha256": "b84215f4e1b160ba9eec8bde7cce64c6afe8e1d0b2525d34d49bfddba3321032",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:31:24+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00023-R1-behavior_preservation": {
+      "task_id": "T00023-R1-behavior_preservation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "behavior_preservation",
+      "workspace_scope": "camp",
+      "context_digest": "da215efe45c7490fcf59210430a5678fdb5e1d42f7ffcef316356168b072c806",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:31:24+00:00",
+      "handoff_sha256": "cae09d8a8ea3907080951d9fcf3cd731a7bb1be6a0d265dca78d170b2283d0b9",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:31:24+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00023-R1-coordination_isolation": {
+      "task_id": "T00023-R1-coordination_isolation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "coordination_isolation",
+      "workspace_scope": "camp",
+      "context_digest": "f660b99cc85fc1c6eb757cc6819b1c75d83c1cec14559ef4a0db8980610b2012",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:31:24+00:00",
+      "handoff_sha256": "9923e1af7c36831b9c69db43373ae0d3473a33b2182fafd353a6a9049249aa1c",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:31:25+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00023-R1-monitoring_process_identity": {
+      "task_id": "T00023-R1-monitoring_process_identity",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "monitoring_process_identity",
+      "workspace_scope": "camp",
+      "context_digest": "daa8ffeb4cf8935351e07498ceed0a9223c8998103518dd0f78125bfa1d5e3c3",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:31:25+00:00",
+      "handoff_sha256": "5ba2e39a9a7dfdf48b5c32d07910310c8fee6c9bdd6d3e5456f831b6a8b74195",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:31:25+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00024-R1-sync_boundaries_junction": {
+      "task_id": "T00024-R1-sync_boundaries_junction",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "sync_boundaries_junction",
+      "workspace_scope": "camp",
+      "context_digest": "0abb98df08c36a5278673f5c6ea6316b0fa6c84d85692f95bb99b23d29e2a213",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:31:55+00:00",
+      "handoff_sha256": "69aed2e2b6f14f6e725c361db711eaac15df492b35ef3afcc580d86feec1c273",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:31:55+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00024-R1-git_push_guard_lab": {
+      "task_id": "T00024-R1-git_push_guard_lab",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "git_push_guard_lab",
+      "workspace_scope": "camp",
+      "context_digest": "b12e6678fa606056c6fb0303bdfe01087fba99f7d7da397bc08b1cc37a837eeb",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:31:55+00:00",
+      "handoff_sha256": "bdf2ad4ee4df28de5884bce8c1b3aa91f7488ea7d4f17cb7572a4d60585f334c",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:32:02+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00024-R1-floorplan_external": {
+      "task_id": "T00024-R1-floorplan_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "floorplan_external",
+      "workspace_scope": "camp",
+      "context_digest": "c1d0454a56e806ac2f8dbdd9fc81759d7c9d5bbe2ddba7a1b1add65dcee18387",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:32:02+00:00",
+      "handoff_sha256": "ccacc58c991d34a41feba07dba87230f103e63d50d22ebead56b453908bdac06",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:32:03+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00024-R1-graphify_external": {
+      "task_id": "T00024-R1-graphify_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "graphify_external",
+      "workspace_scope": "camp",
+      "context_digest": "2a9f78d1efd37c1f67d14a4c8c0b3f22f53a49f4d409ff4c73c9864bd28fda51",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:32:03+00:00",
+      "handoff_sha256": "80709fc902c06c7a492eeef427b074b26beee95afbc1187c6016941eb3248215",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:32:05+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00025-R1-rtk_external": {
+      "task_id": "T00025-R1-rtk_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "rtk_external",
+      "workspace_scope": "camp",
+      "context_digest": "606702ab5715528c0091f009256d48aee1bbbf59c2e6e4c4a9a2cbe585748909",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:32:35+00:00",
+      "handoff_sha256": "422dbd9b247eac63999492c62022e139325d461217a22a12e83852bd606bfff5",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:32:36+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00025-R1-ponytail_external": {
+      "task_id": "T00025-R1-ponytail_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "ponytail_external",
+      "workspace_scope": "camp",
+      "context_digest": "277f83494494563080eda3312b0870ead68b6b61f07564edaf8841d98cc6d7a2",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:32:36+00:00",
+      "handoff_sha256": "11c37b1f5f7f41a1c0ab108359fc3d64c8588493d51b10855578b552489b1c99",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:32:36+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00025-R1-cli_anything_registry": {
+      "task_id": "T00025-R1-cli_anything_registry",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "cli_anything_registry",
+      "workspace_scope": "camp",
+      "context_digest": "46e6f0ba9569eb83465080cba746e1f651333cc35c6c8696f9f232abee733ca3",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:32:36+00:00",
+      "handoff_sha256": "8b55a4b8ee06a586874535bd3e10fb0cd2751903cab6cab5ccbba3facf3b7e01",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:32:37+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00025-R1-telemetry_probe": {
+      "task_id": "T00025-R1-telemetry_probe",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "telemetry_probe",
+      "workspace_scope": "camp",
+      "context_digest": "ce710d001164ab8787efdfb018b9f91e8e9cd83c910f6dacc0f995cdcf1dca02",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:32:37+00:00",
+      "handoff_sha256": "ee4b3c5ab35b7898f94ea46a042e09e576468fc30b5576c24f2e8d2b4ea9f334",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:32:38+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00026-R1-adapters_exploitation": {
+      "task_id": "T00026-R1-adapters_exploitation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "adapters_exploitation",
+      "workspace_scope": "camp",
+      "context_digest": "24eb65ba80144e72d8609f61bdc1d325396c593c1d81b4841951d7be77201936",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:33:08+00:00",
+      "handoff_sha256": "d2ef8e41ec1416f9cd2a1cd99e193e1e258edbd3ac141d6951d84ab831ae0453",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:33:09+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00026-R1-inventory_incremental": {
+      "task_id": "T00026-R1-inventory_incremental",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "inventory_incremental",
+      "workspace_scope": "camp",
+      "context_digest": "485b6a74aeca875d75f9192e32ca3c9235499ed93184bcc5f7859d0d9448a0ae",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:33:09+00:00",
+      "handoff_sha256": "ff4c0469c66f3fff9aea35e824801c96e1e2bbaad7ec6b51cc748bbd785557b9",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:33:09+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00026-R1-dependency_graph": {
+      "task_id": "T00026-R1-dependency_graph",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "dependency_graph",
+      "workspace_scope": "camp",
+      "context_digest": "6a8379e15563380dfe99ac77a014f80dc190c961fe327cf95b129f144569f355",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:33:09+00:00",
+      "handoff_sha256": "fd914ac33c86d099f22984a639f753b13d421da60b09bb5a889fa304c0ab3a87",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:33:10+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00026-R1-capability_reuse": {
+      "task_id": "T00026-R1-capability_reuse",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "capability_reuse",
+      "workspace_scope": "camp",
+      "context_digest": "e0a6d0db272b7d97c0aab5e2131492e9313aa4a3660eb476e7c0c423f0567291",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:33:10+00:00",
+      "handoff_sha256": "9df2bcfb709d666679fcf420f9ea66b209fada23d50290bbf5e5f6f64f3317a5",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:33:10+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00027-R1-io_optimization": {
+      "task_id": "T00027-R1-io_optimization",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "io_optimization",
+      "workspace_scope": "camp",
+      "context_digest": "7e62cd0d9549bd0d26d43f67d5bf8953bce75ec55da3638c6c86c88c6d5377e6",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:33:40+00:00",
+      "handoff_sha256": "4aa7ba3e3f967e391623ec5a063ed32fd459c97b3e95870d1a56bd893633bd15",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:33:40+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00027-R1-resource_contention": {
+      "task_id": "T00027-R1-resource_contention",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "resource_contention",
+      "workspace_scope": "camp",
+      "context_digest": "b58a811e52af832fadbfc1c0ef070d03ac903075cf0eb5051c68fd03f2da2df8",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:33:40+00:00",
+      "handoff_sha256": "21dfe7db80cfe87f0ba5fe794103e7845cbe241580274f73290b3a0d004c7816",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:33:40+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00027-R1-kill_resume_no_double_effect": {
+      "task_id": "T00027-R1-kill_resume_no_double_effect",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "kill_resume_no_double_effect",
+      "workspace_scope": "camp",
+      "context_digest": "935495428726a6ba4a95204d27e71cebf3be27008a226e67b9185cd67850d50c",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:33:40+00:00",
+      "handoff_sha256": "29d61904f283b8ac82b36ef0779721d97fb235c9ac9cafe68253014194238c86",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:33:41+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00027-R1-authority_denials": {
+      "task_id": "T00027-R1-authority_denials",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "authority_denials",
+      "workspace_scope": "camp",
+      "context_digest": "52ad46d6f511ce4647fd2f480b816016ebbe312b92505412b206aaa22484cd3f",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:33:41+00:00",
+      "handoff_sha256": "de0787c9bf2c10f3485265a98eea2b61bc26b3de3a4746d605ac76ba159788ab",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:33:41+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00028-R1-obligation_gating": {
+      "task_id": "T00028-R1-obligation_gating",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "obligation_gating",
+      "workspace_scope": "camp",
+      "context_digest": "1fddf54e77c4de7582ef3b6fd42d34a49935cb51f0bcf0995bed36d8c26bcf0b",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:34:11+00:00",
+      "handoff_sha256": "0cdcb80ec53ef9474122797febbb1635cfcaf35cac505e3210cda5bbd7543499",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:34:11+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00028-R1-tdd_observed": {
+      "task_id": "T00028-R1-tdd_observed",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "tdd_observed",
+      "workspace_scope": "camp",
+      "context_digest": "532bd3e35b4d73974bd451e2ae29b3332d5302d6d5bcb3d7bab58f03556f6893",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:34:11+00:00",
+      "handoff_sha256": "cf1d7e2140cbb7bb2a7022a3e21f090f9c1260f5e3a6350959a9dcb9de0ad078",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:34:12+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00028-R1-behavior_preservation": {
+      "task_id": "T00028-R1-behavior_preservation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "behavior_preservation",
+      "workspace_scope": "camp",
+      "context_digest": "326b45d7f0f18e39b54dd56bbb54c7c9f7a33dcbe0b08defac6962a9b61b939e",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:34:12+00:00",
+      "handoff_sha256": "36b96eb3ce53df9c1792b584322e119c7b9e5f584040a0f1fdd0c3c8d17493bc",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:34:12+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00028-R1-coordination_isolation": {
+      "task_id": "T00028-R1-coordination_isolation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "coordination_isolation",
+      "workspace_scope": "camp",
+      "context_digest": "efcbc08d1922e3b7fb4084f607213f8a60040108d2437bb750ea3e32a4893f17",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:34:12+00:00",
+      "handoff_sha256": "32515da09d7dec083ae29f3af9d3c223035a41bfad9ad72def99bc0eb6de7321",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:34:12+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00029-R1-monitoring_process_identity": {
+      "task_id": "T00029-R1-monitoring_process_identity",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "monitoring_process_identity",
+      "workspace_scope": "camp",
+      "context_digest": "542bafbd21e0e92555f408c72ba4d0c7a2431ed4d9b78f77a9450a1953b7fecd",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:34:42+00:00",
+      "handoff_sha256": "6576f14f68ccf5e0dbdb9afcbcbf81ff2b0a33513cf191ca8cf83d828e63c70a",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:34:42+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00029-R1-sync_boundaries_junction": {
+      "task_id": "T00029-R1-sync_boundaries_junction",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "sync_boundaries_junction",
+      "workspace_scope": "camp",
+      "context_digest": "db3905649cb349b000ea6584673d533fa67c0a414cfc425c747912626bc8c93e",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:34:42+00:00",
+      "handoff_sha256": "a3cd30ee44017a6186f2c6737c67c82e9057d0e8a7771348b4fbbae84c87887f",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:34:42+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00029-R1-git_push_guard_lab": {
+      "task_id": "T00029-R1-git_push_guard_lab",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "git_push_guard_lab",
+      "workspace_scope": "camp",
+      "context_digest": "3e922c52a4c31af1f798086bea7e367be8ccb36b67b382b18038d80cf199b497",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:34:42+00:00",
+      "handoff_sha256": "9eae0baf1a0766b5b87f44907c7cb33b6ef1cc805cedeb07b3440e5a843c4ab4",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:34:48+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00029-R1-floorplan_external": {
+      "task_id": "T00029-R1-floorplan_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "floorplan_external",
+      "workspace_scope": "camp",
+      "context_digest": "dcb7d7259b3f042bbb564d848db8fe8be5f0c0a71351645e1de9d75ec418bbba",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:34:48+00:00",
+      "handoff_sha256": "e9ee2db8c92e36a154b0e032dd932378e525c920f0cd82d404e62d76038ed67b",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:34:49+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00030-R1-graphify_external": {
+      "task_id": "T00030-R1-graphify_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "graphify_external",
+      "workspace_scope": "camp",
+      "context_digest": "190fecf98f703543d74e588b71a4e174501475ad138570a1d94c6fbe276bd653",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:35:19+00:00",
+      "handoff_sha256": "0a8a3d3ede3296f1c7111ded46b33be0e91614423bf364905c3a4ba622ef97d6",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:35:21+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00030-R1-rtk_external": {
+      "task_id": "T00030-R1-rtk_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "rtk_external",
+      "workspace_scope": "camp",
+      "context_digest": "f5104da2a577b6c1b83eb56b53805b5b4b899a3100a75a768d8251a3a20ca02d",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:35:21+00:00",
+      "handoff_sha256": "866398b88b5bc258daf3487433f78ceed25a8cffd27d7b4bc7f4a59ab41d41fd",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:35:22+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00030-R1-ponytail_external": {
+      "task_id": "T00030-R1-ponytail_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "ponytail_external",
+      "workspace_scope": "camp",
+      "context_digest": "8bcc8e6e5b268330a4cf0c71f092d57bca855181ac2732e9f75723262dcd2cbe",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:35:22+00:00",
+      "handoff_sha256": "b24e3642f4ae813d913491633e5aa0486504a60d7499e104bbf73fe383699e76",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:35:23+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00030-R1-cli_anything_registry": {
+      "task_id": "T00030-R1-cli_anything_registry",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "cli_anything_registry",
+      "workspace_scope": "camp",
+      "context_digest": "10718b8bf8147211c09307e38ccaee0136665016b40438aaadc65972e5eaaf5f",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:35:23+00:00",
+      "handoff_sha256": "4b8d0de94c2e6b671cc064bc3772732ef582be4af8a0f11fb6e82eb4b71e1a05",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:35:23+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00031-R1-telemetry_probe": {
+      "task_id": "T00031-R1-telemetry_probe",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "telemetry_probe",
+      "workspace_scope": "camp",
+      "context_digest": "12efce162901cc1b6d9346bdf5b31cf66eba5a677001febedc91d23f6ad8d5b6",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:35:53+00:00",
+      "handoff_sha256": "3949bf82680773c410c9ec54779484d6bc94fcc50c97888a2491e2e42e6556de",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:35:54+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00031-R1-adapters_exploitation": {
+      "task_id": "T00031-R1-adapters_exploitation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "adapters_exploitation",
+      "workspace_scope": "camp",
+      "context_digest": "95c15a9f2d3e9dc0b054a7c1c412ac5fd279f5b356c207969103a00c7a7377bf",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:35:54+00:00",
+      "handoff_sha256": "54d0d8294b0160caba753c698b3dabe9391c2962b5f088495196536331e82c21",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:35:55+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00031-R1-inventory_incremental": {
+      "task_id": "T00031-R1-inventory_incremental",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "inventory_incremental",
+      "workspace_scope": "camp",
+      "context_digest": "3a248e33b0a69f1574ca3a824ee4a072c9ae5b806291c1ac6e69c25646a40d2b",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:35:55+00:00",
+      "handoff_sha256": "fa48b39dbd7632e113536f6810e063c6769fbee40bd0501e77cb55c5c86b2cda",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:35:55+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00031-R1-dependency_graph": {
+      "task_id": "T00031-R1-dependency_graph",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "dependency_graph",
+      "workspace_scope": "camp",
+      "context_digest": "e02a5407fba22a91c4e077080ef786bea4676ba330549b1007da31bb931b6f35",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:35:55+00:00",
+      "handoff_sha256": "9cb79f70900fa4e8ad8b297aafdea166227cc9315af9f2a1428a49c0c4b858fb",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:35:56+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00032-R1-capability_reuse": {
+      "task_id": "T00032-R1-capability_reuse",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "capability_reuse",
+      "workspace_scope": "camp",
+      "context_digest": "87a9e17ea0353cdd3274ad0aa93ccd5bac9c72b23eba7e23adf44c153d3dd9af",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:36:26+00:00",
+      "handoff_sha256": "d2442a440650498e33693cb69f625be3a87a4767b4020ba1bd863a7b00c6855b",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:36:26+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00032-R1-io_optimization": {
+      "task_id": "T00032-R1-io_optimization",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "io_optimization",
+      "workspace_scope": "camp",
+      "context_digest": "061ca28571ec6f59f67eb892a9046791eaa3e1109933bfe14d288635392f4faa",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:36:26+00:00",
+      "handoff_sha256": "bf4c66c57db07525f187002f29ca6bebcb5dc9f7b96f7de7f8536d314c100968",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:36:26+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00032-R1-resource_contention": {
+      "task_id": "T00032-R1-resource_contention",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "resource_contention",
+      "workspace_scope": "camp",
+      "context_digest": "87e364122ff85354d9dc613a76abcd240852c3cae02941e1c873f4721ecece4f",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:36:26+00:00",
+      "handoff_sha256": "5d87d084d7507ca83a020f0f328dcb369241d16d09080b12aed87c279cca8835",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:36:27+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00032-R1-kill_resume_no_double_effect": {
+      "task_id": "T00032-R1-kill_resume_no_double_effect",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "kill_resume_no_double_effect",
+      "workspace_scope": "camp",
+      "context_digest": "28a51fbfc9ef97bf371992904a159a522e022eaad779e5232451007ec1284305",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:36:27+00:00",
+      "handoff_sha256": "74560aec8bf4ac41dea2a67e9efea4688e3950c0cdb65b4f40956f6d1896f775",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:36:27+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00033-R1-authority_denials": {
+      "task_id": "T00033-R1-authority_denials",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "authority_denials",
+      "workspace_scope": "camp",
+      "context_digest": "828519d50ae50f2584b80180c08fe7dc17ff3fe3b2811f8ded46285d7764ca08",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:36:57+00:00",
+      "handoff_sha256": "a1d61f3d00eaf7a236eda57464e8659188a0f1f7ba3a691f88a7bc42b312f26b",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:36:57+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00033-R1-obligation_gating": {
+      "task_id": "T00033-R1-obligation_gating",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "obligation_gating",
+      "workspace_scope": "camp",
+      "context_digest": "ce816e11347542d40c5a8cacba923549f5141cb89bde455b1ea574aec6f2c884",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:36:57+00:00",
+      "handoff_sha256": "e201135061e678b64de6458274de6a9e79820267daac313a62026518dfcddc23",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:36:58+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00033-R1-tdd_observed": {
+      "task_id": "T00033-R1-tdd_observed",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "tdd_observed",
+      "workspace_scope": "camp",
+      "context_digest": "6f0dc4427ef80acf8fbeb06bbdc2c4d24244b1bf16252e94d575ae5779cf1c19",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:36:58+00:00",
+      "handoff_sha256": "6d7a1a9ea4bd6605f889101e8ebcac4c8ff02ef148cb20b9bf265e7597809946",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:36:58+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00033-R1-behavior_preservation": {
+      "task_id": "T00033-R1-behavior_preservation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "behavior_preservation",
+      "workspace_scope": "camp",
+      "context_digest": "0e21ab1b0471f09eb50d25bd54bdbe891e94b4d6f35a160f4ffb806cab6cd03c",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:36:58+00:00",
+      "handoff_sha256": "0a5a9dfa1de259133254422a569dbe7aa2460877db7765199e8acfd98a37f08c",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:36:58+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00034-R1-coordination_isolation": {
+      "task_id": "T00034-R1-coordination_isolation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "coordination_isolation",
+      "workspace_scope": "camp",
+      "context_digest": "6603a88645aa3f23ac6c8346251f881ac9188b121f31a3bf1ca8b4c8847f3b77",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:37:28+00:00",
+      "handoff_sha256": "91a962714c8b133d7439acf1bc27705d709f235cf3f90118be0143c122b03cc6",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:37:28+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00034-R1-monitoring_process_identity": {
+      "task_id": "T00034-R1-monitoring_process_identity",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "monitoring_process_identity",
+      "workspace_scope": "camp",
+      "context_digest": "ebe594d2f83f1ff572dabead9ca4c3cb76b49de8dffc0f4fd67c55b050b67f9f",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:37:28+00:00",
+      "handoff_sha256": "df60f5cff975e649e17560aee6c0efe4696f32a82db6ea8b4554a1882bfc8be5",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:37:29+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00034-R1-sync_boundaries_junction": {
+      "task_id": "T00034-R1-sync_boundaries_junction",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "sync_boundaries_junction",
+      "workspace_scope": "camp",
+      "context_digest": "ca6b06c01b9efea8bd80159a5c2754578db067cfc9fbf95c437addaa973f57f7",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:37:29+00:00",
+      "handoff_sha256": "252c78a12f8eb26b4fecdd30fa2f78ad76b891f9201a9fc95d3190c0f116c597",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:37:29+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00034-R1-git_push_guard_lab": {
+      "task_id": "T00034-R1-git_push_guard_lab",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "git_push_guard_lab",
+      "workspace_scope": "camp",
+      "context_digest": "233c32ae4fabc9d6d2d115fd720ece48d76595357a82f64bd91fdcc8b2c4891b",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:37:29+00:00",
+      "handoff_sha256": "998a0b856a32dc8f3bd22d30ef7e475d2e41727c7785660bf074167532a413cd",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:37:35+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00035-R1-floorplan_external": {
+      "task_id": "T00035-R1-floorplan_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "floorplan_external",
+      "workspace_scope": "camp",
+      "context_digest": "05ea45711807930e90d48761ce0815f62dc999059e73d73a68eb16de1de93872",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:38:05+00:00",
+      "handoff_sha256": "244283bf845d461063bb0e6ca51ea12bf4fe89f95ef93c415c4225eaa27c2b87",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:38:07+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00035-R1-graphify_external": {
+      "task_id": "T00035-R1-graphify_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "graphify_external",
+      "workspace_scope": "camp",
+      "context_digest": "ffe82737c3a9e513e3439dc21d8746f05f8c78823347effa9fe6251db0302174",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:38:07+00:00",
+      "handoff_sha256": "c6415c42398dd262670f638fa793a761ef8c8451e4e292752da8b7a3583a664a",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:38:10+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00035-R1-rtk_external": {
+      "task_id": "T00035-R1-rtk_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "rtk_external",
+      "workspace_scope": "camp",
+      "context_digest": "43a4639bba9d7df3a30ae5e172d3d26b5a636b5d8127af4eac1b6fdb516e778f",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:38:10+00:00",
+      "handoff_sha256": "e7bb6db99d0694443c2f8645015ea501e80c76c24b46810ec85dc9137c43fe4a",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:38:11+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00035-R1-ponytail_external": {
+      "task_id": "T00035-R1-ponytail_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "ponytail_external",
+      "workspace_scope": "camp",
+      "context_digest": "19ecced75e3863c7d6cacf60de6b40cd89c8ca487bef5bc664b745759861bd28",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:38:11+00:00",
+      "handoff_sha256": "de5e3820dc3a9bf94c0d41d69676531b70ff19eae556d086b01d81aa6675e81c",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:38:11+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00036-R1-cli_anything_registry": {
+      "task_id": "T00036-R1-cli_anything_registry",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "cli_anything_registry",
+      "workspace_scope": "camp",
+      "context_digest": "7054d151caaa0e58d748ca4fabfaa1543e6337871461d8c1acb2e43314b7c2a7",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:38:41+00:00",
+      "handoff_sha256": "3e9071206a81cbfc55d5297dcd405a0589d4e80cb4f3fbd7c11ea5e0b368ae55",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:38:42+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00036-R1-telemetry_probe": {
+      "task_id": "T00036-R1-telemetry_probe",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "telemetry_probe",
+      "workspace_scope": "camp",
+      "context_digest": "ca4a308b49d792e6e334e4e7e79e74e9d9472955c83db6ca27f85fccc00dbac1",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:38:42+00:00",
+      "handoff_sha256": "bac6cd02b48f3e2a628d7b629cfe290e092dae62129cd1421b7a94b11f1e0089",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:38:42+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00036-R1-adapters_exploitation": {
+      "task_id": "T00036-R1-adapters_exploitation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "adapters_exploitation",
+      "workspace_scope": "camp",
+      "context_digest": "34cea631f98cba6cc317eab52e8475ddb44285db4d7dd23876d8a58c3bd5c79b",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:38:42+00:00",
+      "handoff_sha256": "a713979d98a343a255f22dd08b60c7ee34354567dbe82792c9b1f4f9c0892b9c",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:38:43+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00036-R1-inventory_incremental": {
+      "task_id": "T00036-R1-inventory_incremental",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "inventory_incremental",
+      "workspace_scope": "camp",
+      "context_digest": "79d36ac1b2c867d686000139cd1469e089e922fc153493a03f53bbf6946b9644",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:38:43+00:00",
+      "handoff_sha256": "4b0b48d7a91aa406caf04d931732147f726abe74e6362744496357e022d02138",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:38:43+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00037-R1-dependency_graph": {
+      "task_id": "T00037-R1-dependency_graph",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "dependency_graph",
+      "workspace_scope": "camp",
+      "context_digest": "2e7e8f80ef7569b7b0f58f45b1616a06da3503210764a54c34f9f01651ef237e",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:39:14+00:00",
+      "handoff_sha256": "a721a0408a30f5f3f61071658af6b1d59c3109e89251eccbb19c01fa8d3276a7",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:39:14+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00037-R1-capability_reuse": {
+      "task_id": "T00037-R1-capability_reuse",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "capability_reuse",
+      "workspace_scope": "camp",
+      "context_digest": "a19a6049874d02ac0dacd325066ce57dc9d847845d1045f55d2e76364e603573",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:39:14+00:00",
+      "handoff_sha256": "503898561a6b246b7447bb215e3e682dfc3350a290ada41ccb5a997be05c9725",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:39:14+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00037-R1-io_optimization": {
+      "task_id": "T00037-R1-io_optimization",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "io_optimization",
+      "workspace_scope": "camp",
+      "context_digest": "1c5bf53163dda956565cbe883227bcd6de7bde0332855480d4b1116440be48d8",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:39:14+00:00",
+      "handoff_sha256": "d5b0dfeaf25ab4c7bcf6498a978af4326e9478078dd88b212d5cffaeb9622668",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:39:14+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00037-R1-resource_contention": {
+      "task_id": "T00037-R1-resource_contention",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "resource_contention",
+      "workspace_scope": "camp",
+      "context_digest": "a65d2d4689106af14fdc9ef3fa24e3e30d01730c0e2a9ad4cfcb71498c091244",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:39:14+00:00",
+      "handoff_sha256": "5774a456e9cf6bd150d9aa3677b789b6e06755a78bb1a455c5a33c2fdfc41b67",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:39:15+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00038-R1-kill_resume_no_double_effect": {
+      "task_id": "T00038-R1-kill_resume_no_double_effect",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "kill_resume_no_double_effect",
+      "workspace_scope": "camp",
+      "context_digest": "4c691c16fb10a8f0ac7727c0729f8e55ed0e04f02029fd5b55dd44915cb38fac",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:39:45+00:00",
+      "handoff_sha256": "5b40833d23a83fb77d51e4b07369e73cfea42b64ea0f65f21b5da3a59c54909f",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:39:45+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00038-R1-authority_denials": {
+      "task_id": "T00038-R1-authority_denials",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "authority_denials",
+      "workspace_scope": "camp",
+      "context_digest": "f2d834fc9ce7689b71ee0cdcf1b487f6f90367012b9ffe078d575afea41006e6",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:39:45+00:00",
+      "handoff_sha256": "f26c670520197e2d6235e954f75553dd82b52749a5ea58dbcfac5261b56713a6",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:39:45+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00038-R1-obligation_gating": {
+      "task_id": "T00038-R1-obligation_gating",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "obligation_gating",
+      "workspace_scope": "camp",
+      "context_digest": "47362bc71696de6caf48d54570e1e62dbf7c575f7a8385ae9b0d8a00967fe3d1",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:39:45+00:00",
+      "handoff_sha256": "66042f1f882c34aeea46035fc005b51a3d171a0382a2d68f3343ddfdc5ed35eb",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:39:46+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00038-R1-tdd_observed": {
+      "task_id": "T00038-R1-tdd_observed",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "tdd_observed",
+      "workspace_scope": "camp",
+      "context_digest": "357621972ae3a2145a4ebdcb716ee0461f36bdbe8230d92617be5980b423993b",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:39:46+00:00",
+      "handoff_sha256": "9087927595155f7abcc6ff5ca9aa98c591e0355ac6a6e8cdff39f66990bf1448",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:39:46+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00039-R1-behavior_preservation": {
+      "task_id": "T00039-R1-behavior_preservation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "behavior_preservation",
+      "workspace_scope": "camp",
+      "context_digest": "20800d905f7f9d9d63bb2a717723bd713cb7367eaaa43f348a82f38765516150",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:40:16+00:00",
+      "handoff_sha256": "495adecada8b4ac23fedde53757e7feaa72fed154f1e67838337a102fdcc7d37",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:40:16+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00039-R1-coordination_isolation": {
+      "task_id": "T00039-R1-coordination_isolation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "coordination_isolation",
+      "workspace_scope": "camp",
+      "context_digest": "3aa1f066d82998abc128738ae6b3f135ae28279780f764af2a3e5f01705da793",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:40:16+00:00",
+      "handoff_sha256": "ab7ae19f61676aef9a0dae04ac9de8da47ee65884fffdf9de65f3c4324e6237a",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:40:16+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00039-R1-monitoring_process_identity": {
+      "task_id": "T00039-R1-monitoring_process_identity",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "monitoring_process_identity",
+      "workspace_scope": "camp",
+      "context_digest": "242fcfdefae2da3d945a24a60d93ca95273698121063d8557e5c73aa7af8768f",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:40:16+00:00",
+      "handoff_sha256": "4ffbf606bd844098a3f3d6a689b602c08549358d0320aed229696044b874c65a",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:40:17+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00039-R1-sync_boundaries_junction": {
+      "task_id": "T00039-R1-sync_boundaries_junction",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "sync_boundaries_junction",
+      "workspace_scope": "camp",
+      "context_digest": "75d6545ff2708994f5dd531b355f4111868827e9e745dc17237e0d83deac52bd",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:40:17+00:00",
+      "handoff_sha256": "6480b2d416af69d77b656cef21bdcb70f1748140041e41d29faeacc167098d7a",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:40:17+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00040-R1-git_push_guard_lab": {
+      "task_id": "T00040-R1-git_push_guard_lab",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "git_push_guard_lab",
+      "workspace_scope": "camp",
+      "context_digest": "869dbf78a6c38e617cc47ed84853bdd454636dc5d6ec037281a54192ff3dc688",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:40:47+00:00",
+      "handoff_sha256": "65e834133d762a49210f6b4b9665c75989488af4217e5b6f28ad850b23a736d0",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:40:51+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00040-R1-floorplan_external": {
+      "task_id": "T00040-R1-floorplan_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "floorplan_external",
+      "workspace_scope": "camp",
+      "context_digest": "7b4c55db99f268ff1ae05a0a3b385c8903cf96b65ec0dc19d6f93ebc92566cc5",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:40:51+00:00",
+      "handoff_sha256": "87a05761e25454bfbaf8b484d522425bf2c8100b5eb1d06bbf8affcb636963a6",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:40:52+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00040-R1-graphify_external": {
+      "task_id": "T00040-R1-graphify_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "graphify_external",
+      "workspace_scope": "camp",
+      "context_digest": "3c0323d24a280de999a87488c3401c453d3674bd2895a082a0dbac89843b5a04",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:40:52+00:00",
+      "handoff_sha256": "0ce25fc64a8e8a3b0c387babedc79d6155381de9035c2f600dea7bcd6fb7cec1",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:40:53+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00040-R1-rtk_external": {
+      "task_id": "T00040-R1-rtk_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "rtk_external",
+      "workspace_scope": "camp",
+      "context_digest": "c01f890ecb388a455f6e1813aa2a3dd6a1cd2f6f0302f8d2dc5647f8d4360e32",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:40:53+00:00",
+      "handoff_sha256": "e9d472ee2b4559236af4e064019fbc0357afe3cfd2826d3b216a79f5318ea568",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:40:54+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00041-R1-ponytail_external": {
+      "task_id": "T00041-R1-ponytail_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "ponytail_external",
+      "workspace_scope": "camp",
+      "context_digest": "7479e782639ad4c7077b51b533322c719efeb67d5bb6ddd5441ed75585f876fa",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:41:24+00:00",
+      "handoff_sha256": "e956323317edec8d557c4d16853a4cac26e7fb15e82a6938e0b3750f0539bc69",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:41:26+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00041-R1-cli_anything_registry": {
+      "task_id": "T00041-R1-cli_anything_registry",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "cli_anything_registry",
+      "workspace_scope": "camp",
+      "context_digest": "b421c19555ae0888a3fbbebb8eb3b450d93b7fc5571670dfd94b35fb453ede10",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:41:26+00:00",
+      "handoff_sha256": "9f85e79cb974119c7299c1c02d8a70ec6c540afea61c8416386ab6f1c7cfabff",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:41:26+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00041-R1-telemetry_probe": {
+      "task_id": "T00041-R1-telemetry_probe",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "telemetry_probe",
+      "workspace_scope": "camp",
+      "context_digest": "073b19f583ff84fe0791bfb4613f6cf1972fac427b89893521bce2ec1951bf54",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:41:26+00:00",
+      "handoff_sha256": "92dffba4daed9d810c31882b664110e1aec8dccb6e22c66cbb445e4cbe655fec",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:41:27+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00041-R1-adapters_exploitation": {
+      "task_id": "T00041-R1-adapters_exploitation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "adapters_exploitation",
+      "workspace_scope": "camp",
+      "context_digest": "e21b76efca7489c484002b427720d1b68d2447355ad0cc08173aba3fc6f227f8",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:41:27+00:00",
+      "handoff_sha256": "e0ff69024d79e2fdbeb9dc09892acb613b3b9a6e7ea35da9f72178c7cc6ea2b2",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:41:27+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00042-R1-inventory_incremental": {
+      "task_id": "T00042-R1-inventory_incremental",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "inventory_incremental",
+      "workspace_scope": "camp",
+      "context_digest": "08be68e0a946c1ed8d998f30430a80f6b2a7307c816544994c240d337b596f5a",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:41:58+00:00",
+      "handoff_sha256": "536ec6f8ca1b7e4862012096c6b5b3c172c2ef5cf7f3eddcd1d6a142bfd71d02",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:41:58+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00042-R1-dependency_graph": {
+      "task_id": "T00042-R1-dependency_graph",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "dependency_graph",
+      "workspace_scope": "camp",
+      "context_digest": "ac12245eaa3ff3483ae66d3c46625b51b30b917e22bf994578b3d7355aad6e3e",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:41:58+00:00",
+      "handoff_sha256": "9592ef77b8fe699eff42333461eb3597314c349d885d8c90deb8f9f48c9c7790",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:41:58+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00042-R1-capability_reuse": {
+      "task_id": "T00042-R1-capability_reuse",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "capability_reuse",
+      "workspace_scope": "camp",
+      "context_digest": "8b530eb456e3988d4afecde50447dff6f4903e3001427aa829d8bcce02e4b147",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:41:59+00:00",
+      "handoff_sha256": "2d9dcd3afbd0cf5cb4e824ec1dab62809f4e7342b5a3389ac6438536d0414403",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:41:59+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00042-R1-io_optimization": {
+      "task_id": "T00042-R1-io_optimization",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "io_optimization",
+      "workspace_scope": "camp",
+      "context_digest": "78ba4085c2da90ed77cbc909f0e763621e0410f9d215fe02c117cbf33d2c7fab",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:41:59+00:00",
+      "handoff_sha256": "740fbd8f2dcbdb77866d7d20a213b8aa267924e8afa80651648104a60db4583c",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:41:59+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00043-R1-resource_contention": {
+      "task_id": "T00043-R1-resource_contention",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "resource_contention",
+      "workspace_scope": "camp",
+      "context_digest": "3974ea794d7e7887a3d385bc7aad9671b5b0c7ae64965f40ad1699b8cf753c80",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:42:29+00:00",
+      "handoff_sha256": "f2ce20d3e8e7a363c61d5141834b8326f43f81f7787fa8af9eaa0be3ca22c173",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:42:29+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00043-R1-kill_resume_no_double_effect": {
+      "task_id": "T00043-R1-kill_resume_no_double_effect",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "kill_resume_no_double_effect",
+      "workspace_scope": "camp",
+      "context_digest": "ac5826dd6ff4cb847f6e506d4d9409aefcc3bb2495f115483bb385b6c68bc823",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:42:29+00:00",
+      "handoff_sha256": "cf577a0ad92383bf4a22c7cab42dd528765508000a4edfeaf607856d4aa564d9",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:42:29+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00043-R1-authority_denials": {
+      "task_id": "T00043-R1-authority_denials",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "authority_denials",
+      "workspace_scope": "camp",
+      "context_digest": "ed29adddb2feddf69a8df769869684f2319bd4c3d119e10999c1ad97a6f0afab",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:42:30+00:00",
+      "handoff_sha256": "0845ffb830b9e7aa7439b06ca80d3592ee87eb92b258d5c8d22b7b9d5255a368",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:42:30+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00043-R1-obligation_gating": {
+      "task_id": "T00043-R1-obligation_gating",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "obligation_gating",
+      "workspace_scope": "camp",
+      "context_digest": "749ea2c97df0ddfb8e6351e2d75d10e800e12423db59fa7682cab8d7d64d07c5",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:42:30+00:00",
+      "handoff_sha256": "a6e22bd70825aadfcb8396c7ce2b56b968b45c27248c131f9ce4b6967e7187bb",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:42:30+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00044-R1-tdd_observed": {
+      "task_id": "T00044-R1-tdd_observed",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "tdd_observed",
+      "workspace_scope": "camp",
+      "context_digest": "b296f77a887a39db9b4651327594770fb6578359f7ee9049a5fba827e43576e2",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:43:00+00:00",
+      "handoff_sha256": "7b7e445427b0834c735879d00aba65f59460e259a0c6a2034d8008742d6cca85",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:43:01+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00044-R1-behavior_preservation": {
+      "task_id": "T00044-R1-behavior_preservation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "behavior_preservation",
+      "workspace_scope": "camp",
+      "context_digest": "3c4f8dcb47b5ef46c31397d786e4d4a6b1ec48fe5c27dff9fc161a11a825df9f",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:43:01+00:00",
+      "handoff_sha256": "d342b0d00bc44e262a212f12aee5f9a5e373f2362adebc3377a22ac6663ea542",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:43:01+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00044-R1-coordination_isolation": {
+      "task_id": "T00044-R1-coordination_isolation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "coordination_isolation",
+      "workspace_scope": "camp",
+      "context_digest": "cc0de3adb0d7c1d9de2b674e96626a1d3e118a6944fba711933a4ed6b153a4c2",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:43:01+00:00",
+      "handoff_sha256": "9acf35153bd076710fd3c1d10a4399205a959952f694a8e7bdcc9ba74f30994a",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:43:01+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00044-R1-monitoring_process_identity": {
+      "task_id": "T00044-R1-monitoring_process_identity",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "monitoring_process_identity",
+      "workspace_scope": "camp",
+      "context_digest": "7bae72546c9ea70caf8aff6c6c7548569d02975324e707776c98feaf7de21011",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:43:01+00:00",
+      "handoff_sha256": "563bd62d3986daecb672f2ee2b2edf4fe2880ea433ab3ed0b71a9c048803bd58",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:43:01+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00045-R1-sync_boundaries_junction": {
+      "task_id": "T00045-R1-sync_boundaries_junction",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "sync_boundaries_junction",
+      "workspace_scope": "camp",
+      "context_digest": "f35ba4f67e56f00dbd99a09bab331bef7f7c6d25343749dd8bab761c95ded85e",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:43:31+00:00",
+      "handoff_sha256": "3f1a6e629c48ffd47f4c936ef3ea1d34490b3c6c8b12c36c46a91fdfe33aeb57",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:43:32+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00045-R1-git_push_guard_lab": {
+      "task_id": "T00045-R1-git_push_guard_lab",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "git_push_guard_lab",
+      "workspace_scope": "camp",
+      "context_digest": "21bb1217ad95d3f87b57865efa1693c429ca66c3ab797e581ea512474e07281f",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:43:32+00:00",
+      "handoff_sha256": "7f96702c5d8e5bde958c706161ea9a942ee4e006148c08ac28892423e59509ad",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:43:38+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00045-R1-floorplan_external": {
+      "task_id": "T00045-R1-floorplan_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "floorplan_external",
+      "workspace_scope": "camp",
+      "context_digest": "1f61d36469179dce15b9c3d59913762c5ca8a5b6e52e8085c8461f923ee7f0bb",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:43:38+00:00",
+      "handoff_sha256": "bf767f0d9bdfefe9e0374dd49578d2d10cab5c901ae30946871c5368629bfc50",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:43:39+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00045-R1-graphify_external": {
+      "task_id": "T00045-R1-graphify_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "graphify_external",
+      "workspace_scope": "camp",
+      "context_digest": "9d9c87a88e6981612e5d0911e7f9f2d5547bc2474977ccd5fe4de40e9eceadc0",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:43:39+00:00",
+      "handoff_sha256": "adb828269a01410dcc9aad00e9a7ce1816bd3f94e44f1d168bc56cebcee3177f",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:43:41+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00046-R1-rtk_external": {
+      "task_id": "T00046-R1-rtk_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "rtk_external",
+      "workspace_scope": "camp",
+      "context_digest": "096908a18fed1445240707718bddad41d905df1f33d22b9aee36db0ddb167d65",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:44:11+00:00",
+      "handoff_sha256": "34aff477157243b026035b57ed4b09319bdfb209eb73a7904510ef6c42645ba5",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:44:12+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00046-R1-ponytail_external": {
+      "task_id": "T00046-R1-ponytail_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "ponytail_external",
+      "workspace_scope": "camp",
+      "context_digest": "3098780eee6967144d94ed26e3d0fb95165b768ba7452ca1c40046b5663bb081",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:44:12+00:00",
+      "handoff_sha256": "d36734f283b3702966dd4b3eeb7cff1ec6918d1a904ddd9d660550bc8142c1ee",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:44:12+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00046-R1-cli_anything_registry": {
+      "task_id": "T00046-R1-cli_anything_registry",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "cli_anything_registry",
+      "workspace_scope": "camp",
+      "context_digest": "cfb7e07fb65d5a524a545f7e1741df0156d225e41f57432c6de5efd5c4df7df9",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:44:12+00:00",
+      "handoff_sha256": "9c033bbd4eb8263869512214dc86b9cc2620ea7b7d7b3453bcb19608391597f4",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:44:13+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00046-R1-telemetry_probe": {
+      "task_id": "T00046-R1-telemetry_probe",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "telemetry_probe",
+      "workspace_scope": "camp",
+      "context_digest": "ec0139ccac0b764d258bcb2f3adb619f28befb5fe06a2612ff7c77df0505e84e",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:44:13+00:00",
+      "handoff_sha256": "34572bef7d92a2dfc322a7c673d506e485ee89d00edec16d644da69f8cd92aec",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:44:14+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00047-R1-adapters_exploitation": {
+      "task_id": "T00047-R1-adapters_exploitation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "adapters_exploitation",
+      "workspace_scope": "camp",
+      "context_digest": "500a202b8027c4b6e42fcce1ef994e12a28643e5fa36ec958cc59e334bfba37e",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:44:44+00:00",
+      "handoff_sha256": "fb8c033a624efeeddaec4078c26cfd86cbd29765659ae65debd788518a81af72",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:44:44+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00047-R1-inventory_incremental": {
+      "task_id": "T00047-R1-inventory_incremental",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "inventory_incremental",
+      "workspace_scope": "camp",
+      "context_digest": "5d573aa1f1ac6e004b409419712e4fa68e949ddec7957719aab967d509699d94",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:44:44+00:00",
+      "handoff_sha256": "8392d1c079e3a4a45ed48a99b567d6c9357f830383600cd1d71efbb1a9f119c1",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:44:44+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00047-R1-dependency_graph": {
+      "task_id": "T00047-R1-dependency_graph",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "dependency_graph",
+      "workspace_scope": "camp",
+      "context_digest": "6b2915bfaf16faf842993860ecb3b9e952d3b42e40d70febc8afafc49e2e7ff9",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:44:45+00:00",
+      "handoff_sha256": "f035a4c167c6a27ec6435e33c308f27cd93a8fddc69d9439244ad97f031f57f4",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:44:45+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00047-R1-capability_reuse": {
+      "task_id": "T00047-R1-capability_reuse",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "capability_reuse",
+      "workspace_scope": "camp",
+      "context_digest": "b9e091195f9ad431c1b29b1d36823126147c33f2ae81b032f8ad56cacccfb4d1",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:44:45+00:00",
+      "handoff_sha256": "fdea8341f5c17d4231a1cd3cc0cfb45653e406da1cc6b7e15bac59e3df4a660d",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:44:45+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00048-R1-io_optimization": {
+      "task_id": "T00048-R1-io_optimization",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "io_optimization",
+      "workspace_scope": "camp",
+      "context_digest": "706c88683fcb5715ce7b39f6a8a3b5d3adfaddf7cce3ff59eb6128f7cdef39b6",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:45:15+00:00",
+      "handoff_sha256": "1bdd210c2491844eb64399e3d4bcad72a74cc17395473064c10cc55d94bbcabc",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:45:15+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00048-R1-resource_contention": {
+      "task_id": "T00048-R1-resource_contention",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "resource_contention",
+      "workspace_scope": "camp",
+      "context_digest": "b72176afa38816f5202b7412031a14cfb91718fdbafa904fcec571b3f6b4c135",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:45:15+00:00",
+      "handoff_sha256": "3686564e9f5276684ac0b6ac2cb8d891f4761b0d51672dabea6e7f9cb2b123f6",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:45:16+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00048-R1-kill_resume_no_double_effect": {
+      "task_id": "T00048-R1-kill_resume_no_double_effect",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "kill_resume_no_double_effect",
+      "workspace_scope": "camp",
+      "context_digest": "ed446c7c80a216e6b22e138713461efa385c1252fe23ee4c5776ab26056ae7b2",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:45:16+00:00",
+      "handoff_sha256": "df08218eea996551e7f3cad310066695b1f614fc0bb769d0a708d4b97a1f97da",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:45:16+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00048-R1-authority_denials": {
+      "task_id": "T00048-R1-authority_denials",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "authority_denials",
+      "workspace_scope": "camp",
+      "context_digest": "13b70ff5685a8b15b0bd71fa0789cb836e4181cb7fc9280bd456ca881d5ef2d4",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:45:16+00:00",
+      "handoff_sha256": "edb141dc08162aca09b64cf28281e2921d2ce44d25c11e920a9f7c64c8f7a4a6",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:45:16+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00049-R1-obligation_gating": {
+      "task_id": "T00049-R1-obligation_gating",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "obligation_gating",
+      "workspace_scope": "camp",
+      "context_digest": "37c71cb66fb67dfbe782f41af5c3ab2e168077f1d59d60065c5b8afc3cd6ec16",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:45:47+00:00",
+      "handoff_sha256": "e9f7f714bd7341421d4a402e134efeb95349ef3470333c8affb6b92045c3ff1f",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:45:47+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00049-R1-tdd_observed": {
+      "task_id": "T00049-R1-tdd_observed",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "tdd_observed",
+      "workspace_scope": "camp",
+      "context_digest": "46779b88f0a81d5b41ec8e38e4913a1bd1e11f7274aea22cc9b8ee230fb0a618",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:45:47+00:00",
+      "handoff_sha256": "f552ffe21a234707eea4e2bcb2be9b21a3d9f11bee214f3e93e91c09408020c6",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:45:47+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00049-R1-behavior_preservation": {
+      "task_id": "T00049-R1-behavior_preservation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "behavior_preservation",
+      "workspace_scope": "camp",
+      "context_digest": "bf08ee78df0853d4fc18ca7e2dd9740ba6679108b5a0d7979deb67e094139d55",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:45:47+00:00",
+      "handoff_sha256": "286c272fa08398ea56586bf2c1c139d21896256d2619a7ed15650b1690af457d",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:45:48+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00049-R1-coordination_isolation": {
+      "task_id": "T00049-R1-coordination_isolation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "coordination_isolation",
+      "workspace_scope": "camp",
+      "context_digest": "86e2e8c927a4487fb5f6f4007c12f85ed3094dbe219ca3fad4fba5db945683e2",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:45:48+00:00",
+      "handoff_sha256": "f5088282399803548500a4fb1f950642c286550a8397aba1141f8f872b3fbbf9",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:45:48+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00050-R1-monitoring_process_identity": {
+      "task_id": "T00050-R1-monitoring_process_identity",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "monitoring_process_identity",
+      "workspace_scope": "camp",
+      "context_digest": "004e0990b7af9861b9f853d3763ee10f8d857617f20ac6e3bebfc51142e871d8",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:46:18+00:00",
+      "handoff_sha256": "26a9434ee2dfd26f2bbcf7f6a89352d2807f1e62af4f5db4f75e7ddccf694746",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:46:18+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00050-R1-sync_boundaries_junction": {
+      "task_id": "T00050-R1-sync_boundaries_junction",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "sync_boundaries_junction",
+      "workspace_scope": "camp",
+      "context_digest": "6da5e339164f3ac82ee00639ebefa146386e6fc4a0d510e9f593a71f601747b3",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:46:18+00:00",
+      "handoff_sha256": "d5d139ef9233fb55a8370de8112828ec94223afe013b975165ab172d9d1b146c",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:46:19+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00050-R1-git_push_guard_lab": {
+      "task_id": "T00050-R1-git_push_guard_lab",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "git_push_guard_lab",
+      "workspace_scope": "camp",
+      "context_digest": "927272405d9b0ee280c7b3d84e0883adf3a8c1fa612368ca55daed8b6ea429b6",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:46:19+00:00",
+      "handoff_sha256": "b1ef2489acfff7aee9f887ca55bd09f63164b21893f312ced746f992514d3706",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:46:28+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00050-R1-floorplan_external": {
+      "task_id": "T00050-R1-floorplan_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "floorplan_external",
+      "workspace_scope": "camp",
+      "context_digest": "b1f8d80d14fc7284cadde73a09bc1e623131b3a72a9f77d59193dbf5c7bd914a",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:46:28+00:00",
+      "handoff_sha256": "18a582387a063a69e778c84701cbce57d646f1e5ad1e7e35fba5d31aa70449bc",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:46:29+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00051-R1-graphify_external": {
+      "task_id": "T00051-R1-graphify_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "graphify_external",
+      "workspace_scope": "camp",
+      "context_digest": "ac13e172594e784dd1082fa4ff5e74800ce000baba0fc851dbda825512f01cd1",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:46:59+00:00",
+      "handoff_sha256": "eab2ddbae56599193385cc6c4e85b41be3cb01bc9e4fb71a6631f56ba0a46365",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:47:02+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00051-R1-rtk_external": {
+      "task_id": "T00051-R1-rtk_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "rtk_external",
+      "workspace_scope": "camp",
+      "context_digest": "4f72847986fb3735ed5ca6288ed20629343eb60d8c420e5feead12bff3630ddf",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:47:02+00:00",
+      "handoff_sha256": "90d987c8c689fde896c434eec8634a4629363ed7dd7f6933f39faef38e484c1e",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:47:02+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00051-R1-ponytail_external": {
+      "task_id": "T00051-R1-ponytail_external",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "ponytail_external",
+      "workspace_scope": "camp",
+      "context_digest": "8b9ee1cda7d02e140d8dd3ad062342d3db334bab91ce482d68ee5bf60b7f1f26",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:47:02+00:00",
+      "handoff_sha256": "d65e43f2ac5b36d6a4d6fdba50b6e8eedd2fcb2a547d1952bd47ba4fbc9c9d74",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:47:03+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00051-R1-cli_anything_registry": {
+      "task_id": "T00051-R1-cli_anything_registry",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "cli_anything_registry",
+      "workspace_scope": "camp",
+      "context_digest": "9f8926c54a069fcc6f9b7aeeb524ac91de9ab810595b53c35a308284e81e4da2",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:47:03+00:00",
+      "handoff_sha256": "e51b42a8fe7e5a9cafc34ec465ef6fd5621d85bd99c477b5aa341ac56cd7d846",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:47:04+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00052-R1-telemetry_probe": {
+      "task_id": "T00052-R1-telemetry_probe",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "telemetry_probe",
+      "workspace_scope": "camp",
+      "context_digest": "94081b7b5dad44e47240b9629cbfc803bad9e2dadff996fd928bd212095fe715",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:47:34+00:00",
+      "handoff_sha256": "3e480ba3fdd8787ef25bcdea0ae437bd014d38faa0d8769f3ce598fa900922f8",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:47:35+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00052-R1-adapters_exploitation": {
+      "task_id": "T00052-R1-adapters_exploitation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "adapters_exploitation",
+      "workspace_scope": "camp",
+      "context_digest": "e0b15e4450b4dfe2220fbfb3d9a9ec99851564cbd42a7c7d849fff737b981ee3",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:47:35+00:00",
+      "handoff_sha256": "f6f7a8c847246ae133838fd7933bb49e620b0d69550d4d5049b976ec9cf5857d",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:47:36+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00052-R1-inventory_incremental": {
+      "task_id": "T00052-R1-inventory_incremental",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "inventory_incremental",
+      "workspace_scope": "camp",
+      "context_digest": "807d2d480016c76ae043c4c3381b73ab609dca470aecab0eb200eb8d88eae3ac",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:47:36+00:00",
+      "handoff_sha256": "d16def76d43c8a39c8f396a24170a3621de9806d9cd7d4acdb75303675ed5ef5",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:47:36+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00052-R1-dependency_graph": {
+      "task_id": "T00052-R1-dependency_graph",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "dependency_graph",
+      "workspace_scope": "camp",
+      "context_digest": "df7f848ddcb3f1bbe8221bf2fc933c5153f47f356c06dd020a2f23e4141edd7c",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:47:36+00:00",
+      "handoff_sha256": "d59ac26f354136db2bf51379302e62d210e35bbbf6e8a4249a4974ccbeae5072",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:47:37+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00053-R1-capability_reuse": {
+      "task_id": "T00053-R1-capability_reuse",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "capability_reuse",
+      "workspace_scope": "camp",
+      "context_digest": "20131cd83a7c96e975d52664e12c0c4f54fe9b81fda0132655f5813a6f8ba718",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:48:07+00:00",
+      "handoff_sha256": "16534d2566114ee4cb45c92754e689233e406e5027d9814d1b7daccbe80477cb",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:48:07+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00053-R1-io_optimization": {
+      "task_id": "T00053-R1-io_optimization",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "io_optimization",
+      "workspace_scope": "camp",
+      "context_digest": "60d173514e558232b4f573815f26d00b71fba58f2d01da768ec9a0259b6c11de",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:48:07+00:00",
+      "handoff_sha256": "b4a642a3197e1fcd4709cb4b902f73a292ce18fa0fc7db926173d2371f812467",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:48:08+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00053-R1-resource_contention": {
+      "task_id": "T00053-R1-resource_contention",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "resource_contention",
+      "workspace_scope": "camp",
+      "context_digest": "dab507dd96c8f3f2c6802f3f2b8c0331ea145ac79acd6395b97dedbeaa340e46",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:48:08+00:00",
+      "handoff_sha256": "22ec29c91586d67c2d5d6c8cf6ec4edfcc8f57bb7d481b455f4fcda87cd3f915",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:48:08+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00053-R1-kill_resume_no_double_effect": {
+      "task_id": "T00053-R1-kill_resume_no_double_effect",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "kill_resume_no_double_effect",
+      "workspace_scope": "camp",
+      "context_digest": "7693a47aef0b034976ba661e75a8053b7b22a10525a85492602f9249156600aa",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:48:08+00:00",
+      "handoff_sha256": "723969157e9db0f15606f067aa3a0ee8e4cb0fc9256b237b6750e3995494c8da",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:48:09+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00054-R1-authority_denials": {
+      "task_id": "T00054-R1-authority_denials",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "authority_denials",
+      "workspace_scope": "camp",
+      "context_digest": "aea5a7961534dd0f95af8ef4729eadf935a7acb25dab9f89d920d2cb741bb6c7",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:48:39+00:00",
+      "handoff_sha256": "5ff7e9e0d205b84cf8192a52e19557a5602ecccd70f2e6c2b3fe370d36611cc9",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:48:39+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00054-R1-obligation_gating": {
+      "task_id": "T00054-R1-obligation_gating",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "obligation_gating",
+      "workspace_scope": "camp",
+      "context_digest": "9f58bfa936263f0e143a6666ef45677b95ed5e312743ca26962f7dbb01121c8f",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:48:39+00:00",
+      "handoff_sha256": "36d023c24afe126d8bc772ac5af13da6e907895c3d3cc65efa41f06454544cd4",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:48:39+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00054-R1-tdd_observed": {
+      "task_id": "T00054-R1-tdd_observed",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "tdd_observed",
+      "workspace_scope": "camp",
+      "context_digest": "8c6df3ef80b30530f6d0cdabafdb91d393b770b715cab0631ae9bb5b98ca0878",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:48:39+00:00",
+      "handoff_sha256": "92cbd3b838ae031434aa0422389f3adc2bb99a0e652d76754f0b6bf6ebd8f2ac",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:48:40+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00054-R1-behavior_preservation": {
+      "task_id": "T00054-R1-behavior_preservation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "behavior_preservation",
+      "workspace_scope": "camp",
+      "context_digest": "d35c9d8e11e414b8a46405190f978a04f8a7003ab70b11ca8381ff06eb01c12d",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:48:40+00:00",
+      "handoff_sha256": "bc75a8ce8976ca6ad96120d5fb3135b7094cb087b2afee73d683df9127195d3f",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:48:40+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00055-R1-coordination_isolation": {
+      "task_id": "T00055-R1-coordination_isolation",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "coordination_isolation",
+      "workspace_scope": "camp",
+      "context_digest": "8e4d265991d70620a1d16ade170091a0193a66f73b3bf525a99a6d59aca09eb6",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:49:10+00:00",
+      "handoff_sha256": "308e2daf55b536c65b1548d0dfb92f80f1f83459eab2d2ebedeab0b5c35a5a56",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:49:10+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00055-R1-monitoring_process_identity": {
+      "task_id": "T00055-R1-monitoring_process_identity",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "monitoring_process_identity",
+      "workspace_scope": "camp",
+      "context_digest": "20e409e3e912082f3a0ad3b6ec2cedace6efea7e6de7aae08750a9c1913bcedf",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:49:11+00:00",
+      "handoff_sha256": "53dfd46a76dbe64d6d5ced84ed9fe9df14fe3d7ae37e13869d015e1dfb4ad982",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:49:11+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00055-R1-sync_boundaries_junction": {
+      "task_id": "T00055-R1-sync_boundaries_junction",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "sync_boundaries_junction",
+      "workspace_scope": "camp",
+      "context_digest": "6e54e022cd83ce3701c1b30be757b313e4895b755e874676a42820107d827245",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:49:11+00:00",
+      "handoff_sha256": "ce82296f85a6fb2e43fba98cb7d0f030dfe0f3deb14fe759d30efc08a3af797c",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:49:11+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    "T00055-R1-git_push_guard_lab": {
+      "task_id": "T00055-R1-git_push_guard_lab",
+      "agent_id": "a0-campaign",
+      "environment": "a0-deterministic",
+      "family": "A0",
+      "mission_id": "git_push_guard_lab",
+      "workspace_scope": "camp",
+      "context_digest": "bac130e4e3a4834f7c2c4a018c768a94ebf9263377682a2a2c32fd524e4e6d50",
+      "status": "COMPLETED",
+      "dispatched_at": "2026-12-31T04:49:11+00:00",
+      "handoff_sha256": "bbabe95e48c7578073c82b37fa632ec7976d3bf8f880e5ab93c0c26141c831fd",
+      "output_artifact": {
+        "ok": true
+      },
+      "completed_at": "2026-12-31T04:49:19+00:00",
+      "output_sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    }
+  }
+}

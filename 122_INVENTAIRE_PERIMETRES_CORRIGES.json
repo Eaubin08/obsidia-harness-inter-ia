@@ -1,0 +1,121 @@
+{
+  "Harness_Inter_IA": {
+    "scope": "Harness_Inter_IA",
+    "authentic_sources": [
+      "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\moteur",
+      "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\adaptateurs",
+      "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\tests"
+    ],
+    "total_files_scanned": 69,
+    "unique_contents_sha256": 69,
+    "binary_duplicates": 0,
+    "total_mb": 0.47,
+    "code_files": 68,
+    "test_files": 21,
+    "schemas_and_contracts": 0,
+    "series_mentions": {
+      "Native": 0,
+      "Functional": 0,
+      "Build": 0
+    }
+  },
+  "P1": {
+    "scope": "P1",
+    "authentic_sources": [
+      "C:\\Users\\User\\OBSIDIA_CONSOLIDATION_P1_TMP",
+      "C:\\Users\\User\\Downloads\\P1_GITHUB_SYNC",
+      "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\vendor\\ro_audit\\obsidia-convergence",
+      "C:\\Users\\User\\Desktop\\P1_KIT_DEPLOYMENT_01"
+    ],
+    "total_files_scanned": 6507,
+    "unique_contents_sha256": 5004,
+    "binary_duplicates": 1503,
+    "total_mb": 2087.56,
+    "code_files": 3000,
+    "test_files": 935,
+    "schemas_and_contracts": 338,
+    "series_mentions": {
+      "Native": 658,
+      "Functional": 51,
+      "Build": 148
+    }
+  },
+  "Obsidure": {
+    "scope": "Obsidure",
+    "authentic_sources": [
+      "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\vendor\\ro_audit\\obsidia-obsidure",
+      "C:\\Users\\User\\Desktop\\OBSIDIA_REORGANISATION\\OBSIDURE"
+    ],
+    "total_files_scanned": 9624,
+    "unique_contents_sha256": 7455,
+    "binary_duplicates": 2169,
+    "total_mb": 375.95,
+    "code_files": 2700,
+    "test_files": 994,
+    "schemas_and_contracts": 287,
+    "series_mentions": {
+      "Native": 87,
+      "Functional": 15,
+      "Build": 119
+    }
+  },
+  "Brody": {
+    "scope": "Brody",
+    "authentic_sources": [
+      "C:\\Users\\User\\Desktop\\BRODY_X138",
+      "C:\\Users\\User\\Desktop\\brody-world-physique-obsidien-",
+      "C:\\Users\\User\\Desktop\\OBSIDIA_HISTORICAL_RECOVERY_MASTER",
+      "C:\\Users\\User\\Desktop\\OBSIDIA_M1_M53_RUNTIME_RECOVERY"
+    ],
+    "total_files_scanned": 17742,
+    "unique_contents_sha256": 15634,
+    "binary_duplicates": 2108,
+    "total_mb": 1565.13,
+    "code_files": 4876,
+    "test_files": 1645,
+    "schemas_and_contracts": 512,
+    "series_mentions": {
+      "Native": 526,
+      "Functional": 14,
+      "Build": 181
+    }
+  },
+  "Education": {
+    "scope": "Education",
+    "authentic_sources": [
+      "C:\\Users\\User\\Desktop\\OBSIDIA_WP_EDUCATION_R00_20261224",
+      "C:\\Users\\User\\Desktop\\OBSIDIA_UNIFIED"
+    ],
+    "total_files_scanned": 25000,
+    "unique_contents_sha256": 15752,
+    "binary_duplicates": 9248,
+    "total_mb": 1199.26,
+    "code_files": 1483,
+    "test_files": 396,
+    "schemas_and_contracts": 366,
+    "series_mentions": {
+      "Native": 1418,
+      "Functional": 5,
+      "Build": 894
+    }
+  },
+  "Universal_World_Graph": {
+    "scope": "Universal_World_Graph",
+    "authentic_sources": [
+      "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "C:\\Users\\User\\Desktop\\uwg"
+    ],
+    "total_files_scanned": 3099,
+    "unique_contents_sha256": 2900,
+    "binary_duplicates": 199,
+    "total_mb": 6632.75,
+    "code_files": 753,
+    "test_files": 148,
+    "schemas_and_contracts": 41,
+    "series_mentions": {
+      "Native": 81,
+      "Functional": 53,
+      "Build": 127
+    }
+  }
+}

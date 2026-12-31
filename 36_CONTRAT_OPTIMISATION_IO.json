@@ -1,0 +1,23 @@
+{
+  "schema": "lot14/io-optimization-contract/1",
+  "owner": "moteur/lot14_io_optimizer.py",
+  "pipeline": [
+    "Mission autorisée",
+    "Résolution de capacité",
+    "Réservation des ressources",
+    "Validation PRE",
+    "Exécution native",
+    "Capture fidèle de la sortie",
+    "Classification",
+    "Optimisation conditionnelle",
+    "Vérification de conservation",
+    "Transmission ciblée",
+    "Receipt",
+    "Persistance et checkpoint"
+  ],
+  "invariants": {
+    "raw_proof_never_mutated": true,
+    "optimization_confers_no_authority": true,
+    "lot10_and_lot12_sovereign": true
+  }
+}

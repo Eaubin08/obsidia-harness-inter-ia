@@ -1,0 +1,1 @@
+{"all_ok": true, "stage_results": "C:\\Users\\User\\Desktop\\LOT10_CONVERGENCE_FINALE_20261230\\qualification\\wmi_stage_results.json"}

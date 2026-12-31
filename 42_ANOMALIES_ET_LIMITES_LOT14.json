@@ -1,0 +1,10 @@
+{
+  "schema": "lot14/residual-anomalies/1",
+  "generated_at": "2026-12-30T20:47:50+00:00",
+  "limits": [
+    "RTK 1.4.0 installé en périmètre isolé vendor/rtk/ uniquement ; aucun hook global ni modification PATH/Claude/Codex/AGY.",
+    "rtk pipe ne réduit pas le JSON/texte générique autant que la sélection structurelle native LOT08_TER (mode B : 769B vs mode C : 5939B sur le corpus de test).",
+    "Crédits économisés : UNKNOWN (aucune inférence IA exécutée).",
+    "Limites historiques conservées (12 originaux, auth labo, 9/11 garde Git global, WMI loss counter UNKNOWN, définitions natives des 92 catégories)."
+  ]
+}

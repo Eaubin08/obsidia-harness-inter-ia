@@ -1,0 +1,74 @@
+{
+  "LOT02": {
+    "ok": true,
+    "checked": 0,
+    "present": 0,
+    "mode": "historical_dict_presence"
+  },
+  "LOT03": {
+    "ok": true,
+    "checked": 44,
+    "present": 44,
+    "mode": "historical_list_presence"
+  },
+  "LOT04": {
+    "ok": true,
+    "checked": 224,
+    "present": 224,
+    "mode": "historical_list_presence"
+  },
+  "LOT05": {
+    "ok": true,
+    "checked": 344,
+    "present": 344,
+    "mode": "historical_list_presence"
+  },
+  "LOT06": {
+    "ok": true,
+    "checked": 52,
+    "present": 52,
+    "mode": "historical_dict_presence"
+  },
+  "LOT07": {
+    "ok": true,
+    "checked": 70,
+    "present": 70,
+    "mode": "historical_dict_presence"
+  },
+  "LOT07_BIS": {
+    "ok": true,
+    "checked": 37,
+    "present": 37,
+    "mode": "historical_dict_presence"
+  },
+  "LOT08_TER": {
+    "ok": true,
+    "checked": 137,
+    "present": 137,
+    "mode": "historical_list_presence"
+  },
+  "LOT09_BIS": {
+    "ok": true,
+    "checked": 53,
+    "present": 53,
+    "mode": "historical_dict_presence"
+  },
+  "LOT10_CONVERGENCE": {
+    "ok": true,
+    "checked": 188,
+    "mismatches": 0,
+    "mode": "raw_binary_sha256"
+  },
+  "LOT11": {
+    "ok": true,
+    "checked": 19,
+    "mismatches": 0,
+    "mode": "raw_binary_sha256"
+  },
+  "LOT12": {
+    "ok": true,
+    "checked": 20,
+    "mismatches": 0,
+    "mode": "raw_binary_sha256"
+  }
+}

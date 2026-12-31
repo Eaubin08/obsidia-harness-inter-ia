@@ -1,0 +1,68 @@
+{
+  "schema": "obsidia/maturity-contract/1",
+  "initial_scopes": [
+    "P1",
+    "Brody",
+    "Obsidure",
+    "Education",
+    "Universal_World_Graph",
+    "GPS_Defense_Aviation",
+    "Harness_Inter_IA",
+    "Obsidia_Tooling"
+  ],
+  "dimensions": [
+    "patrimoniale",
+    "architecturale",
+    "fonctionnelle",
+    "cognitive",
+    "epistemique",
+    "memorielle",
+    "scientifique",
+    "educative",
+    "linguistique",
+    "cooperative",
+    "operationnelle",
+    "probatoire"
+  ],
+  "maturity_levels": [
+    "DECLARE",
+    "PRESENT",
+    "REUNI",
+    "RACCORDE",
+    "EXECUTE_NATIVEMENT",
+    "CONSOMME_FONCTIONNELLEMENT",
+    "INFLUENCE_DEMONTREE",
+    "QUALIFIE",
+    "STABILISE",
+    "EXPLOITE_REELLEMENT"
+  ],
+  "compatibility_v1": {
+    "DECLARE": "DECLARATION",
+    "PRESENT": "PRESENCE",
+    "REUNI": "PRESENCE",
+    "RACCORDE": "EXECUTION",
+    "EXECUTE_NATIVEMENT": "EXECUTION",
+    "CONSOMME_FONCTIONNELLEMENT": "FUNCTIONAL_CONSUMPTION",
+    "INFLUENCE_DEMONTREE": "FUNCTIONAL_CONSUMPTION",
+    "QUALIFIE": "QUALIFICATION",
+    "STABILISE": "QUALIFICATION",
+    "EXPLOITE_REELLEMENT": "REAL_EXPLOITATION"
+  },
+  "qualification_states": [
+    "PREUVE_EXISTANTE_VALIDE",
+    "PREUVE_A_CORROBORER",
+    "PREUVE_OBSOLETE",
+    "TEST_DISPONIBLE_NON_EXECUTE",
+    "TEST_ECHOUE",
+    "DEPENDANCE_MANQUANTE",
+    "TEST_ABSENT",
+    "EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE",
+    "QUALIFICATION_DIFFERE"
+  ],
+  "rules": {
+    "no_synthetic_global_score_when_denominator_unknown": true,
+    "never_auto_repair_during_audit_or_qualification": true,
+    "continue_independent_missions_when_one_blocked": true,
+    "zero_llm_required": true
+  }
+}

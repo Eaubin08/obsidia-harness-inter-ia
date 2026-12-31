@@ -1,0 +1,53 @@
+{
+  "schema": "lot15/external-tools-qualification/1",
+  "status": "QUALIFIED_ISOLATED_WITH_AUTONOMOUS_TOOLING_FIX",
+  "global_config_mutation": false,
+  "obsidia_tooling": {
+    "repo": "https://github.com/Eaubin08/obsidia-tooling",
+    "branch": "integration/harness-lots01-14",
+    "remote_sha": "6983f794e2b360ab60e88b8d728f3f15930f1129",
+    "autonomous_import_fix": "Removed implicit `from moteur.storage import canonical_hash, utc_now` in `obsidia_tooling/harness/lot15_graphify.py` using stdlib `_utc_now()` and `_canonical_hash()`.",
+    "isolated_venv_result": "49/49 PASS in 14.018s (`ot_isolated_venv` with `obsidia-tooling[harness-crypto]` and `setuptools`, no Harness path on sys.path)"
+  },
+  "external_tools": {
+    "rtk": {
+      "official_source": "https://github.com/rtk-ai/rtk",
+      "version": "1.4.0",
+      "license": "Apache-2.0",
+      "isolated_location": "vendor/rtk/rtk.exe",
+      "native_execution": "Executed `rtk git log -n 1`, `rtk json`, `rtk err`, `rtk test`, `rtk gain` in isolated `$env:TEMP/rtk_native_lab` (exit=0, 4 commands tracked).",
+      "comparison": "COMPLEMENTARY — CLI token filtering already integrated in `moteur/lot14_io_optimizer.py` (modes C/D) under Harness preservation contract."
+    },
+    "graphifyy": {
+      "official_source": "PyPI `graphifyy` / GitHub `Graphify-Labs/graphify`",
+      "version": "0.9.139",
+      "license": "Apache-2.0",
+      "dependencies": ["networkx", "numpy", "pyyaml", "rapidfuzz", "tree-sitter", "25 language grammars"],
+      "isolated_location": "vendor/ext_tools_lab/graphify_venv",
+      "native_execution": "Executed `collect_files`, `extract`, `build_from_json`, `cluster`, `god_nodes`, `to_json` on `$env:TEMP/graphify_native_lab` (2 files, 6 nodes, 4 edges, 3 communities) and `graphify.exe explain Worker` (exit=0).",
+      "comparison": "SUPERIOR_FOR_MULTILANG_AST_AND_COMMUNITIES / COMPLEMENTARY — Graphify excels at multi-language tree-sitter extraction, community clustering, and god-node explanation; `obsidia-tooling` + `lot15_graphify` adds patrimonial SHA-256 provenance and `ATTESTED_FUNCTIONAL` vs `CANDIDATE_NOT_ATTESTED` rigor."
+    },
+    "superpowers": {
+      "official_source": "https://github.com/obra/superpowers",
+      "version": "7.1.0",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "isolated_location": "vendor/ext_tools_lab/superpowers",
+      "native_execution": "Validated 15/15 `skills/*/SKILL.md` YAML frontmatter blocks.",
+      "comparison": "REDUNDANT_FOR_HARNESS_ORCHESTRATION / COMPLEMENTARY_FOR_WORKFLOW_SKILLS — Execution/verification/subagent gates are already enforced mechanically by LOT09/LOT10/LOT12; reusable as prompt discipline (`brainstorming`, `writing-plans`, `using-git-worktrees`)."
+    },
+    "ponytail": {
+      "official_source": "https://github.com/DietrichGebert/ponytail",
+      "version": "5.4.0",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "license": "MIT",
+      "isolated_location": "vendor/ext_tools_lab/ponytail",
+      "native_execution": "Executed `node --test tests/correctness.test.js tests/behavior.test.js` -> 25/25 PASS (16506.16ms).",
+      "comparison": "COMPLEMENTARY_FOR_YAGNI_AND_BEHAVIOR_BENCHMARKS — Provides YAGNI/anti-overengineering discipline (`ponytail:*` debt markers) and behavioral regression probes not duplicated by Harness."
+    }
+  },
+  "lot16_to_lot26_blocker": {
+    "status": "MISSING_LOCAL_SPECIFICATION",
+    "detail": "All local `PLAN_DIRECTEUR_INTER_IA_26_LOTS.md` files (1122 bytes) only contain the LOT08-LOT10 extract. LOT16-LOT26 definitions are not present on disk."
+  }
+}

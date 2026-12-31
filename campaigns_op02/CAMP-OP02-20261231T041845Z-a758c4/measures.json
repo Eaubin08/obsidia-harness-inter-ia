@@ -1,0 +1,157 @@
+{
+  "schema": "operational-02/measures/1",
+  "missions_by_type": {
+    "resource_contention": {
+      "runs": 11,
+      "ok": 11
+    },
+    "kill_resume_no_double_effect": {
+      "runs": 11,
+      "ok": 11
+    },
+    "authority_denials": {
+      "runs": 11,
+      "ok": 11
+    },
+    "obligation_gating": {
+      "runs": 11,
+      "ok": 11
+    },
+    "tdd_observed": {
+      "runs": 11,
+      "ok": 11
+    },
+    "behavior_preservation": {
+      "runs": 11,
+      "ok": 11
+    },
+    "coordination_isolation": {
+      "runs": 11,
+      "ok": 11
+    },
+    "monitoring_process_identity": {
+      "runs": 11,
+      "ok": 11
+    },
+    "sync_boundaries_junction": {
+      "runs": 11,
+      "ok": 11
+    },
+    "git_push_guard_lab": {
+      "runs": 11,
+      "ok": 11
+    },
+    "floorplan_external": {
+      "runs": 10,
+      "ok": 10
+    },
+    "graphify_external": {
+      "runs": 10,
+      "ok": 10
+    },
+    "rtk_external": {
+      "runs": 10,
+      "ok": 10
+    },
+    "ponytail_external": {
+      "runs": 10,
+      "ok": 10
+    },
+    "cli_anything_registry": {
+      "runs": 10,
+      "ok": 10
+    },
+    "telemetry_probe": {
+      "runs": 10,
+      "ok": 10
+    },
+    "adapters_exploitation": {
+      "runs": 10,
+      "ok": 10
+    },
+    "inventory_incremental": {
+      "runs": 10,
+      "ok": 10
+    },
+    "dependency_graph": {
+      "runs": 10,
+      "ok": 10
+    },
+    "capability_reuse": {
+      "runs": 10,
+      "ok": 10
+    },
+    "io_optimization": {
+      "runs": 10,
+      "ok": 10
+    }
+  },
+  "operations_delegated_to_a0_agent_completed": 220,
+  "operations_delegated_total": 220,
+  "llm_calls_observable": 0,
+  "llm_calls_note": "Aucune mission n'invoque d'API d'inférence ; les CLI fournisseur ne sont lancées qu'avec --version. Télémétrie fournisseur : UNKNOWN.",
+  "human_interventions_during_campaign": 0,
+  "context_economy_by_mode": {
+    "pass_output:B": {
+      "bytes_read": 3860,
+      "bytes_transmitted": 3860,
+      "reduction_pct": 0.0
+    },
+    "pass_output:C": {
+      "bytes_read": 3860,
+      "bytes_transmitted": 3860,
+      "reduction_pct": 0.0
+    },
+    "pass_output:D": {
+      "bytes_read": 3860,
+      "bytes_transmitted": 3860,
+      "reduction_pct": 0.0
+    },
+    "pass_output:E": {
+      "bytes_read": 3860,
+      "bytes_transmitted": 0,
+      "reduction_pct": 100.0
+    },
+    "pass_output:F": {
+      "bytes_read": 3860,
+      "bytes_transmitted": 3860,
+      "reduction_pct": 0.0
+    },
+    "failing_output:B": {
+      "bytes_read": 22980,
+      "bytes_transmitted": 1150,
+      "reduction_pct": 95.0
+    },
+    "failing_output:C": {
+      "bytes_read": 22980,
+      "bytes_transmitted": 23050,
+      "reduction_pct": -0.3
+    },
+    "failing_output:D": {
+      "bytes_read": 22980,
+      "bytes_transmitted": 1220,
+      "reduction_pct": 94.69
+    },
+    "failing_output:E": {
+      "bytes_read": 22980,
+      "bytes_transmitted": 0,
+      "reduction_pct": 100.0
+    },
+    "failing_output:F": {
+      "bytes_read": 22980,
+      "bytes_transmitted": 1150,
+      "reduction_pct": 95.0
+    }
+  },
+  "context_economy_note": "Octets de sortie de commandes réelles transmis vs lus ; aucune économie de crédits fournisseur déclarée (UNKNOWN).",
+  "durable_effects": {
+    "ledger_lines": 220,
+    "campaign_dir_bytes_peak": 933813,
+    "interruptions_detected": 0,
+    "process_runs": 1
+  },
+  "elapsed_active_s": 1800.2,
+  "missions_total": 220,
+  "missions_failed": 0,
+  "modules_with_calls": 20
+}

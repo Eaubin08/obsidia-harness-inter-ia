@@ -1,0 +1,14 @@
+{
+  "schema": "lot13/lot09-registry-restitution-proof/1",
+  "source_path": "C:\\Users\\User\\Desktop\\LOT09_AGENTS_DELEGATION_INTER_IA_20261229\\13_REGISTRE_AGENTS_INITIAUX.json",
+  "destination_path": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\runtimes\\LOT09_BIS_CORRECTIONS_20261230\\13_REGISTRE_AGENTS_INITIAUX.json",
+  "source_sha256": "46bc0ce9e49e2cfee66059af036974070a874cbf62413fe0fc535d48dff9b8af",
+  "destination_sha256": "46bc0ce9e49e2cfee66059af036974070a874cbf62413fe0fc535d48dff9b8af",
+  "byte_identical": true,
+  "root_cause": [
+    "omission_de_restitution_dans_LOT09_BIS_CORRECTIONS_20261230",
+    "mauvaise_racine_laboratoire"
+  ],
+  "before_failure": "FileNotFoundError: 13_REGISTRE_AGENTS_INITIAUX.json (rc=1)",
+  "after_isolated_rc": 0
+}

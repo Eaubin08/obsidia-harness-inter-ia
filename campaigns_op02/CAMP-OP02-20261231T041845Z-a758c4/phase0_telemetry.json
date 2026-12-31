@@ -1,0 +1,34 @@
+{
+  "schema": "operational-02/telemetry/1",
+  "clis": {
+    "agy": {
+      "detected": true,
+      "cli": "agy",
+      "path": "C:\\Users\\User\\AppData\\Local\\agy\\bin\\agy.EXE",
+      "returncode": 0,
+      "version_output": "1.6.6",
+      "elapsed_s": 0.331
+    },
+    "claude_code": {
+      "detected": true,
+      "cli": "claude",
+      "path": "C:\\Users\\User\\.local\\bin\\claude.EXE",
+      "returncode": 0,
+      "version_output": "2.1.358 (Claude Code)",
+      "elapsed_s": 0.083
+    },
+    "codex": {
+      "detected": true,
+      "cli": "codex",
+      "path": "C:\\Users\\User\\AppData\\Roaming\\npm\\codex.CMD",
+      "returncode": 0,
+      "version_output": "codex-cli 0.175.0",
+      "elapsed_s": 0.285
+    }
+  },
+  "provider_quota_tokens_credits": "UNKNOWN",
+  "reason": "aucune source de télémétrie fournisseur lisible sans inférence ni lecture de secrets ; non inventée",
+  "router_policy": {
+    "unknown_telemetry_cloud_allowed": false
+  }
+}

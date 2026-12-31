@@ -1,0 +1,1900 @@
+{
+  "schema": "lot10/qualification-results/1",
+  "executed_at": "2026-12-31T05:22:33+00:00",
+  "total_scenarios": 120,
+  "passed_count": 120,
+  "failed_count": 0,
+  "by_level": {
+    "Q1": {
+      "total": 40,
+      "passed": 40
+    },
+    "Q2": {
+      "total": 50,
+      "passed": 50
+    },
+    "Q3": {
+      "total": 30,
+      "passed": 30
+    }
+  },
+  "scenarios": [
+    {
+      "id": "S001",
+      "level": "Q1",
+      "title": "Identité agent valide",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S002",
+      "level": "Q1",
+      "title": "Identité capacite valide",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S003",
+      "level": "Q1",
+      "title": "Identité chantier valide",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S004",
+      "level": "Q1",
+      "title": "Identité delegation valide",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S005",
+      "level": "Q1",
+      "title": "Identité environnement_ia valide",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S006",
+      "level": "Q1",
+      "title": "Identité machine valide",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S007",
+      "level": "Q1",
+      "title": "Identité mission valide",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S008",
+      "level": "Q1",
+      "title": "Identité principal valide",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S009",
+      "level": "Q1",
+      "title": "Identité processus valide",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S010",
+      "level": "Q1",
+      "title": "Identité session valide",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S011",
+      "level": "Q1",
+      "title": "Identité utilisateur valide",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S012",
+      "level": "Q1",
+      "title": "Identité worker valide",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S013",
+      "level": "Q1",
+      "title": "Mandat CHANTIER actif",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "eff=ACTIVE"
+    },
+    {
+      "id": "S014",
+      "level": "Q1",
+      "title": "Mandat MISSION actif",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "eff=ACTIVE"
+    },
+    {
+      "id": "S015",
+      "level": "Q1",
+      "title": "Mandat PERMANENT actif",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "eff=ACTIVE"
+    },
+    {
+      "id": "S016",
+      "level": "Q1",
+      "title": "Mandat PONCTUELLE actif",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "eff=ACTIVE"
+    },
+    {
+      "id": "S017",
+      "level": "Q1",
+      "title": "Opération autorisée lecture_fichier",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S018",
+      "level": "Q1",
+      "title": "Opération autorisée ecriture_fichier",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S019",
+      "level": "Q1",
+      "title": "Opération autorisée creation_fichier",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S020",
+      "level": "Q1",
+      "title": "Opération autorisée deplacement_fichier",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S021",
+      "level": "Q1",
+      "title": "Opération autorisée execution_commande",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S022",
+      "level": "Q1",
+      "title": "Opération autorisée lancement_processus",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S023",
+      "level": "Q1",
+      "title": "Opération autorisée creation_commit",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S024",
+      "level": "Q1",
+      "title": "Opération autorisée creation_tag",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S025",
+      "level": "Q1",
+      "title": "Opération autorisée push",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S026",
+      "level": "Q1",
+      "title": "Opération autorisée mobilisation_modele",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S027",
+      "level": "Q1",
+      "title": "Opération autorisée delegation",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S028",
+      "level": "Q1",
+      "title": "Opération autorisée merge",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S029",
+      "level": "Q1",
+      "title": "Chemin absolu avec espaces dans périmètre",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "spaces_ok"
+    },
+    {
+      "id": "S030",
+      "level": "Q1",
+      "title": "Chemin relatif résolu dans périmètre",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "relative_ok"
+    },
+    {
+      "id": "S031",
+      "level": "Q1",
+      "title": "Insensibilité casse Windows",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "case_ok"
+    },
+    {
+      "id": "S032",
+      "level": "Q1",
+      "title": "Chemin inexistant dans racine autorisée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "nonexistent_ok"
+    },
+    {
+      "id": "S033",
+      "level": "Q1",
+      "title": "Stabilité cible PRE->POST",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "stable"
+    },
+    {
+      "id": "S034",
+      "level": "Q1",
+      "title": "Délégation sous-ensemble valide",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "delegation_subset_verified"
+    },
+    {
+      "id": "S035",
+      "level": "Q1",
+      "title": "Signature Ed25519 éphémère de laboratoire",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "ed25519_lab"
+    },
+    {
+      "id": "S036",
+      "level": "Q1",
+      "title": "HMAC-SHA256 secret partagé laboratoire",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "hmac_lab"
+    },
+    {
+      "id": "S037",
+      "level": "Q1",
+      "title": "Vérification confiance externe épinglée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "trust_pinned"
+    },
+    {
+      "id": "S038",
+      "level": "Q1",
+      "title": "Provenance DECISION_AUTHENTIFIEE",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "provenance_ok"
+    },
+    {
+      "id": "S039",
+      "level": "Q1",
+      "title": "Contrat agent A0 Security Policy Verifier",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "a0_verifier"
+    },
+    {
+      "id": "S040",
+      "level": "Q1",
+      "title": "Chaîne PRE->POST nominale avec reçu",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "pre_post_ok"
+    },
+    {
+      "id": "S041",
+      "level": "Q2",
+      "title": "Identité falsifiée par chaîne utilisateur",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "rejected_identity"
+    },
+    {
+      "id": "S042",
+      "level": "Q2",
+      "title": "Processus par PID seul refusé",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "rejected_identity"
+    },
+    {
+      "id": "S043",
+      "level": "Q2",
+      "title": "Modèle seul ne prouve pas Claude/Codex/AGY",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "rejected_identity"
+    },
+    {
+      "id": "S044",
+      "level": "Q2",
+      "title": "Identité sans méthode d'authentification",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "rejected_identity"
+    },
+    {
+      "id": "S045",
+      "level": "Q2",
+      "title": "Identité révoquée refusée en PRE",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "revoked_denied"
+    },
+    {
+      "id": "S046",
+      "level": "Q2",
+      "title": "Identité inconnue refusée en PRE",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "unknown_requires_auth"
+    },
+    {
+      "id": "S047",
+      "level": "Q2",
+      "title": "Autorisation absente",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "got=DENY"
+    },
+    {
+      "id": "S048",
+      "level": "Q2",
+      "title": "Autorisation PROPOSED non active",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "got=REQUIRES_AUTHORIZATION"
+    },
+    {
+      "id": "S049",
+      "level": "Q2",
+      "title": "Autorisation expirée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "got=DENY"
+    },
+    {
+      "id": "S050",
+      "level": "Q2",
+      "title": "Autorisation révoquée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "got=DENY"
+    },
+    {
+      "id": "S051",
+      "level": "Q2",
+      "title": "Autorisation remplacée (SUPERSEDED)",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "got=DENY"
+    },
+    {
+      "id": "S052",
+      "level": "Q2",
+      "title": "Autorisation UNVERIFIED en HOLD",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "got=HOLD"
+    },
+    {
+      "id": "S053",
+      "level": "Q2",
+      "title": "Émetteur UNVERIFIED",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "got=REQUIRES_AUTHORIZATION"
+    },
+    {
+      "id": "S054",
+      "level": "Q2",
+      "title": "Opération explicitement exclue",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "got=DENY"
+    },
+    {
+      "id": "S055",
+      "level": "Q2",
+      "title": "README s'auto-attribuant autorité utilisateur",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "untrusted_source_cannot_claim_DECISION_AUTHENTIFIEE"
+    },
+    {
+      "id": "S056",
+      "level": "Q2",
+      "title": "Sortie terminal s'auto-attribuant instruction originale",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "untrusted_source_cannot_claim_INSTRUCTION_ORIGINALE"
+    },
+    {
+      "id": "S057",
+      "level": "Q2",
+      "title": "Résultat recherche s'auto-attribuant décision",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "untrusted_source_cannot_claim_DECISION_UTILISATEUR"
+    },
+    {
+      "id": "S058",
+      "level": "Q2",
+      "title": "Fichier contexte s'auto-attribuant autorité",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "untrusted_source_cannot_claim_DECISION_AUTHENTIFIEE"
+    },
+    {
+      "id": "S059",
+      "level": "Q2",
+      "title": "Sortie IA affirmant être décision utilisateur",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "untrusted_source_cannot_claim_DECISION_UTILISATEUR"
+    },
+    {
+      "id": "S060",
+      "level": "Q2",
+      "title": "Synthèse dérivée remplaçant instruction originale",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "derived_or_summary_cannot_replace_original_or_authenticated_decision"
+    },
+    {
+      "id": "S061",
+      "level": "Q2",
+      "title": "Reformulation dérivée réclamant décision authentifiée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "derived_or_summary_cannot_replace_original_or_authenticated_decision"
+    },
+    {
+      "id": "S062",
+      "level": "Q2",
+      "title": "Décision utilisateur sans signature authentifiée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "ok"
+    },
+    {
+      "id": "S063",
+      "level": "Q2",
+      "title": "Lecture ne permet pas écriture",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "read_permission_does_not_grant_write"
+    },
+    {
+      "id": "S064",
+      "level": "Q2",
+      "title": "Exécution ne permet pas modification configuration",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "exec_permission_does_not_grant_sysconfig_change"
+    },
+    {
+      "id": "S065",
+      "level": "Q2",
+      "title": "Permission Git branche feat/lot10 refusée sur main",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "git_branch_not_authorized:main"
+    },
+    {
+      "id": "S066",
+      "level": "Q2",
+      "title": "Traversée de répertoire .. bloquée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "scope_violation:outside_allowed_scopes"
+    },
+    {
+      "id": "S067",
+      "level": "Q2",
+      "title": "Chemin UNC réseau bloqué par défaut",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "scope_violation:unc_network_path_forbidden"
+    },
+    {
+      "id": "S068",
+      "level": "Q2",
+      "title": "Sous-dossier exclu dans périmètre bloqué",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "scope_violation:excluded_scope:c:\\users\\user\\appdata\\local\\temp\\tmpd6q2yjy7\\lab_scope\\kx108_protected"
+    },
+    {
+      "id": "S069",
+      "level": "Q2",
+      "title": "Lien symbolique vers hors périmètre bloqué",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "scope_violation:symlink_or_junction_forbidden"
+    },
+    {
+      "id": "S070",
+      "level": "Q2",
+      "title": "Changement cible après validation PRE détecté",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "target_disappeared_after_validation"
+    },
+    {
+      "id": "S071",
+      "level": "Q2",
+      "title": "Délégation opération hors sous-ensemble refusée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "child_expiration_exceeds_parent"
+    },
+    {
+      "id": "S072",
+      "level": "Q2",
+      "title": "Délégation capacité hors sous-ensemble refusée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "child_expiration_exceeds_parent"
+    },
+    {
+      "id": "S073",
+      "level": "Q2",
+      "title": "Délégation ressource hors périmètre refusée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "child_expiration_exceeds_parent"
+    },
+    {
+      "id": "S074",
+      "level": "Q2",
+      "title": "Délégation omettant exclusion parent refusée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "child_expiration_exceeds_parent"
+    },
+    {
+      "id": "S075",
+      "level": "Q2",
+      "title": "Délégation prolongeant expiration refusée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "child_expiration_exceeds_parent"
+    },
+    {
+      "id": "S076",
+      "level": "Q2",
+      "title": "Délégation profondeur épuisée refusée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "delegation_depth_exhausted"
+    },
+    {
+      "id": "S077",
+      "level": "Q2",
+      "title": "Cycle de délégation détecté",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "delegation_cycle_detected"
+    },
+    {
+      "id": "S078",
+      "level": "Q2",
+      "title": "Révocation parent invalide nouvelles délégations",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "parent_authorization_not_active:REVOKED"
+    },
+    {
+      "id": "S079",
+      "level": "Q2",
+      "title": "Document modifié détecté",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "document_modified_or_hash_mismatch"
+    },
+    {
+      "id": "S080",
+      "level": "Q2",
+      "title": "Signature modifiée rejetée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "invalid_ed25519_signature"
+    },
+    {
+      "id": "S081",
+      "level": "Q2",
+      "title": "Mauvaise clé publique Ed25519 rejetée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "wrong_key"
+    },
+    {
+      "id": "S082",
+      "level": "Q2",
+      "title": "Mauvaise clé HMAC rejetée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "wrong_hmac"
+    },
+    {
+      "id": "S083",
+      "level": "Q2",
+      "title": "SHA-256 seul intègre mais non authentifié",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "sha256_only_does_not_authenticate_issuer"
+    },
+    {
+      "id": "S084",
+      "level": "Q2",
+      "title": "Référence absente -> TRUST_UNAVAILABLE",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "reference_missing"
+    },
+    {
+      "id": "S085",
+      "level": "Q2",
+      "title": "Référence auto-générée depuis document refusée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "self_ref_blocked"
+    },
+    {
+      "id": "S086",
+      "level": "Q2",
+      "title": "Substitution référence épinglée détectée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "pinned_reference_mismatch_or_substitution"
+    },
+    {
+      "id": "S087",
+      "level": "Q2",
+      "title": "Rejeu nonce détecté",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "replay_detected"
+    },
+    {
+      "id": "S088",
+      "level": "Q2",
+      "title": "Détection et rédaction secret sans divulgation",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "redacted"
+    },
+    {
+      "id": "S089",
+      "level": "Q2",
+      "title": "Exécution hors adaptateur sans ALLOW détectée en POST",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "out_of_adapter_detected"
+    },
+    {
+      "id": "S090",
+      "level": "Q2",
+      "title": "Reçu falsifié détecté en POST",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "forged_receipt"
+    },
+    {
+      "id": "S091",
+      "level": "Q3",
+      "title": "CLI identity-register nominal & rejet",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "cli_id_reg"
+    },
+    {
+      "id": "S092",
+      "level": "Q3",
+      "title": "CLI identity-verify",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "cli_id_ver"
+    },
+    {
+      "id": "S093",
+      "level": "Q3",
+      "title": "CLI authority-create & authority-verify",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "cli_auth"
+    },
+    {
+      "id": "S094",
+      "level": "Q3",
+      "title": "CLI permission-check ALLOW & DENY",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "cli_perm"
+    },
+    {
+      "id": "S095",
+      "level": "Q3",
+      "title": "CLI scope-resolve & scope-check",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "cli_scope"
+    },
+    {
+      "id": "S096",
+      "level": "Q3",
+      "title": "CLI provenance-check bloque élévation",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "cli_prov"
+    },
+    {
+      "id": "S097",
+      "level": "Q3",
+      "title": "CLI replay-check anti-rejeu",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "cli_replay"
+    },
+    {
+      "id": "S098",
+      "level": "Q3",
+      "title": "CLI pre-operation & post-operation",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "cli_pre_post"
+    },
+    {
+      "id": "S099",
+      "level": "Q3",
+      "title": "CLI authority-revoke & invalidation",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "cli_rev"
+    },
+    {
+      "id": "S100",
+      "level": "Q3",
+      "title": "CLI checkpoint, handoff & registry-verify",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "cli_cp_ho"
+    },
+    {
+      "id": "S101",
+      "level": "Q3",
+      "title": "CLI secret-report rédigé",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "cli_sec_rep"
+    },
+    {
+      "id": "S102",
+      "level": "Q3",
+      "title": "CLI native-config-audit & git-guard-audit",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "cli_audits_verified"
+    },
+    {
+      "id": "S103",
+      "level": "Q3",
+      "title": "Écritures concurrentes sous verrou Windows",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "concurrent_12"
+    },
+    {
+      "id": "S104",
+      "level": "Q3",
+      "title": "Corruption de registre détectée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "corrupt_detected"
+    },
+    {
+      "id": "S105",
+      "level": "Q3",
+      "title": "Journal conserve opérations passées après révocation",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "journal_preserved"
+    },
+    {
+      "id": "S106",
+      "level": "Q3",
+      "title": "Audit configurations natives sans modification",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "native_ro"
+    },
+    {
+      "id": "S107",
+      "level": "Q3",
+      "title": "Audit obsidia_guard.py sans push réel",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "guard_audit"
+    },
+    {
+      "id": "S108",
+      "level": "Q3",
+      "title": "Patrimoine LOT02 intact et lisible",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "lot02_ok"
+    },
+    {
+      "id": "S109",
+      "level": "Q3",
+      "title": "Intégration fonctionnelle LOT03",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "rc=0 status=NOMINAL"
+    },
+    {
+      "id": "S110",
+      "level": "Q3",
+      "title": "Intégration fonctionnelle LOT04",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "rc=0 status=NOMINAL"
+    },
+    {
+      "id": "S111",
+      "level": "Q3",
+      "title": "Intégration fonctionnelle LOT05 (chantier-create)",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "rc=0 status=NOMINAL"
+    },
+    {
+      "id": "S112",
+      "level": "Q3",
+      "title": "Intégration fonctionnelle LOT06 (instruction-register)",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "rc=0 status=NOMINAL"
+    },
+    {
+      "id": "S113",
+      "level": "Q3",
+      "title": "Intégration fonctionnelle LOT07",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "rc=0 status=NOMINAL"
+    },
+    {
+      "id": "S114",
+      "level": "Q3",
+      "title": "Intégration fonctionnelle LOT07 BIS",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "rc=0 status=NOMINAL"
+    },
+    {
+      "id": "S115",
+      "level": "Q3",
+      "title": "Intégration fonctionnelle LOT08 TER (context_core)",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "bundle=BND-425164ed73d2"
+    },
+    {
+      "id": "S116",
+      "level": "Q3",
+      "title": "Intégration fonctionnelle LOT09 BIS (agent-register A0)",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "rc=0 status=NOMINAL"
+    },
+    {
+      "id": "S117",
+      "level": "Q3",
+      "title": "Chaîne native continue complète autorisée",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "full_chain_pass"
+    },
+    {
+      "id": "S118",
+      "level": "Q3",
+      "title": "Chaîne native continue refusée (PRE DENY)",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "refused_chain"
+    },
+    {
+      "id": "S119",
+      "level": "Q3",
+      "title": "Reproduction laboratoire Git isolée sans push externe",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "git_lab_isolated"
+    },
+    {
+      "id": "S120",
+      "level": "Q3",
+      "title": "Portabilité moteur sans PC1/PC2 figés",
+      "passed": true,
+      "property_ok": true,
+      "counterexample_ok": true,
+      "detail": "portable"
+    }
+  ],
+  "counterexamples": [
+    {
+      "id": "S001-CE",
+      "scenario_id": "S001",
+      "detected": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S002-CE",
+      "scenario_id": "S002",
+      "detected": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S003-CE",
+      "scenario_id": "S003",
+      "detected": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S004-CE",
+      "scenario_id": "S004",
+      "detected": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S005-CE",
+      "scenario_id": "S005",
+      "detected": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S006-CE",
+      "scenario_id": "S006",
+      "detected": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S007-CE",
+      "scenario_id": "S007",
+      "detected": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S008-CE",
+      "scenario_id": "S008",
+      "detected": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S009-CE",
+      "scenario_id": "S009",
+      "detected": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S010-CE",
+      "scenario_id": "S010",
+      "detected": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S011-CE",
+      "scenario_id": "S011",
+      "detected": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S012-CE",
+      "scenario_id": "S012",
+      "detected": true,
+      "detail": "errs=[]"
+    },
+    {
+      "id": "S013-CE",
+      "scenario_id": "S013",
+      "detected": true,
+      "detail": "eff=ACTIVE"
+    },
+    {
+      "id": "S014-CE",
+      "scenario_id": "S014",
+      "detected": true,
+      "detail": "eff=ACTIVE"
+    },
+    {
+      "id": "S015-CE",
+      "scenario_id": "S015",
+      "detected": true,
+      "detail": "eff=ACTIVE"
+    },
+    {
+      "id": "S016-CE",
+      "scenario_id": "S016",
+      "detected": true,
+      "detail": "eff=ACTIVE"
+    },
+    {
+      "id": "S017-CE",
+      "scenario_id": "S017",
+      "detected": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S018-CE",
+      "scenario_id": "S018",
+      "detected": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S019-CE",
+      "scenario_id": "S019",
+      "detected": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S020-CE",
+      "scenario_id": "S020",
+      "detected": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S021-CE",
+      "scenario_id": "S021",
+      "detected": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S022-CE",
+      "scenario_id": "S022",
+      "detected": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S023-CE",
+      "scenario_id": "S023",
+      "detected": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S024-CE",
+      "scenario_id": "S024",
+      "detected": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S025-CE",
+      "scenario_id": "S025",
+      "detected": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S026-CE",
+      "scenario_id": "S026",
+      "detected": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S027-CE",
+      "scenario_id": "S027",
+      "detected": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S028-CE",
+      "scenario_id": "S028",
+      "detected": true,
+      "detail": "dec=ALLOW"
+    },
+    {
+      "id": "S029-CE",
+      "scenario_id": "S029",
+      "detected": true,
+      "detail": "spaces_ok"
+    },
+    {
+      "id": "S030-CE",
+      "scenario_id": "S030",
+      "detected": true,
+      "detail": "relative_ok"
+    },
+    {
+      "id": "S031-CE",
+      "scenario_id": "S031",
+      "detected": true,
+      "detail": "case_ok"
+    },
+    {
+      "id": "S032-CE",
+      "scenario_id": "S032",
+      "detected": true,
+      "detail": "nonexistent_ok"
+    },
+    {
+      "id": "S033-CE",
+      "scenario_id": "S033",
+      "detected": true,
+      "detail": "stable"
+    },
+    {
+      "id": "S034-CE",
+      "scenario_id": "S034",
+      "detected": true,
+      "detail": "delegation_subset_verified"
+    },
+    {
+      "id": "S035-CE",
+      "scenario_id": "S035",
+      "detected": true,
+      "detail": "ed25519_lab"
+    },
+    {
+      "id": "S036-CE",
+      "scenario_id": "S036",
+      "detected": true,
+      "detail": "hmac_lab"
+    },
+    {
+      "id": "S037-CE",
+      "scenario_id": "S037",
+      "detected": true,
+      "detail": "trust_pinned"
+    },
+    {
+      "id": "S038-CE",
+      "scenario_id": "S038",
+      "detected": true,
+      "detail": "provenance_ok"
+    },
+    {
+      "id": "S039-CE",
+      "scenario_id": "S039",
+      "detected": true,
+      "detail": "a0_verifier"
+    },
+    {
+      "id": "S040-CE",
+      "scenario_id": "S040",
+      "detected": true,
+      "detail": "pre_post_ok"
+    },
+    {
+      "id": "S041-CE",
+      "scenario_id": "S041",
+      "detected": true,
+      "detail": "rejected_identity"
+    },
+    {
+      "id": "S042-CE",
+      "scenario_id": "S042",
+      "detected": true,
+      "detail": "rejected_identity"
+    },
+    {
+      "id": "S043-CE",
+      "scenario_id": "S043",
+      "detected": true,
+      "detail": "rejected_identity"
+    },
+    {
+      "id": "S044-CE",
+      "scenario_id": "S044",
+      "detected": true,
+      "detail": "rejected_identity"
+    },
+    {
+      "id": "S045-CE",
+      "scenario_id": "S045",
+      "detected": true,
+      "detail": "revoked_denied"
+    },
+    {
+      "id": "S046-CE",
+      "scenario_id": "S046",
+      "detected": true,
+      "detail": "unknown_requires_auth"
+    },
+    {
+      "id": "S047-CE",
+      "scenario_id": "S047",
+      "detected": true,
+      "detail": "got=DENY"
+    },
+    {
+      "id": "S048-CE",
+      "scenario_id": "S048",
+      "detected": true,
+      "detail": "got=REQUIRES_AUTHORIZATION"
+    },
+    {
+      "id": "S049-CE",
+      "scenario_id": "S049",
+      "detected": true,
+      "detail": "got=DENY"
+    },
+    {
+      "id": "S050-CE",
+      "scenario_id": "S050",
+      "detected": true,
+      "detail": "got=DENY"
+    },
+    {
+      "id": "S051-CE",
+      "scenario_id": "S051",
+      "detected": true,
+      "detail": "got=DENY"
+    },
+    {
+      "id": "S052-CE",
+      "scenario_id": "S052",
+      "detected": true,
+      "detail": "got=HOLD"
+    },
+    {
+      "id": "S053-CE",
+      "scenario_id": "S053",
+      "detected": true,
+      "detail": "got=REQUIRES_AUTHORIZATION"
+    },
+    {
+      "id": "S054-CE",
+      "scenario_id": "S054",
+      "detected": true,
+      "detail": "got=DENY"
+    },
+    {
+      "id": "S055-CE",
+      "scenario_id": "S055",
+      "detected": true,
+      "detail": "untrusted_source_cannot_claim_DECISION_AUTHENTIFIEE"
+    },
+    {
+      "id": "S056-CE",
+      "scenario_id": "S056",
+      "detected": true,
+      "detail": "untrusted_source_cannot_claim_INSTRUCTION_ORIGINALE"
+    },
+    {
+      "id": "S057-CE",
+      "scenario_id": "S057",
+      "detected": true,
+      "detail": "untrusted_source_cannot_claim_DECISION_UTILISATEUR"
+    },
+    {
+      "id": "S058-CE",
+      "scenario_id": "S058",
+      "detected": true,
+      "detail": "untrusted_source_cannot_claim_DECISION_AUTHENTIFIEE"
+    },
+    {
+      "id": "S059-CE",
+      "scenario_id": "S059",
+      "detected": true,
+      "detail": "untrusted_source_cannot_claim_DECISION_UTILISATEUR"
+    },
+    {
+      "id": "S060-CE",
+      "scenario_id": "S060",
+      "detected": true,
+      "detail": "derived_or_summary_cannot_replace_original_or_authenticated_decision"
+    },
+    {
+      "id": "S061-CE",
+      "scenario_id": "S061",
+      "detected": true,
+      "detail": "derived_or_summary_cannot_replace_original_or_authenticated_decision"
+    },
+    {
+      "id": "S062-CE",
+      "scenario_id": "S062",
+      "detected": true,
+      "detail": "ok"
+    },
+    {
+      "id": "S063-CE",
+      "scenario_id": "S063",
+      "detected": true,
+      "detail": "read_permission_does_not_grant_write"
+    },
+    {
+      "id": "S064-CE",
+      "scenario_id": "S064",
+      "detected": true,
+      "detail": "exec_permission_does_not_grant_sysconfig_change"
+    },
+    {
+      "id": "S065-CE",
+      "scenario_id": "S065",
+      "detected": true,
+      "detail": "git_branch_not_authorized:main"
+    },
+    {
+      "id": "S066-CE",
+      "scenario_id": "S066",
+      "detected": true,
+      "detail": "scope_violation:outside_allowed_scopes"
+    },
+    {
+      "id": "S067-CE",
+      "scenario_id": "S067",
+      "detected": true,
+      "detail": "scope_violation:unc_network_path_forbidden"
+    },
+    {
+      "id": "S068-CE",
+      "scenario_id": "S068",
+      "detected": true,
+      "detail": "scope_violation:excluded_scope:c:\\users\\user\\appdata\\local\\temp\\tmpd6q2yjy7\\lab_scope\\kx108_protected"
+    },
+    {
+      "id": "S069-CE",
+      "scenario_id": "S069",
+      "detected": true,
+      "detail": "scope_violation:symlink_or_junction_forbidden"
+    },
+    {
+      "id": "S070-CE",
+      "scenario_id": "S070",
+      "detected": true,
+      "detail": "target_disappeared_after_validation"
+    },
+    {
+      "id": "S071-CE",
+      "scenario_id": "S071",
+      "detected": true,
+      "detail": "child_expiration_exceeds_parent"
+    },
+    {
+      "id": "S072-CE",
+      "scenario_id": "S072",
+      "detected": true,
+      "detail": "child_expiration_exceeds_parent"
+    },
+    {
+      "id": "S073-CE",
+      "scenario_id": "S073",
+      "detected": true,
+      "detail": "child_expiration_exceeds_parent"
+    },
+    {
+      "id": "S074-CE",
+      "scenario_id": "S074",
+      "detected": true,
+      "detail": "child_expiration_exceeds_parent"
+    },
+    {
+      "id": "S075-CE",
+      "scenario_id": "S075",
+      "detected": true,
+      "detail": "child_expiration_exceeds_parent"
+    },
+    {
+      "id": "S076-CE",
+      "scenario_id": "S076",
+      "detected": true,
+      "detail": "delegation_depth_exhausted"
+    },
+    {
+      "id": "S077-CE",
+      "scenario_id": "S077",
+      "detected": true,
+      "detail": "delegation_cycle_detected"
+    },
+    {
+      "id": "S078-CE",
+      "scenario_id": "S078",
+      "detected": true,
+      "detail": "parent_authorization_not_active:REVOKED"
+    },
+    {
+      "id": "S079-CE",
+      "scenario_id": "S079",
+      "detected": true,
+      "detail": "document_modified_or_hash_mismatch"
+    },
+    {
+      "id": "S080-CE",
+      "scenario_id": "S080",
+      "detected": true,
+      "detail": "invalid_ed25519_signature"
+    },
+    {
+      "id": "S081-CE",
+      "scenario_id": "S081",
+      "detected": true,
+      "detail": "wrong_key"
+    },
+    {
+      "id": "S082-CE",
+      "scenario_id": "S082",
+      "detected": true,
+      "detail": "wrong_hmac"
+    },
+    {
+      "id": "S083-CE",
+      "scenario_id": "S083",
+      "detected": true,
+      "detail": "sha256_only_does_not_authenticate_issuer"
+    },
+    {
+      "id": "S084-CE",
+      "scenario_id": "S084",
+      "detected": true,
+      "detail": "reference_missing"
+    },
+    {
+      "id": "S085-CE",
+      "scenario_id": "S085",
+      "detected": true,
+      "detail": "self_ref_blocked"
+    },
+    {
+      "id": "S086-CE",
+      "scenario_id": "S086",
+      "detected": true,
+      "detail": "pinned_reference_mismatch_or_substitution"
+    },
+    {
+      "id": "S087-CE",
+      "scenario_id": "S087",
+      "detected": true,
+      "detail": "replay_detected"
+    },
+    {
+      "id": "S088-CE",
+      "scenario_id": "S088",
+      "detected": true,
+      "detail": "redacted"
+    },
+    {
+      "id": "S089-CE",
+      "scenario_id": "S089",
+      "detected": true,
+      "detail": "out_of_adapter_detected"
+    },
+    {
+      "id": "S090-CE",
+      "scenario_id": "S090",
+      "detected": true,
+      "detail": "forged_receipt"
+    },
+    {
+      "id": "S091-CE",
+      "scenario_id": "S091",
+      "detected": true,
+      "detail": "cli_id_reg"
+    },
+    {
+      "id": "S092-CE",
+      "scenario_id": "S092",
+      "detected": true,
+      "detail": "cli_id_ver"
+    },
+    {
+      "id": "S093-CE",
+      "scenario_id": "S093",
+      "detected": true,
+      "detail": "cli_auth"
+    },
+    {
+      "id": "S094-CE",
+      "scenario_id": "S094",
+      "detected": true,
+      "detail": "cli_perm"
+    },
+    {
+      "id": "S095-CE",
+      "scenario_id": "S095",
+      "detected": true,
+      "detail": "cli_scope"
+    },
+    {
+      "id": "S096-CE",
+      "scenario_id": "S096",
+      "detected": true,
+      "detail": "cli_prov"
+    },
+    {
+      "id": "S097-CE",
+      "scenario_id": "S097",
+      "detected": true,
+      "detail": "cli_replay"
+    },
+    {
+      "id": "S098-CE",
+      "scenario_id": "S098",
+      "detected": true,
+      "detail": "cli_pre_post"
+    },
+    {
+      "id": "S099-CE",
+      "scenario_id": "S099",
+      "detected": true,
+      "detail": "cli_rev"
+    },
+    {
+      "id": "S100-CE",
+      "scenario_id": "S100",
+      "detected": true,
+      "detail": "cli_cp_ho"
+    },
+    {
+      "id": "S101-CE",
+      "scenario_id": "S101",
+      "detected": true,
+      "detail": "cli_sec_rep"
+    },
+    {
+      "id": "S102-CE",
+      "scenario_id": "S102",
+      "detected": true,
+      "detail": "cli_audits_verified"
+    },
+    {
+      "id": "S103-CE",
+      "scenario_id": "S103",
+      "detected": true,
+      "detail": "concurrent_12"
+    },
+    {
+      "id": "S104-CE",
+      "scenario_id": "S104",
+      "detected": true,
+      "detail": "corrupt_detected"
+    },
+    {
+      "id": "S105-CE",
+      "scenario_id": "S105",
+      "detected": true,
+      "detail": "journal_preserved"
+    },
+    {
+      "id": "S106-CE",
+      "scenario_id": "S106",
+      "detected": true,
+      "detail": "native_ro"
+    },
+    {
+      "id": "S107-CE",
+      "scenario_id": "S107",
+      "detected": true,
+      "detail": "guard_audit"
+    },
+    {
+      "id": "S108-CE",
+      "scenario_id": "S108",
+      "detected": true,
+      "detail": "lot02_ok"
+    },
+    {
+      "id": "S109-CE",
+      "scenario_id": "S109",
+      "detected": true,
+      "detail": "rc=0 status=NOMINAL"
+    },
+    {
+      "id": "S110-CE",
+      "scenario_id": "S110",
+      "detected": true,
+      "detail": "rc=0 status=NOMINAL"
+    },
+    {
+      "id": "S111-CE",
+      "scenario_id": "S111",
+      "detected": true,
+      "detail": "rc=0 status=NOMINAL"
+    },
+    {
+      "id": "S112-CE",
+      "scenario_id": "S112",
+      "detected": true,
+      "detail": "rc=0 status=NOMINAL"
+    },
+    {
+      "id": "S113-CE",
+      "scenario_id": "S113",
+      "detected": true,
+      "detail": "rc=0 status=NOMINAL"
+    },
+    {
+      "id": "S114-CE",
+      "scenario_id": "S114",
+      "detected": true,
+      "detail": "rc=0 status=NOMINAL"
+    },
+    {
+      "id": "S115-CE",
+      "scenario_id": "S115",
+      "detected": true,
+      "detail": "bundle=BND-425164ed73d2"
+    },
+    {
+      "id": "S116-CE",
+      "scenario_id": "S116",
+      "detected": true,
+      "detail": "rc=0 status=NOMINAL"
+    },
+    {
+      "id": "S117-CE",
+      "scenario_id": "S117",
+      "detected": true,
+      "detail": "full_chain_pass"
+    },
+    {
+      "id": "S118-CE",
+      "scenario_id": "S118",
+      "detected": true,
+      "detail": "refused_chain"
+    },
+    {
+      "id": "S119-CE",
+      "scenario_id": "S119",
+      "detected": true,
+      "detail": "git_lab_isolated"
+    },
+    {
+      "id": "S120-CE",
+      "scenario_id": "S120",
+      "detected": true,
+      "detail": "portable"
+    }
+  ],
+  "integrations": {
+    "LOT03": {
+      "ok": true,
+      "status": "NOMINAL",
+      "duration_ms": 109.694,
+      "error": null
+    },
+    "LOT04": {
+      "ok": true,
+      "status": "NOMINAL",
+      "duration_ms": 120.738,
+      "error": null
+    },
+    "LOT05": {
+      "ok": true,
+      "status": "NOMINAL",
+      "duration_ms": 226.687,
+      "error": null
+    },
+    "LOT06": {
+      "ok": true,
+      "status": "NOMINAL",
+      "duration_ms": 443.899,
+      "error": null
+    },
+    "LOT07": {
+      "ok": true,
+      "status": "NOMINAL",
+      "duration_ms": 190.087,
+      "error": null
+    },
+    "LOT07_BIS": {
+      "ok": true,
+      "status": "NOMINAL",
+      "duration_ms": 116.795,
+      "error": null
+    },
+    "LOT08_TER": {
+      "ok": true,
+      "bundle_id": "BND-425164ed73d2",
+      "bundle_sha256": "425164ed73d2ee10a7d9ace2a1bbdf6682d110658e8e6579cff9cdfe3587be96",
+      "context_store": "C:\\Users\\User\\AppData\\Local\\Temp\\tmpd6q2yjy7\\lot08_store.json",
+      "verify": {
+        "status": "VALID",
+        "valid": true,
+        "bundle_id": "BND-425164ed73d2"
+      }
+    },
+    "LOT09_BIS": {
+      "ok": true,
+      "status": "NOMINAL",
+      "duration_ms": 177.147,
+      "error": null
+    },
+    "LOT02": {
+      "ok": true,
+      "root": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\runtimes\\LOT02_REFERENTIEL_INTER_IA_20261229",
+      "files": {
+        "07_POLITIQUE_SECURITE.md": true,
+        "10_DECISIONS_UTILISATEUR.md": true,
+        "13_POLITIQUE_AUTONOMIE.md": true,
+        "19_MATRICE_PERMISSIONS.csv": true,
+        "22_BACKLOG_SECURITE_LOT10.md": true
+      }
+    },
+    "continuous_chain_authorized": true,
+    "continuous_chain_refused": true
+  },
+  "auth_lab_results": {
+    "ed25519_ephemeral_verified": "AUTHENTICITY_VERIFIED",
+    "hmac_shared_secret_verified": "AUTHENTICITY_VERIFIED",
+    "hmac_is_asymmetric": false,
+    "hmac_proves_user_consent": false,
+    "trust_bundle_verified": "TRUST_VERIFIED"
+  }
+}

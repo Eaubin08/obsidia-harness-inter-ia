@@ -1,0 +1,60 @@
+﻿{
+    "schema":  "lot10/wmi-independent-process-observation/1",
+    "observer":  "Windows WMI __InstanceCreationEvent WITHIN 0.05 / Win32_Process",
+    "observer_independent_of":  [
+                                    "LOT10 engine counters",
+                                    "InvocationWitness",
+                                    "bridge spy"
+                                ],
+    "subscription_registered":  true,
+    "coverage_before_utc":  "2026-12-30T03:17:14.7219030Z",
+    "coverage_after_utc":  "2026-12-30T03:17:49.0088549Z",
+    "runner_pid":  18884,
+    "runner_exit_code":  0,
+    "wmi_event_count":  125,
+    "mission_execute_event_count":  4,
+    "positive_witness_before_detected":  true,
+    "positive_witness_after_detected":  true,
+    "allowed_def06r_execution_detected_once":  true,
+    "receipt_absent_initial_execution_detected_once":  true,
+    "mission_execute_events":  [
+                                   {
+                                       "observed_utc":  "2026-12-30T03:17:49.0725700Z",
+                                       "event_time_created":  "134430742350491304",
+                                       "process_id":  16052,
+                                       "parent_process_id":  18884,
+                                       "name":  "python.exe",
+                                       "command_line":  "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\python.exe -B C:\\Users\\User\\Desktop\\LOT09_BIS_CORRECTIONS_20261230\\moteur\\lot09_agents.py --store C:\\Users\\User\\AppData\\Local\\Temp\\tmp2s3rmbje\\missing-native-store.json mission-execute --id M-INTENTIONAL-MUTATION-NONEXISTENT --worker wk-mutation"
+                                   },
+                                   {
+                                       "observed_utc":  "2026-12-30T03:17:50.5258910Z",
+                                       "event_time_created":  "134430742545327879",
+                                       "process_id":  23932,
+                                       "parent_process_id":  18884,
+                                       "name":  "python.exe",
+                                       "command_line":  "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\python.exe -B C:\\Users\\User\\Desktop\\LOT09_BIS_CORRECTIONS_20261230\\moteur\\lot09_agents.py --store C:\\Users\\User\\AppData\\Local\\Temp\\tmpd6tczh85\\lot09.json mission-execute --id M-DEF06R-OK --worker wk-def06r"
+                                   },
+                                   {
+                                       "observed_utc":  "2026-12-30T03:17:50.5783632Z",
+                                       "event_time_created":  "134430742622495435",
+                                       "process_id":  10532,
+                                       "parent_process_id":  18884,
+                                       "name":  "python.exe",
+                                       "command_line":  "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\python.exe -B C:\\Users\\User\\Desktop\\LOT09_BIS_CORRECTIONS_20261230\\moteur\\lot09_agents.py --store C:\\Users\\User\\AppData\\Local\\Temp\\tmp9l_ik028\\lot09_store.json mission-execute --id M-A0-AUTH --worker wk-a0-1"
+                                   },
+                                   {
+                                       "observed_utc":  "2026-12-30T03:17:50.6280999Z",
+                                       "event_time_created":  "134430742685391830",
+                                       "process_id":  9784,
+                                       "parent_process_id":  18884,
+                                       "name":  "python.exe",
+                                       "command_line":  "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\python.exe -B C:\\Users\\User\\Desktop\\LOT09_BIS_CORRECTIONS_20261230\\moteur\\lot09_agents.py --store C:\\Users\\User\\AppData\\Local\\Temp\\tmpyxwmvgyp\\missing-native-store.json mission-execute --id M-INTENTIONAL-MUTATION-NONEXISTENT --worker wk-mutation"
+                                   }
+                               ],
+    "raw_event_file":  "C:\\Users\\User\\Desktop\\LOT10_CONVERGENCE_FINALE_20261230\\qualification\\wmi_process_events.jsonl",
+    "case_marker_file":  "C:\\Users\\User\\Desktop\\LOT10_CONVERGENCE_FINALE_20261230\\qualification\\wmi_case_markers.jsonl",
+    "stdout_file":  "C:\\Users\\User\\Desktop\\LOT10_CONVERGENCE_FINALE_20261230\\qualification\\wmi_runner_stdout.txt",
+    "stderr_file":  "C:\\Users\\User\\Desktop\\LOT10_CONVERGENCE_FINALE_20261230\\qualification\\wmi_runner_stderr.txt",
+    "process_exit_codes_source":  "Start-Process returned process ExitCode, separately from WMI start events",
+    "all_checks_passed":  true
+}

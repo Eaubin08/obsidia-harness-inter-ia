@@ -1,0 +1,10 @@
+{
+  "campaign_id": "CAMP-LOT13-20261231T052219Z-0fee59",
+  "phase": "done",
+  "updated_at": "2026-12-31T05:23:56+00:00",
+  "checks": 142,
+  "passed": 142,
+  "failed": 0,
+  "state": "PASS",
+  "final": true
+}

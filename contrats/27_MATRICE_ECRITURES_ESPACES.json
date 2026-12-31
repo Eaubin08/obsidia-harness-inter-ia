@@ -1,0 +1,12 @@
+{
+  "schema": "lot13/space-write-matrix/1",
+  "matrix": {
+    "CANONICAL_SOURCE": {"runtime_exec": false, "qualification_test": false, "explicit_build_only": true},
+    "HISTORICAL_HERITAGE": {"runtime_exec": false, "qualification_test": false, "explicit_build_only": false},
+    "OPERATIONAL_STATE": {"runtime_exec": true, "qualification_test": false, "explicit_build_only": true},
+    "EXECUTION_WORKSPACE": {"runtime_exec": true, "qualification_test": true, "explicit_build_only": true},
+    "QUALIFICATION_WORKSPACE": {"runtime_exec": false, "qualification_test": true, "explicit_build_only": true},
+    "SEALED_EVIDENCE": {"runtime_exec": false, "qualification_test": false, "explicit_build_only": false},
+    "EXTERNAL_DEPENDENCY": {"runtime_exec": false, "qualification_test": false, "explicit_build_only": false}
+  }
+}

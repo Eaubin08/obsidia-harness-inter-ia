@@ -1,0 +1,23 @@
+{
+  "schema": "obsidia/qual-queue/1",
+  "items": {
+    "UWG-SRC-AND-ARCHIVES-148-TESTS": {
+      "qual_id": "UWG-SRC-AND-ARCHIVES-148-TESTS",
+      "scope": "Universal_World_Graph",
+      "command": null,
+      "cwd": "C:\\Users\\User\\Desktop\\universal-world-graph",
+      "source_sha256": "uwg_2900_unique",
+      "deps_hash": "default",
+      "params_hash": "default",
+      "priority": 85,
+      "authority_required": false,
+      "authority_granted": true,
+      "missing_dependencies": [],
+      "existing_proof": null,
+      "deferred": true,
+      "auto_repair_allowed": false,
+      "state": "TEST_ABSENT"
+    }
+  },
+  "missing_proof_obligations": []
+}

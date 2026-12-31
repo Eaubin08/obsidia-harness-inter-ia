@@ -1,0 +1,20 @@
+{
+  "schema": "lot13/cumulative-summary/1",
+  "campaign_id": "CAMP-LOT13-20261231T052219Z-0fee59",
+  "executed_at": "2026-12-31T05:23:56+00:00",
+  "duration_sec": 96.959,
+  "limits": {
+    "max_seconds": 1800.0
+  },
+  "checks": 142,
+  "passed": 142,
+  "failed": 0,
+  "skipped": 0,
+  "breakdown": {
+    "historical_scenarios": 120,
+    "canonical_and_lot_suites": 22
+  },
+  "final_state": "PASS",
+  "diagnostics": [],
+  "offline_no_ai_api": true
+}

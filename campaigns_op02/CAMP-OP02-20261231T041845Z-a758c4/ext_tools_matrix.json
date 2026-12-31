@@ -1,0 +1,174 @@
+{
+  "schema": "operational-02/external-tools-4-levels/1",
+  "levels": [
+    "1_installed",
+    "2_native_reproduced",
+    "3_external_executed",
+    "4_consumed_by_runtime"
+  ],
+  "RTK": {
+    "1_installed": {
+      "version": "rtk 1.4.0",
+      "path": "vendor/rtk/rtk.exe",
+      "license": "Apache-2.0"
+    },
+    "2_native_reproduced": "moteur/lot14_io_optimizer.py mode B (sélection native)",
+    "3_external_executed": {
+      "core_ok": [
+        "version",
+        "read",
+        "json",
+        "err"
+      ],
+      "proxy_failed": [
+        "grep",
+        "ls",
+        "wc"
+      ]
+    },
+    "4_consumed_by_runtime": {
+      "consumed_runs": 10,
+      "consumed_ok": 10,
+      "level": "CONSUMED_BY_RUNTIME_MISSION",
+      "via": "optimize_io modes C/D -> rtk pipe (mode_applied observé dans le grand livre)"
+    },
+    "rtk_ext": {
+      "consumed_runs": 10,
+      "consumed_ok": 10,
+      "level": "CONSUMED_BY_RUNTIME_MISSION"
+    }
+  },
+  "Graphify": {
+    "1_installed": {
+      "package": "graphifyy 0.9.139",
+      "license": "Apache-2.0",
+      "env": "vendor/ext_tools_lab/graphify_venv"
+    },
+    "2_native_reproduced": "moteur/lot15_graphify.py (graphe patrimonial typé, relations candidates non attestées)",
+    "3_external_executed": {
+      "ok": true,
+      "returncode": 0,
+      "files": 38,
+      "nodes": 475,
+      "edges": 973,
+      "communities": 21,
+      "stderr_tail": ""
+    },
+    "4_consumed_by_runtime": {
+      "consumed_runs": 10,
+      "consumed_ok": 10,
+      "level": "CONSUMED_BY_RUNTIME_MISSION",
+      "via": "réconciliation du nombre de fichiers externe vs moteur propre"
+    }
+  },
+  "Superpowers": {
+    "1_installed": {
+      "version": "7.1.0",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT"
+    },
+    "2_native_reproduced": "moteur/lot16_superpowers.py (portes TDD/débogage/vérification/plan/worktree)",
+    "3_external_executed": {
+      "skills_inventory_reconciled_15_of_15": true,
+      "node_tests": "MISSING_NODE_DEPENDENCY_NOT_INSTALLED",
+      "note": "SKILL.md est du guidage pour LLM : aucun runtime autonome exécutable sans harnais LLM"
+    },
+    "4_consumed_by_runtime": {
+      "consumed_runs": 11,
+      "consumed_ok": 11,
+      "level": "CONSUMED_BY_RUNTIME_MISSION",
+      "via": "portes natives exécutées sur cycle RED/GREEN réel"
+    }
+  },
+  "Ponytail": {
+    "1_installed": {
+      "version": "5.4.0",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "license": "MIT"
+    },
+    "2_native_reproduced": "moteur/lot17_ponytail.py (YAGNI AST, réutilisation, sonde comportementale)",
+    "3_external_executed": {
+      "ok": false,
+      "returncode": 1,
+      "tests": 25,
+      "pass": 24,
+      "fail": 1,
+      "files": [
+        "tests/correctness.test.js",
+        "tests/behavior.test.js"
+      ]
+    },
+    "4_consumed_by_runtime": {
+      "consumed_runs": 11,
+      "consumed_ok": 11,
+      "level": "CONSUMED_BY_RUNTIME_MISSION",
+      "ext_runs": {
+        "consumed_runs": 10,
+        "consumed_ok": 10,
+        "level": "CONSUMED_BY_RUNTIME_MISSION"
+      }
+    }
+  },
+  "Floorplan": {
+    "1_installed": {
+      "commit": "94f81b463b7617e06d873ac71323ce71644c8399",
+      "license": "MIT"
+    },
+    "2_native_reproduced": "moteur/lot18_floorplan.py (carte structurelle + hygiène)",
+    "3_external_executed": {
+      "ok": true,
+      "returncode": 0,
+      "python_files_reported": 38,
+      "scan_json_found": true,
+      "py_refs_in_scan_json": 155,
+      "stderr_tail": ""
+    },
+    "4_consumed_by_runtime": {
+      "consumed_runs": 10,
+      "consumed_ok": 10,
+      "level": "CONSUMED_BY_RUNTIME_MISSION",
+      "via": "réconciliation du nombre de fichiers Python"
+    }
+  },
+  "CLI-Anything": {
+    "1_installed": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "license": "Apache-2.0",
+      "cli": "cli-hub (venv isolé)"
+    },
+    "2_native_reproduced": "moteur/lot19_cli_anything.py (découverte typée + exécution sous autorité LOT10)",
+    "3_external_executed": {
+      "cli_hub_help_rc": 0,
+      "upstream_tests": {
+        "tests": 164,
+        "passed": 154,
+        "failed": 10,
+        "categories": {
+          "WINDOWS_PATH_SEPARATOR_ASSERTION": 2,
+          "ENV_HOME_RESOLUTION": 7,
+          "ASSERTION_UNCLASSIFIED": 1
+        }
+      }
+    },
+    "4_consumed_by_runtime": {
+      "consumed_runs": 10,
+      "consumed_ok": 10,
+      "level": "CONSUMED_BY_RUNTIME_MISSION",
+      "authority": "aucune autorité conférée"
+    }
+  },
+  "Obsidia_Tooling": {
+    "1_installed": {
+      "version": "0.4.8 branche integration/harness-lots01-14"
+    },
+    "3_external_executed": "snapshot/AST/hash exécutés par missions",
+    "4_consumed_by_runtime": {
+      "consumed_runs": 10,
+      "consumed_ok": 10,
+      "level": "CONSUMED_BY_RUNTIME_MISSION"
+    }
+  },
+  "tooling_modules_called_in_campaign": [
+    "obsidia_tooling/heritage.py"
+  ]
+}

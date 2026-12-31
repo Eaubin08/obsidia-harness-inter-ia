@@ -1,0 +1,14 @@
+{
+  "schema": "campaign-ledger/1",
+  "campaign_id": "CAMP-OP02-20261231T041845Z-a758c4",
+  "duration_seconds": 1800.0,
+  "elapsed_active_s": 1800.2307734998176,
+  "next_cycle": 56,
+  "status": "COMPLETED",
+  "interruptions": 0,
+  "runs": 1,
+  "missions_run": 220,
+  "passed": 220,
+  "failed": 0,
+  "disk_peak_bytes": 933813
+}

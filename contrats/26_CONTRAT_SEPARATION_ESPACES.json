@@ -1,0 +1,18 @@
+{
+  "schema": "lot13/space-separation-contract/1",
+  "spaces": [
+    "CANONICAL_SOURCE",
+    "HISTORICAL_HERITAGE",
+    "OPERATIONAL_STATE",
+    "EXECUTION_WORKSPACE",
+    "QUALIFICATION_WORKSPACE",
+    "SEALED_EVIDENCE",
+    "EXTERNAL_DEPENDENCY"
+  ],
+  "rules": [
+    "Les sous-processus de qualification ne doivent jamais écrire dans CANONICAL_SOURCE ni dans HISTORICAL_HERITAGE.",
+    "Toute suite historique est exécutée dans une copie isolée temporaire (QUALIFICATION_WORKSPACE) avec résolution explicite des dépendances.",
+    "Les empreintes des espaces protégés sont vérifiées avant et après chaque campagne de qualification.",
+    "Les résultats de campagne sont conservés dans campaigns/ (SEALED_EVIDENCE), hors des sources immuables."
+  ]
+}

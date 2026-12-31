@@ -1,0 +1,32 @@
+{
+  "schema": "operational-02/portable-fixed-sync-prep/1",
+  "status": "PREPARED_NOT_EXECUTED_ON_FIXED",
+  "dynamic_machine_identity": {
+    "policy": "SHA-256 runtime machine_id sans identifiant PC1/PC2 figé",
+    "generator": "moteur.lot23_machine_sync.declare_machine_profile"
+  },
+  "excluded_from_sync": [
+    ".venv",
+    ".env*",
+    "secrets",
+    "tokens",
+    "credentials",
+    ".claude",
+    ".codex",
+    ".gemini",
+    ".agy",
+    "symlinks et jonctions Windows"
+  ],
+  "portable_sources": {
+    "obsidia_tooling_repo": "https://github.com/Eaubin08/obsidia-tooling",
+    "obsidia_tooling_branch": "integration/harness-lots01-14",
+    "harness_root": "C:\\Users\\User\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13",
+    "designated_cumulative_manifest": "98_MANIFEST_CUMULATIF_OP03_SHA256.json"
+  },
+  "fixed_pc_restore_steps": [
+    "1. Cloner ou mettre à jour obsidia-tooling sur la branche integration/harness-lots01-14 et installer dans un .venv local dédié (pip install -e .[harness-crypto]).",
+    "2. Copier le runtime canonique dans un répertoire cible portable et vérifier les empreintes via 98_MANIFEST_CUMULATIF_OP03_SHA256.json.",
+    "3. Déclarer dynamiquement le profil machine via lot23_machine_sync.declare_machine_profile et vérifier detect_config_drift.",
+    "4. Exécuter la qualification autonome sans inférence IA (run_prequalification.py + harness_campaign.py)."
+  ]
+}

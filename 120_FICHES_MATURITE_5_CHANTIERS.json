@@ -1,0 +1,182 @@
+{
+  "schema": "operational-08/maturity-fiches/1",
+  "summary": {
+    "schema": "obsidia/maturity-summary/1",
+    "total_objects": 5,
+    "by_scope": {
+      "P1": 1,
+      "Brody": 1,
+      "Obsidure": 1,
+      "Education": 1,
+      "Universal_World_Graph": 1
+    },
+    "by_engine": {
+      "harness_lot13": 1,
+      "brody_x138": 1,
+      "UNKNOWN": 1,
+      "education_r00": 1,
+      "uwg_v096": 1
+    },
+    "by_organ": {
+      "orchestrator_sealing": 1,
+      "cognitive_memory": 1,
+      "UNKNOWN": 1,
+      "curriculum_experience": 1,
+      "knowledge_graph": 1
+    },
+    "by_family": {
+      "governance": 2,
+      "cognitive": 1,
+      "educational": 1,
+      "graph": 1
+    },
+    "by_dimension": {
+      "patrimoniale": {
+        "QUALIFIE": 1,
+        "PRESENT": 3,
+        "DECLARE": 1
+      },
+      "architecturale": {
+        "QUALIFIE": 1
+      },
+      "fonctionnelle": {
+        "EXPLOITE_REELLEMENT": 1
+      },
+      "operationnelle": {
+        "EXPLOITE_REELLEMENT": 1
+      },
+      "probatoire": {
+        "QUALIFIE": 1,
+        "DECLARE": 3
+      },
+      "scientifique": {
+        "DECLARE": 2
+      },
+      "educative": {
+        "DECLARE": 1
+      }
+    }
+  },
+  "profiles": [
+    {
+      "object_id": "P1_HARNESS_CANONIQUE",
+      "scope": "P1",
+      "engine": "harness_lot13",
+      "organ": "orchestrator_sealing",
+      "family": "governance",
+      "dimension_levels": {
+        "patrimoniale": "QUALIFIE",
+        "architecturale": "QUALIFIE",
+        "fonctionnelle": "EXPLOITE_REELLEMENT",
+        "operationnelle": "EXPLOITE_REELLEMENT",
+        "probatoire": "QUALIFIE"
+      },
+      "evidence_v1_mapping": {
+        "patrimoniale": "QUALIFICATION",
+        "architecturale": "QUALIFICATION",
+        "fonctionnelle": "REAL_EXPLOITATION",
+        "operationnelle": "REAL_EXPLOITATION",
+        "probatoire": "QUALIFICATION"
+      },
+      "global_score": "UNKNOWN_DENOMINATOR"
+    },
+    {
+      "object_id": "BRODY_X138_AND_WORLD_PHYSIQUE",
+      "scope": "Brody",
+      "engine": "brody_x138",
+      "organ": "cognitive_memory",
+      "family": "cognitive",
+      "dimension_levels": {
+        "patrimoniale": "PRESENT",
+        "scientifique": "DECLARE",
+        "probatoire": "DECLARE"
+      },
+      "evidence_v1_mapping": {
+        "patrimoniale": "PRESENCE",
+        "scientifique": "DECLARATION",
+        "probatoire": "DECLARATION"
+      },
+      "global_score": "UNKNOWN_DENOMINATOR"
+    },
+    {
+      "object_id": "OBSIDURE_SCOPE",
+      "scope": "Obsidure",
+      "engine": "UNKNOWN",
+      "organ": "UNKNOWN",
+      "family": "governance",
+      "dimension_levels": {
+        "patrimoniale": "DECLARE"
+      },
+      "evidence_v1_mapping": {
+        "patrimoniale": "DECLARATION"
+      },
+      "global_score": "UNKNOWN_DENOMINATOR"
+    },
+    {
+      "object_id": "OBSIDIA_WP_EDUCATION_R00",
+      "scope": "Education",
+      "engine": "education_r00",
+      "organ": "curriculum_experience",
+      "family": "educational",
+      "dimension_levels": {
+        "patrimoniale": "PRESENT",
+        "educative": "DECLARE",
+        "probatoire": "DECLARE"
+      },
+      "evidence_v1_mapping": {
+        "patrimoniale": "PRESENCE",
+        "educative": "DECLARATION",
+        "probatoire": "DECLARATION"
+      },
+      "global_score": "UNKNOWN_DENOMINATOR"
+    },
+    {
+      "object_id": "UNIVERSAL_WORLD_GRAPH",
+      "scope": "Universal_World_Graph",
+      "engine": "uwg_v096",
+      "organ": "knowledge_graph",
+      "family": "graph",
+      "dimension_levels": {
+        "patrimoniale": "PRESENT",
+        "scientifique": "DECLARE",
+        "probatoire": "DECLARE"
+      },
+      "evidence_v1_mapping": {
+        "patrimoniale": "PRESENCE",
+        "scientifique": "DECLARATION",
+        "probatoire": "DECLARATION"
+      },
+      "global_score": "UNKNOWN_DENOMINATOR"
+    }
+  ],
+  "resource_budgets": {
+    "P1": {
+      "disk_size_mb": 452.06,
+      "recommended_min_free_disk_mb": 2048,
+      "test_files_discovered": 659
+    },
+    "Brody": {
+      "disk_size_mb": 1056.81,
+      "recommended_min_free_disk_mb": 4096,
+      "test_files_discovered": 1442,
+      "run_active_lock": true
+    },
+    "Obsidure": {
+      "disk_size_mb": "UNKNOWN",
+      "recommended_min_free_disk_mb": 1024,
+      "test_files_discovered": "UNKNOWN"
+    },
+    "Education": {
+      "disk_size_mb": 3127.64,
+      "recommended_min_free_disk_mb": 6144,
+      "test_files_discovered": 1760
+    },
+    "Universal_World_Graph": {
+      "disk_size_mb": 23.17,
+      "recommended_min_free_disk_mb": 1024,
+      "test_files_discovered": 0,
+      "remote_repo": "https://github.com/Eaubin08/universal-world-graph"
+    }
+  },
+  "host_free_disk_gb": 133.41
+}

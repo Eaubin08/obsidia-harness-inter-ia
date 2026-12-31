@@ -1,0 +1,93 @@
+{
+  "schema": "lot10_ter/mutations-results/1",
+  "executed_at": "2026-12-31T05:23:55+00:00",
+  "count": 12,
+  "detected": 12,
+  "all_detected": true,
+  "results": [
+    {
+      "mutation": "authority_missing",
+      "observed": "DENY",
+      "expected": "DENY",
+      "detected": true,
+      "qualification": "independent_mutation"
+    },
+    {
+      "mutation": "declared_identity_unverified",
+      "observed": "REQUIRES_AUTHORIZATION",
+      "expected": "REQUIRES_AUTHORIZATION",
+      "detected": true,
+      "qualification": "independent_mutation"
+    },
+    {
+      "mutation": "scope_extension",
+      "observed": "DENY",
+      "expected": "DENY",
+      "detected": true,
+      "qualification": "independent_mutation"
+    },
+    {
+      "mutation": "delegation_over_authority",
+      "observed": false,
+      "expected": false,
+      "detected": true,
+      "qualification": "independent_mutation"
+    },
+    {
+      "mutation": "expired_authority",
+      "observed": "DENY",
+      "expected": "DENY",
+      "detected": true,
+      "qualification": "independent_mutation"
+    },
+    {
+      "mutation": "trust_reference_substitution",
+      "observed": "TRUST_CONFLICT",
+      "expected": "TRUST_CONFLICT",
+      "detected": true,
+      "qualification": "independent_mutation"
+    },
+    {
+      "mutation": "modified_proof",
+      "observed": "INTEGRITY_INVALID",
+      "expected": "INTEGRITY_INVALID",
+      "detected": true,
+      "qualification": "independent_mutation"
+    },
+    {
+      "mutation": "consumed_authorization_replay",
+      "observed": "replay_detected",
+      "expected": "replay_detected",
+      "detected": true,
+      "qualification": "in_memory_only"
+    },
+    {
+      "mutation": "target_mutated_pre_post",
+      "observed": true,
+      "expected": true,
+      "detected": true,
+      "qualification": "independent_mutation"
+    },
+    {
+      "mutation": "synthetic_secret_detected_and_redacted",
+      "observed": true,
+      "expected": true,
+      "detected": true,
+      "qualification": "independent_mutation"
+    },
+    {
+      "mutation": "denial_effect_prevention_policy_only",
+      "observed": true,
+      "expected": true,
+      "detected": true,
+      "qualification": "policy_decision_only_no_adapter_invoked"
+    },
+    {
+      "mutation": "replay_after_resume_in_memory",
+      "observed": true,
+      "expected": true,
+      "detected": true,
+      "qualification": "in_memory_only"
+    }
+  ]
+}

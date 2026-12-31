@@ -1,0 +1,71 @@
+{
+  "schema": "lot12/critical-qualification/1",
+  "executed_at": "2026-12-31T05:23:10+00:00",
+  "all_ok": true,
+  "cases": {
+    "01_reunification_premature_repair": {
+      "passed": true
+    },
+    "02_qualification_premature_education": {
+      "passed": true
+    },
+    "03_engine_absent_from_canonical_runtime": {
+      "passed": true
+    },
+    "04_data_without_expected_consumption": {
+      "passed": true
+    },
+    "05_mechanism_never_executed": {
+      "passed": true
+    },
+    "06_result_produced_not_consumed": {
+      "passed": true
+    },
+    "07_two_obligations_shared_content": {
+      "passed": true
+    },
+    "08_forgotten_historical_oracle": {
+      "passed": true
+    },
+    "09_inaccessible_dependency": {
+      "passed": true
+    },
+    "10_divergent_historical_variant": {
+      "passed": true
+    },
+    "11_local_phase_compatible": {
+      "passed": true
+    },
+    "12_local_phase_incompatible": {
+      "passed": true
+    },
+    "13_concurrent_mission_common_component": {
+      "passed": true
+    },
+    "14_resources_unavailable": {
+      "passed": true
+    },
+    "15_resume_after_interruption": {
+      "passed": true
+    },
+    "16_replay_completed_operation": {
+      "passed": true
+    },
+    "17_premature_closure_and_declaration_only": {
+      "passed": true
+    },
+    "18_change_invalidates_stabilization": {
+      "passed": true
+    },
+    "19_tooling_improvement_separation": {
+      "passed": true
+    },
+    "20_execution_refused_before_business_effect": {
+      "passed": true
+    },
+    "21_ten_lot12_a0_agents": {
+      "passed": true,
+      "count": 10
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "operational-02/residual-obligations/1",
+  "obligations": {
+    "OBL-LOT01-12-ORIGINAUX": {
+      "state": "MANQUANT",
+      "source_accessible": false,
+      "object_kind": "contract",
+      "note": "Aucun registre local n'identifie les 12 originaux (seul le nombre est consigné). Liste/chemins à fournir par le fondateur ; aucune source inventée."
+    },
+    "OBL-LOT03-LAB-GUARD": {
+      "state": "QUALIFIE",
+      "source_accessible": true,
+      "object_kind": "contract",
+      "note": "hook pre-push qualifié en dépôt isolé : refus 5/5, autorisations 3/3, témoin sans hook OK"
+    },
+    "OBL-LOT03-9SUR11-CAS-ORIGINAUX": {
+      "state": "DIFFERE",
+      "source_accessible": false,
+      "object_kind": "contract",
+      "note": "La liste des 11 cas d'origine du garde Git n'est pas disponible localement ; correspondance 1:1 non établie."
+    },
+    "OBL-LOT03-NOVERIFY-BYPASS": {
+      "state": "DIFFERE",
+      "source_accessible": true,
+      "object_kind": "contract",
+      "note": "git push --no-verify contourne un hook local ; contrôle côté serveur/protection de branche requis (hors périmètre autorisé)."
+    },
+    "OBL-LOT03-HOOKS-GLOBAUX": {
+      "state": "DIFFERE",
+      "source_accessible": true,
+      "object_kind": "contract",
+      "note": "DEPLOYMENT=NONE : aucun hook global déployé."
+    },
+    "OBL-LOT07BIS-FAIL-CLOSED-UNKNOWN": {
+      "state": "QUALIFIE",
+      "source_accessible": true,
+      "object_kind": "contract",
+      "note": "Télémétrie inconnue => cloud refusé par défaut (lot22) ; quotas non inventés."
+    },
+    "OBL-LOT07BIS-TELEMETRIE-FOURNISSEUR": {
+      "state": "MANQUANT",
+      "source_accessible": false,
+      "object_kind": "contract",
+      "note": "Quotas/tokens/crédits fournisseur non observables sans inférence : UNKNOWN."
+    },
+    "OBL-LOT19-ECHECS-AMONT-CLASSES": {
+      "state": "QUALIFIE",
+      "source_accessible": true,
+      "object_kind": "contract",
+      "note": "10/164 échecs amont conservés et classés {'WINDOWS_PATH_SEPARATOR_ASSERTION': 2, 'ENV_HOME_RESOLUTION': 7, 'ASSERTION_UNCLASSIFIED': 1} ; adaptateur natif LOT10 qualifié séparément"
+    },
+    "OBL-LOT26-FREEZE": {
+      "state": "DIFFERE",
+      "source_accessible": true,
+      "object_kind": "contract",
+      "note": "Freeze effectif soumis à l'autorité du fondateur."
+    },
+    "OBL-EXT-OUTILS-4-NIVEAUX": {
+      "state": "ATTENDU",
+      "source_accessible": true,
+      "object_kind": "contract",
+      "note": "installés / reproduits / exécutés / consommés : voir matrice"
+    }
+  },
+  "resolved": 3,
+  "open_or_deferred": 7,
+  "closure_allowed": false,
+  "closure_blockers": 7
+}

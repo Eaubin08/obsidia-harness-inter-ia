@@ -1,0 +1,137 @@
+{
+  "schema": "lot14/qualification-suite/1",
+  "executed_at": "2026-12-30T20:44:59+00:00",
+  "all_ok": true,
+  "comparative_campaign": {
+    "schema": "lot14/comparative-campaign/1",
+    "rtk_binary_available": true,
+    "corpus_count": 8,
+    "modes": {
+      "A": {
+        "bytes_read": 5925,
+        "bytes_transmitted_to_llm": 5925,
+        "reduction_rate": 0.0,
+        "all_mandatory_preserved": true,
+        "credits_saved": "UNKNOWN"
+      },
+      "B": {
+        "bytes_read": 5925,
+        "bytes_transmitted_to_llm": 769,
+        "reduction_rate": 0.8702,
+        "all_mandatory_preserved": true,
+        "credits_saved": "UNKNOWN"
+      },
+      "C": {
+        "bytes_read": 5925,
+        "bytes_transmitted_to_llm": 5939,
+        "reduction_rate": -0.0024,
+        "all_mandatory_preserved": true,
+        "credits_saved": "UNKNOWN"
+      },
+      "D": {
+        "bytes_read": 5925,
+        "bytes_transmitted_to_llm": 783,
+        "reduction_rate": 0.8678,
+        "all_mandatory_preserved": true,
+        "credits_saved": "UNKNOWN"
+      },
+      "E": {
+        "bytes_read": 5925,
+        "bytes_transmitted_to_llm": 0,
+        "reduction_rate": 1.0,
+        "all_mandatory_preserved": true,
+        "credits_saved": "UNKNOWN"
+      },
+      "F": {
+        "bytes_read": 5925,
+        "bytes_transmitted_to_llm": 769,
+        "reduction_rate": 0.8702,
+        "all_mandatory_preserved": true,
+        "credits_saved": "UNKNOWN"
+      }
+    },
+    "all_ok": true
+  },
+  "critical_25": {
+    "schema": "lot14/critical-tests/1",
+    "executed_at": "2026-12-30T20:44:59+00:00",
+    "all_ok": true,
+    "cases": {
+      "01_preserve_returncode": {
+        "passed": true
+      },
+      "02_preserve_critical_errors": {
+        "passed": true
+      },
+      "03_preserve_p0_obligations": {
+        "passed": true
+      },
+      "04_preserve_raw_proof": {
+        "passed": true
+      },
+      "05_no_false_pass": {
+        "passed": true
+      },
+      "06_no_destructive_manifest_transform": {
+        "passed": true
+      },
+      "07_detect_deleted_mandatory_info": {
+        "passed": true
+      },
+      "08_recover_original_context": {
+        "passed": true
+      },
+      "09_refuse_unauthorized_cmd": {
+        "passed": true
+      },
+      "10_no_lot10_boundary_bypass": {
+        "passed": true
+      },
+      "11_respect_lot12_phases": {
+        "passed": true
+      },
+      "12_agent_isolation": {
+        "passed": true
+      },
+      "13_chantier_isolation": {
+        "passed": true
+      },
+      "14_controlled_concurrency": {
+        "passed": true
+      },
+      "15_resume_after_interruption": {
+        "passed": true
+      },
+      "16_rtk_unavailable_fallback": {
+        "passed": true
+      },
+      "17_rtk_tech_error_fallback": {
+        "passed": true
+      },
+      "18_fallback_to_native": {
+        "passed": true
+      },
+      "19_utf8_encoding": {
+        "passed": true
+      },
+      "20_windows_spaces_accents": {
+        "passed": true
+      },
+      "21_provenances_preserved": {
+        "passed": true
+      },
+      "22_incremental_coverage_refresh_v044": {
+        "passed": true
+      },
+      "23_protected_spaces_intact": {
+        "passed": true
+      },
+      "24_lot08_lot14_adapters_cooperation": {
+        "passed": true
+      },
+      "25_full_mission_zero_llm": {
+        "passed": true
+      }
+    }
+  }
+}

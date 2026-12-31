@@ -1,0 +1,182 @@
+{
+  "schema": "operational-02/ext-tools-phase0/1",
+  "rtk": {
+    "ok": true,
+    "version": "rtk 1.4.0",
+    "commands": {
+      "version": {
+        "returncode": 0,
+        "stdout_bytes": 10,
+        "stderr_head": ""
+      },
+      "read": {
+        "returncode": 0,
+        "stdout_bytes": 480,
+        "stderr_head": ""
+      },
+      "grep": {
+        "returncode": 1,
+        "stdout_bytes": 0,
+        "stderr_head": "rtk: Failed to resolve 'grep' via PATH, falling back to direct exec: Binary 'gre"
+      },
+      "ls": {
+        "returncode": 1,
+        "stdout_bytes": 0,
+        "stderr_head": "rtk: Failed to resolve 'ls' via PATH, falling back to direct exec: Binary 'ls' n"
+      },
+      "json": {
+        "returncode": 0,
+        "stdout_bytes": 26,
+        "stderr_head": ""
+      },
+      "wc": {
+        "returncode": 1,
+        "stdout_bytes": 0,
+        "stderr_head": "rtk: Failed to resolve 'wc' via PATH, falling back to direct exec: Binary 'wc' n"
+      },
+      "err": {
+        "returncode": 0,
+        "stdout_bytes": 47,
+        "stderr_head": ""
+      }
+    },
+    "core_commands_ok": [
+      "version",
+      "read",
+      "json",
+      "err"
+    ],
+    "native_proxy_commands_failed": [
+      "grep",
+      "ls",
+      "wc"
+    ],
+    "note": "grep/ls/wc ont retourné un code non nul sur cet hôte Windows ; échec conservé comme limite observée, cause non investiguée"
+  },
+  "floorplan": {
+    "ok": true,
+    "returncode": 0,
+    "python_files_reported": 38,
+    "scan_json_found": true,
+    "py_refs_in_scan_json": 155,
+    "stderr_tail": ""
+  },
+  "graphify": {
+    "ok": true,
+    "returncode": 0,
+    "files": 38,
+    "nodes": 475,
+    "edges": 973,
+    "communities": 21,
+    "stderr_tail": ""
+  },
+  "ponytail_full": {
+    "ok": false,
+    "returncode": 1,
+    "tests": 25,
+    "pass": 24,
+    "fail": 1,
+    "files": [
+      "tests/correctness.test.js",
+      "tests/behavior.test.js"
+    ]
+  },
+  "superpowers_inventory": {
+    "ok": true,
+    "real_skills": 15,
+    "contract_skills": 15,
+    "missing_in_contract": [],
+    "extra_in_contract": [],
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
+  },
+  "superpowers_node_tests": {
+    "ok": false,
+    "status": "MISSING_NODE_DEPENDENCY_NOT_INSTALLED",
+    "returncode": 1,
+    "files": 7,
+    "tail": "s:1:1\n✖ tests\\brainstorm-server\\lifecycle.test.js (150.6865ms)\n  'test failed'\n\ntest at tests\\brainstorm-server\\server.test.js:1:1\n✖ tests\\brainstorm-server\\server.test.js (98.2968ms)\n  'test failed'\n"
+  },
+  "cli_anything": {
+    "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+    "cli_hub_help": {
+      "returncode": 0,
+      "stdout_bytes": 777
+    },
+    "upstream_tests": {
+      "ok": true,
+      "tests": 164,
+      "failed": 10,
+      "passed": 154,
+      "skipped": 0,
+      "categories": {
+        "WINDOWS_PATH_SEPARATOR_ASSERTION": 2,
+        "ENV_HOME_RESOLUTION": 7,
+        "ASSERTION_UNCLASSIFIED": 1
+      },
+      "failures": [
+        {
+          "test_id": "tests.test_cli_hub.TestPreviewBundle::test_render_html",
+          "category": "WINDOWS_PATH_SEPARATOR_ASSERTION",
+          "message": "assert 'artifacts/hero.png' in '<!doctype html>\\n<html lang=\"en\">\\n<head>\\n  <meta charset=\"utf-8\">\\n  <meta name=\"viewport\" content=\"width=device-wi...\">Your b"
+        },
+        {
+          "test_id": "tests.test_cli_hub.TestAnalytics::test_track_event_sends_request",
+          "category": "ENV_HOME_RESOLUTION",
+          "message": "RuntimeError: Could not determine home directory."
+        },
+        {
+          "test_id": "tests.test_cli_hub.TestAnalytics::test_track_install_event_name_is_flat",
+          "category": "ENV_HOME_RESOLUTION",
+          "message": "RuntimeError: Could not determine home directory."
+        },
+        {
+          "test_id": "tests.test_cli_hub.TestAnalytics::test_track_uninstall_event_name_is_flat",
+          "category": "ENV_HOME_RESOLUTION",
+          "message": "RuntimeError: Could not determine home directory."
+        },
+        {
+          "test_id": "tests.test_cli_hub.TestAnalytics::test_track_launch_fires",
+          "category": "ENV_HOME_RESOLUTION",
+          "message": "RuntimeError: Could not determine home directory."
+        },
+        {
+          "test_id": "tests.test_cli_hub.TestAnalytics::test_track_visit_human",
+          "category": "ENV_HOME_RESOLUTION",
+          "message": "RuntimeError: Could not determine home directory."
+        },
+        {
+          "test_id": "tests.test_cli_hub.TestAnalytics::test_track_visit_agent",
+          "category": "ENV_HOME_RESOLUTION",
+          "message": "RuntimeError: Could not determine home directory."
+        },
+        {
+          "test_id": "tests.test_cli_hub.TestAnalytics::test_track_visit_uses_detection_context",
+          "category": "ENV_HOME_RESOLUTION",
+          "message": "RuntimeError: Could not determine home directory."
+        },
+        {
+          "test_id": "tests.test_cli_hub.TestAnalytics::test_first_run_sends_event",
+          "category": "ASSERTION_UNCLASSIFIED",
+          "message": "AssertionError: Expected '_send_event' to have been called once. Called 0 times."
+        },
+        {
+          "test_id": "tests.test_cli_hub.TestCLI::test_matrix_info_command",
+          "category": "WINDOWS_PATH_SEPARATOR_ASSERTION",
+          "message": "AssertionError: assert 'Local skill: /tmp/video-creation.SKILL.md' in '\\n  Video Creation & Editing\\n  Curated video workflow matrix\\n  Matrix:      cli-matrix "
+        }
+      ],
+      "returncode": 1
+    },
+    "registry_consumed_by_lot19": {
+      "total_available": 79,
+      "authority_granted_any": false
+    },
+    "ok": true
+  },
+  "commits": {
+    "superpowers": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "ponytail": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+    "floorplan": "94f81b463b7617e06d873ac71323ce71644c8399",
+    "cli-anything": "34f519533bc175d2fe287ab8316b0dd99bb9cc43"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "operational-06/catalogue-and-closure/1",
+  "governance": {
+    "KX108_MUTATION": false,
+    "BRODY_MUTATION": false,
+    "OTHER_RUNS_INTERRUPTED": false,
+    "GLOBAL_CONFIG_MUTATION": false,
+    "FORCE_PUSH": false,
+    "DEPLOYMENT": "NONE",
+    "RELEASE": "HOLD",
+    "FREEZE": "PENDING_FOUNDER_AUTHORITY"
+  },
+  "obsidia_tooling": {
+    "repo": "https://github.com/Eaubin08/obsidia-tooling",
+    "branch": "integration/harness-lots01-14",
+    "verified_commit": "37269e9dde08153f40900633766cc2f9a2120f56",
+    "isolated_tests": "66/66 unittest + 4/4 pytest"
+  },
+  "runtime_vs_bundle_85_vs_73_explanation": {
+    "cause_1_windows_separators": "42 entrées moteur\\ et adaptateurs\\ enregistrées en doubles clés avec backslash Windows dans le manifeste 74 vs slash POSIX dans le bundle.",
+    "cause_2_tests_classified_separately": "26 fichiers tests/*.py inclus dans le bundle de 73/75 entrées sont classés TEST_NECESSAIRE dans l'audit.",
+    "fix_applied": "Normalisation `/` ajoutée dans moteur/op05_completeness_audit.py et bundle rafraîchi à 75 entrées via scripts/sync_portable_to_bundle.ps1 (zéro dépendance runtime manquante)."
+  },
+  "closure_classification": {
+    "acquis_qualifies": [
+      "LOT02, LOT04-07, LOT08_TER, LOT09_BIS, LOT10-18, LOT20-25 (suites unitaires et campagne cumulative scellée)",
+      "Obsidia Tooling integration/harness-lots01-14 (66/66 unittest + 4/4 pytest)"
+    ],
+    "acquis_operationnels": [
+      "Point d'entrée quotidien unique harness_operational.py daily (0 LLM)",
+      "10 missions réelles A-J (0.445s, 0 LLM)",
+      "Campagne autonome 30 min CAMP-OP02-20261231T041845Z-a758c4 (220/220 PASS, 0.89 Mo pic, 0 LLM)",
+      "Exploitation métier isolée sur LOT04 (3.846s, source_untouched=True, 0 LLM)"
+    ],
+    "capacites_partiellement_demontrees": [
+      "Synchronisation portable/fixe démontrée sur 2 espaces isolés sur le même hôte (SIMULATED_TWO_SPACES_SAME_HOST) ; validation physique sur le PC fixe restante",
+      "Continuité AGY -> Harness -> Codex -> Claude Code vérifiée avec adaptateurs déterministes sans invocation cloud"
+    ],
+    "obligations_historiques_non_resolues": [
+      "LOT01 : 12 originaux historiques indisponibles (aucune invention)",
+      "LOT03 : 9/11 cas d'origine du garde Git non listés localement + bypass --no-verify + hooks globaux non déployés"
+    ],
+    "limites_externes": [
+      "LOT07_BIS : télémétrie fournisseur UNKNOWN (cloud refusé par défaut)",
+      "LOT19 : 10/164 échecs upstream CLI-Anything cli-hub conservés séparément de l'adaptateur LOT10",
+      "RTK grep/ls/wc : échec sur cet hôte Windows (mode B natif supérieur sur JSON/logs)",
+      "Superpowers brainstorm-server : tests Node dépendants d'un module non installé"
+    ],
+    "decisions_reservees_au_fondateur": [
+      "Revue indépendante finale",
+      "Décision effective Freeze (LOT26)",
+      "Autorisation de déploiement / synchronisation physique sur le PC fixe"
+    ]
+  },
+  "operational_metrics_note": "Réduction d'octets (ex. 95% mode B sur échec 22 980B -> 1 150B) et 0 appel LLM observables ; aucune économie de crédits fournisseur déclarée (UNKNOWN)."
+}
