@@ -1,0 +1,24 @@
+{
+  "schema": "obsidia/brody-12-exhaustive-queues/1",
+  "queue_dir": "C:\\Users\\Aubin\\Desktop\\HARNESS_INTER_IA_CANONIQUE_LOT13\\queues\\PC_FIXE\\brody_exhaustive",
+  "queues_count": 12,
+  "items_per_queue": {
+    "01_Patrimoine_historique": 19,
+    "02_Concordance_reunification": 1,
+    "03_Capacites_natives": 103,
+    "04_Relations_producteurs_consommateurs": 2,
+    "05_Contrats_formules_math": 12,
+    "06_Oracles_independants": 14,
+    "07_Metriques_scientifiques": 37,
+    "08_Experiences_historiques": 4,
+    "09_Ablations_cognitives": 1,
+    "10_Memoire_continuite": 3,
+    "11_Regressions_historiques": 3,
+    "12_Maturite_multidimensionnelle": 1
+  },
+  "total_typed_items": 200,
+  "test_files_count": 1395,
+  "collectable_scenarios_count": 15551,
+  "denominator_complete": false,
+  "denominator_note": "Incomplet tant que les sources manquantes (RF_*.jsonl, LEARNING_LEDGER.jsonl, OBSIDIA_ALL_FAMILIES_METRICS.csv, etc.) n'ont pas été récupérées."
+}

@@ -194,10 +194,13 @@ def build_pc_fixe_queues(
                 )
                 b_stats["historical_reused"] += 1
 
-        # 2. Vérifieurs natifs prioritaires (P1: 95)
+        # 2. Vérifieurs natifs prioritaires (P1: 95) avec isolation __file__ via isolated_mirror_subdirs
         for v_rel in brody_inv["native_verifiers"]:
             vf = brody_root / v_rel
             v_sha = _file_sha16(vf)
+            mirror_sub = str(vf.parent.relative_to(brody_root)).replace("\\", "/") if vf.parent != brody_root else None
+            safety = assess_test_write_safety(vf, brody_root)
+            unsafe_no_mirror = (not safety["safe_for_active_worktree"]) and (mirror_sub is None)
             enqueue_qualification(
                 q_brody,
                 qual_id=f"BRODY-NATIVE-{vf.stem}",
@@ -214,13 +217,16 @@ def build_pc_fixe_queues(
                 cwd=str(brody_root),
                 source_sha256=v_sha,
                 deps_hash="stdlib",
-                params_hash="pc_fixe_native_verifier_v1",
+                params_hash="pc_fixe_native_verifier_v2",
                 exec_context_hash=exec_ctx_hash,
                 origin_machine=origin_machine,
                 qualification_machine=qual_machine,
-                priority=95,
+                priority=95 if not unsafe_no_mirror else 15,
+                authority_required=unsafe_no_mirror,
+                authority_granted=not unsafe_no_mirror,
                 isolated_copy=True,
-                preconditions=["isolated_copy", "BRODY_MUTATION=FALSE", "KX108_MUTATION=FALSE"],
+                isolated_mirror_subdirs=[mirror_sub] if mirror_sub else None,
+                preconditions=["isolated_copy", "isolated_mirror_subdirs" if mirror_sub else "direct_root_checked", "BRODY_MUTATION=FALSE", "KX108_MUTATION=FALSE"],
                 preserve_existing=preserve_existing,
             )
             b_stats["native_verifiers"] += 1
